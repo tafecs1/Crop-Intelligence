@@ -1,7 +1,7 @@
 """All settings in one place. Secrets come only from environment variables (GitHub secrets); nothing secret is stored here."""
 import os
 
-EE_PROJECT    = os.environ.get('EE_PROJECT', '')
+EE_PROJECT    = os.environ.get('EE_PROJECT', '').strip()   # a stray space or newline in the secret breaks asset paths
 SHEET_ID_RAW  = os.environ.get('CROP_SHEET_ID', '')
 # v5 runs ALL INDIA only (no state filter) – decision of 7-Dec-2026.
 RUN_DATE      = os.environ.get('RUN_DATE') or None          # 'YYYY-MM-DD'; None = today (IST)
