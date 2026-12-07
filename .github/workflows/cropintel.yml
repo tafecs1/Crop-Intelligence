@@ -9,7 +9,11 @@ on:
         required: true
         default: 'check'
         type: choice
-        options: [check, stats, master, points, points-status]
+        options: [check, stats, master, points, points-status, extract, extract-status, backfill]
+      month:
+        description: 'Month for extract (YYYY-MM, blank = latest finished month)'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -37,6 +41,7 @@ jobs:
       EE_PROJECT: ${{ secrets.EE_PROJECT }}
       CROP_SHEET_ID: ${{ secrets.CROP_SHEET_ID }}
       PYTHONUNBUFFERED: '1'
+      MONTH: ${{ github.event.inputs.month }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,19 +50,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m cropintel.main ${{ github.event.inputs.step }}
-      - name: Commit the tehsil master (master step only)
-        if: github.event.inputs.step == 'master'
+      - name: Save results in the repo (data/ only)
+        if: always()
         run: |
           git config user.name 'cropintel-bot'
           git config user.email 'cropintel-bot@users.noreply.github.com'
-          git add data/tehsil_master.csv
-          git commit -m "Tehsil master from LGD ($(date -u +%F))" || echo 'no change'
-          git push
-      - name: Save official statistics in the repo (stats step only)
-        if: ${{ github.event.inputs.step == 'stats' }}
-        run: |
-          git config user.name "cropintel-bot"
-          git config user.email "cropintel-bot@users.noreply.github.com"
-          git add data/govstats
-          git diff --cached --quiet || git commit -m "Official district crop statistics (DES) – downloaded and checked"
-          git push
+          git add data
+          git diff --cached --quiet && echo 'no data change' || { git commit -m "CropIntel ${{ github.event.inputs.step }} $(date -u +%F)"; git pull --rebase -q; git push; }
