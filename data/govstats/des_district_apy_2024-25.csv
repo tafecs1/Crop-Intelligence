@@ -1,0 +1,76 @@
+state,district,crop,season,season_group,area_ha,production_t,yield_kg_ha,year
+Punjab,Amritsar,Rice,Kharif,Kharif,182000.0,627000.0,3438.0,2024-25
+Punjab,Amritsar,Wheat,Rabi,Rabi,186000.0,967000.0,5188.0,2024-25
+Punjab,Amritsar,Moong,Summer,Summer,1000.0,1000.0,650.0,2024-25
+Punjab,Barnala,Rice,Kharif,Kharif,114999.99999999999,562000.0,4909.0,2024-25
+Punjab,Barnala,Wheat,Rabi,Rabi,113999.99999999999,603000.0,5276.0,2024-25
+Punjab,Barnala,Moong,Kharif,Kharif,1000.0,1000.0,1384.0,2024-25
+Punjab,Barnala,Moong,Summer,Summer,1000.0,1000.0,1000.0,2024-25
+Punjab,Bathinda,Rice,Kharif,Kharif,217000.0,981000.0,4530.0,2024-25
+Punjab,Bathinda,Wheat,Rabi,Rabi,254999.99999999997,1366000.0,5350.0,2024-25
+Punjab,Bathinda,Barley,Rabi,Rabi,1000.0,2000.0,3068.0,2024-25
+Punjab,Bathinda,Moong,Kharif,Kharif,1000.0,0.0,199.0,2024-25
+Punjab,Faridkot,Rice,Kharif,Kharif,117000.0,513999.99999999994,4388.0,2024-25
+Punjab,Faridkot,Wheat,Rabi,Rabi,114999.99999999999,608000.0,5289.0,2024-25
+Punjab,Faridkot,Moong,Summer,Summer,1000.0,0.0,776.0,2024-25
+Punjab,Fatehgarh Sahib,Rice,Kharif,Kharif,88000.0,409999.99999999994,4675.0,2024-25
+Punjab,Fatehgarh Sahib,Wheat,Rabi,Rabi,85000.0,447000.0,5249.0,2024-25
+Punjab,Fazilka,Rice,Kharif,Kharif,128000.0,429000.0,3349.0,2024-25
+Punjab,Fazilka,Wheat,Rabi,Rabi,197000.0,973000.0,4947.0,2024-25
+Punjab,Fazilka,Barley,Rabi,Rabi,1000.0,3000.0,3374.0,2024-25
+Punjab,Fazilka,Gram,Rabi,Rabi,1000.0,1000.0,1136.0,2024-25
+Punjab,Fazilka,Moong,Kharif,Kharif,1000.0,0.0,557.0,2024-25
+Punjab,Fazilka,Moong,Summer,Summer,4000.0,4000.0,985.0,2024-25
+Punjab,Ferozepur,Rice,Kharif,Kharif,187000.0,872000.0000000001,4672.0,2024-25
+Punjab,Ferozepur,Wheat,Rabi,Rabi,187000.0,978999.9999999999,5223.0,2024-25
+Punjab,Ferozepur,Moong,Summer,Summer,2000.0,1000.0,1000.0,2024-25
+Punjab,Gurdaspur,Rice,Kharif,Kharif,173000.0,704000.0,4072.0,2024-25
+Punjab,Gurdaspur,Wheat,Rabi,Rabi,186000.0,899000.0,4834.0,2024-25
+Punjab,Hoshiarpur,Rice,Kharif,Kharif,80000.0,344000.0,4319.0,2024-25
+Punjab,Hoshiarpur,Wheat,Rabi,Rabi,146000.0,633000.0,4345.0,2024-25
+Punjab,Hoshiarpur,Maize,Kharif,Kharif,42000.0,157000.0,3765.0,2024-25
+Punjab,Jalandhar,Rice,Kharif,Kharif,176000.0,791000.0,4507.0,2024-25
+Punjab,Jalandhar,Wheat,Rabi,Rabi,173000.0,869000.0,5012.0,2024-25
+Punjab,Jalandhar,Maize,Kharif,Kharif,4000.0,16000.0,4077.0,2024-25
+Punjab,Kapurthala,Rice,Kharif,Kharif,117000.0,559000.0,4791.0,2024-25
+Punjab,Kapurthala,Wheat,Rabi,Rabi,107000.0,549000.0,5111.0,2024-25
+Punjab,Kapurthala,Maize,Kharif,Kharif,1000.0,4000.0,4087.0,2024-25
+Punjab,Ludhiana,Rice,Kharif,Kharif,258000.0,1242000.0,4812.0,2024-25
+Punjab,Ludhiana,Wheat,Rabi,Rabi,240000.0,1233000.0,5132.0,2024-25
+Punjab,Ludhiana,Maize,Kharif,Kharif,1000.0,2000.0,3660.0,2024-25
+Punjab,Ludhiana,Barley,Rabi,Rabi,1000.0,4000.0,3577.0,2024-25
+Punjab,Ludhiana,Moong,Summer,Summer,5000.0,5000.0,1020.0,2024-25
+Punjab,Malerkotla,Rice,Kharif,Kharif,53000.0,283000.0,5328.0,2024-25
+Punjab,Malerkotla,Wheat,Rabi,Rabi,52000.0,284000.0,5439.0,2024-25
+Punjab,Mansa,Rice,Kharif,Kharif,144000.0,638000.0,4434.0,2024-25
+Punjab,Mansa,Wheat,Rabi,Rabi,172000.0,908000.0,5276.0,2024-25
+Punjab,Mansa,Moong,Summer,Summer,8000.0,5000.0,650.0,2024-25
+Punjab,Moga,Rice,Kharif,Kharif,185000.0,872000.0000000001,4721.0,2024-25
+Punjab,Moga,Wheat,Rabi,Rabi,176000.0,944000.0,5360.0,2024-25
+Punjab,Moga,Moong,Summer,Summer,4000.0,4000.0,1000.0,2024-25
+Punjab,Pathankot,Rice,Kharif,Kharif,27000.0,100000.0,3648.0,2024-25
+Punjab,Pathankot,Wheat,Rabi,Rabi,40000.0,168000.0,4184.0,2024-25
+Punjab,Pathankot,Maize,Kharif,Kharif,6000.0,20000.0,3313.0,2024-25
+Punjab,Pathankot,Urad,Kharif,Kharif,1000.0,1000.0,544.0,2024-25
+Punjab,Patiala,Rice,Kharif,Kharif,233000.0,1044999.9999999999,4483.0,2024-25
+Punjab,Patiala,Wheat,Rabi,Rabi,231000.0,1165000.0,5038.0,2024-25
+Punjab,Patiala,Maize,Kharif,Kharif,1000.0,4000.0,5031.0,2024-25
+Punjab,Rupnagar,Rice,Kharif,Kharif,42000.0,171000.0,4108.0,2024-25
+Punjab,Rupnagar,Wheat,Rabi,Rabi,67000.0,312000.0,4630.0,2024-25
+Punjab,Rupnagar,Maize,Kharif,Kharif,20000.0,112000.00000000001,5535.0,2024-25
+Punjab,S.A.S Nagar,Rice,Kharif,Kharif,33000.0,127000.0,3884.0,2024-25
+Punjab,S.A.S Nagar,Wheat,Rabi,Rabi,52000.0,241000.0,4680.0,2024-25
+Punjab,S.A.S Nagar,Maize,Kharif,Kharif,5000.0,20000.0,4550.0,2024-25
+Punjab,Sangrur,Rice,Kharif,Kharif,241000.0,1169000.0,4853.0,2024-25
+Punjab,Sangrur,Wheat,Rabi,Rabi,240000.0,1325000.0,5519.0,2024-25
+Punjab,Sangrur,Barley,Rabi,Rabi,1000.0,2000.0,4495.0,2024-25
+Punjab,Sangrur,Moong,Summer,Summer,1000.0,1000.0,1250.0,2024-25
+Punjab,Shahid Bhagat Singh Nagar,Rice,Kharif,Kharif,63000.0,287000.0,4538.0,2024-25
+Punjab,Shahid Bhagat Singh Nagar,Wheat,Rabi,Rabi,78000.0,390000.0,5019.0,2024-25
+Punjab,Shahid Bhagat Singh Nagar,Maize,Kharif,Kharif,5000.0,26000.0,4819.0,2024-25
+Punjab,Sri Muktsar Sahib,Rice,Kharif,Kharif,202000.0,841000.0,4173.0,2024-25
+Punjab,Sri Muktsar Sahib,Wheat,Rabi,Rabi,218000.00000000003,1171000.0,5379.0,2024-25
+Punjab,Sri Muktsar Sahib,Moong,Summer,Summer,1000.0,0.0,750.0,2024-25
+Punjab,Tarn Taran,Rice,Kharif,Kharif,185000.0,793000.0,4280.0,2024-25
+Punjab,Tarn Taran,Wheat,Rabi,Rabi,193000.0,959000.0,4973.0,2024-25
+Punjab,Tarn Taran,Moong,Summer,Summer,2000.0,3000.0,1270.0,2024-25
