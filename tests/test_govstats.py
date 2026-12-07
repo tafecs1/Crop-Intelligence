@@ -33,3 +33,13 @@ def test_latest_by_state_prefers_newer_year_only_where_present():
     out = govstats.latest_by_state({'2023-24': old, '2024-25': new})
     assert dict(zip(out.state, out.year)) == {'Punjab': '2024-25', 'Bihar': '2023-24'}
     assert out.loc[out.state == 'Punjab', 'area_ha'].item() == 5.0
+
+
+def test_assam_rice_seasons_are_not_merged():
+    raw = ('"State","District","Crop","Season","Area-2023-24","Production-2023-24","Yield-2023-24"\n'
+           '"Assam","Nagaon","Rice","Autumn","0.10","0.2","2000"\n'
+           '"Assam","Nagaon","Rice","Winter","0.90","2.0","2200"\n'
+           '"Assam","Nagaon","Rice","Summer","0.30","0.9","3000"\n')
+    df = govstats.parse(raw, '2023-24')
+    assert len(df) == 3 and round(df.area_ha.sum()) == 130_000
+    assert list(df.season_group) == ['Kharif', 'Kharif', 'Summer']
