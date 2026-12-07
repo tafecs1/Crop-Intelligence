@@ -1,0 +1,63 @@
+name: CropIntel v5
+
+# All runs are ALL INDIA. Manual runs only until Phase 8 adds the monthly schedule.
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'Pipeline step'
+        required: true
+        default: 'check'
+        type: choice
+        options: [check, stats, master, points, points-status]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest -q tests
+
+  run:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # stats / master steps save their checked output files in data/
+    timeout-minutes: 300
+    env:
+      EE_KEY_JSON: ${{ secrets.EE_KEY_JSON }}
+      EE_PROJECT: ${{ secrets.EE_PROJECT }}
+      CROP_SHEET_ID: ${{ secrets.CROP_SHEET_ID }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m cropintel.main ${{ github.event.inputs.step }}
+      - name: Commit the tehsil master (master step only)
+        if: github.event.inputs.step == 'master'
+        run: |
+          git config user.name 'cropintel-bot'
+          git config user.email 'cropintel-bot@users.noreply.github.com'
+          git add data/tehsil_master.csv
+          git commit -m "Tehsil master from LGD ($(date -u +%F))" || echo 'no change'
+          git push
+      - name: Save official statistics in the repo (stats step only)
+        if: ${{ github.event.inputs.step == 'stats' }}
+        run: |
+          git config user.name "cropintel-bot"
+          git config user.email "cropintel-bot@users.noreply.github.com"
+          git add data/govstats
+          git diff --cached --quiet || git commit -m "Official district crop statistics (DES) – downloaded and checked"
+          git push
