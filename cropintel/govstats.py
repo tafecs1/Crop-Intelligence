@@ -15,12 +15,18 @@ SOURCES = {   # crop year → URL of the DES district CSV (newest first)
 # The mirror's "All India 2024-25" file holds Punjab only (checked 7 Dec 2026), so 2023-24 is the required all-India
 # baseline. Newer years are used state by state, only where they are complete for that state.
 BASELINE_YEAR = '2023-24'
-MIN_STATES, MIN_ROWS = 25, 10_000
+# The file covers principal crops only (~7 per district), so ~5,000 rows is normal for all India (2023-24: 32 states,
+# 4,933 rows). Completeness = most states present and a national area in the right range.
+MIN_STATES, MIN_ROWS, MIN_AREA_LAKH_HA = 28, 3_000, 800
 LAKH = 100_000
 # crop groups / totals that would double-count individual crops
 AGGREGATE_RE = re.compile(r'total|food ?grain|^cereals$|coarse cereals|^pulses$|^oilseeds$|nine oilseeds|^kharif|^rabi', re.I)
-SEASONS = {'kharif': 'Kharif', 'rabi': 'Rabi', 'summer': 'Summer', 'whole year': 'Whole Year', 'autumn': 'Kharif',
-           'winter': 'Rabi', 'total': 'Total'}
+# Season labels are kept as published (Assam/Bengal/Odisha report Autumn/Winter/Summer rice separately – merging them
+# into Kharif/Rabi would lose rows). season_group gives the broad Kharif / Rabi / Summer / Whole Year class.
+SEASONS = {'kharif': 'Kharif', 'rabi': 'Rabi', 'summer': 'Summer', 'whole year': 'Whole Year', 'autumn': 'Autumn',
+           'winter': 'Winter', 'total': 'Total'}
+SEASON_GROUP = {'Kharif': 'Kharif', 'Autumn': 'Kharif', 'Winter': 'Kharif', 'Rabi': 'Rabi', 'Summer': 'Summer',
+                'Whole Year': 'Whole Year'}
 
 
 def parse(text, year):
@@ -39,6 +45,7 @@ def parse(text, year):
         'production_t': pd.to_numeric(df.get(f'Production-{year}'), errors='coerce') * LAKH,
         'yield_kg_ha': pd.to_numeric(df.get(f'Yield-{year}'), errors='coerce'),
         'year': year})
+    out.insert(4, 'season_group', out.season.map(SEASON_GROUP).fillna(out.season))
     out = out[out.season.ne('Total') & ~out.crop.str.contains(AGGREGATE_RE) & ~out.district.str.contains(AGGREGATE_RE)]
     out = out[out.area_ha.gt(0)].drop_duplicates(['state', 'district', 'crop', 'season'])
     return out.reset_index(drop=True)
@@ -78,9 +85,11 @@ def fetch(out_dir, years=None):
                 raise
             print(f'⚠️ DES {year}: not usable ({e}) – skipped')
             continue
-        all_india = df.state.nunique() >= MIN_STATES and len(df) >= MIN_ROWS
+        all_india = (df.state.nunique() >= MIN_STATES and len(df) >= MIN_ROWS
+                     and df.area_ha.sum() / LAKH >= MIN_AREA_LAKH_HA)
         if year == BASELINE_YEAR and not all_india:
-            raise ValueError(f'DES {year}: only {df.state.nunique()} states / {len(df)} rows – baseline file looks incomplete')
+            raise ValueError(f'DES {year}: only {df.state.nunique()} states / {len(df)} rows / '
+                             f'{df.area_ha.sum() / LAKH:,.0f} lakh ha – baseline file looks incomplete')
         path = os.path.join(out_dir, f'des_district_apy_{year}.csv')
         df.to_csv(path, index=False)
         frames[year] = df
