@@ -22,3 +22,14 @@ def test_changed_columns_fail_loudly():
     import pytest
     with pytest.raises(ValueError, match='columns changed'):
         govstats.parse('"State","District","Crop","Season","Area"\n"A","B","C","Kharif","1"\n', '2024-25')
+
+
+def test_latest_by_state_prefers_newer_year_only_where_present():
+    import pandas as pd
+    old = pd.DataFrame({'state': ['Punjab', 'Bihar'], 'district': ['A', 'B'], 'crop': ['Rice', 'Rice'],
+                        'season': ['Kharif'] * 2, 'area_ha': [1.0, 2.0], 'year': ['2023-24'] * 2})
+    new = pd.DataFrame({'state': ['Punjab'], 'district': ['A'], 'crop': ['Rice'], 'season': ['Kharif'],
+                        'area_ha': [5.0], 'year': ['2024-25']})
+    out = govstats.latest_by_state({'2023-24': old, '2024-25': new})
+    assert dict(zip(out.state, out.year)) == {'Punjab': '2024-25', 'Bihar': '2023-24'}
+    assert out.loc[out.state == 'Punjab', 'area_ha'].item() == 5.0
