@@ -19,3 +19,6 @@ POINT_BATCH    = 200             # tehsils per Earth Engine export task
 SIMPLIFY_DEG   = 0.002           # boundary simplification (~200 m) for upload to Earth Engine only
 ASSET_ROOT     = f"projects/{EE_PROJECT or 'cropintelligence-517011'}/assets/cropintel"
 POINTS_VERSION = 'p1'            # change to regenerate all point sets
+
+# ---- Phase 3: monthly index readings at the sample points
+HISTORY_MONTHS = 24              # months kept for the _MoM tabs

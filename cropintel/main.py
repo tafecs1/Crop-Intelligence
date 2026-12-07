@@ -75,11 +75,107 @@ def points_status(m=None):
     print('✅ Sample points ready for all batches')
 
 
+def _wait_months(ee, X, months, n, hours=4.5):
+    """Wait for this run's month tasks; stop early on failure. Tasks keep running in Earth Engine if the job stops."""
+    t0 = time.time()
+    while time.time() - t0 < hours * 3600:
+        ops = X.operations(ee)
+        states = {ym: X.month_state(ops, ym, n) for ym in months}
+        print(time.strftime('%H:%M'), {ym: c for ym, (c, _, _) in states.items()})
+        failed = [f for _, (_, _, fl) in states.items() for f in fl]
+        if failed:
+            raise SystemExit('⛔ export failed: ' + '; '.join(f'{d}: {e[:200]}' for d, e in failed[:5]))
+        if all(set(c) == {'COMPLETED'} for c, _, _ in states.values()):
+            return True
+        time.sleep(300)
+    return False
+
+
+def _finish_months(ee, X, months, m, n):
+    """Collect every finished month into data/indices/, print coverage and the quota gate."""
+    ops = X.operations(ee)
+    done, last_eecu = [], None
+    for ym in months:
+        counts, eecu_h, _ = X.month_state(ops, ym, n)
+        if set(counts) != {'COMPLETED'} and not os.path.exists(X.csv_path(ym)):
+            print(f'⏳ {ym}: {counts} – not finished')
+            continue
+        if not os.path.exists(X.csv_path(ym)):
+            df = X.collect(ee, ym, m, n)
+            print(f'💾 {X.csv_path(ym)}:', X.summary(df), f'| compute {eecu_h:.2f} EECU-h')
+        done.append(ym)
+        last_eecu = eecu_h if eecu_h > 0 else last_eecu
+    if last_eecu:
+        g = X.gate(last_eecu)
+        print('🚦 Phase 3 quota gate:', g, f'| used by index tasks this calendar month: {X.used_this_month(ops):.2f} EECU-h')
+    return done
+
+
+def _setup():
+    import ee, pandas as pd
+    from . import extract as X, points as P
+    connect.earth_engine(config.EE_PROJECT)
+    m = pd.read_csv(config.MASTER_CSV, dtype=str)
+    return ee, X, m, len(P.batches(m.tehsil_lgd, config.POINT_BATCH))
+
+
+def extract():
+    """One month for all India (default: the latest finished month; override with input MONTH=YYYY-MM)."""
+    ee, X, m, n = _setup()
+    ym = os.environ.get('MONTH', '').strip() or X.latest_full_month()
+    X.submit(ee, ym, n)
+    if not _wait_months(ee, X, [ym], n):
+        raise SystemExit("⏳ still running – run step 'extract-status' later (tasks continue in Earth Engine)")
+    _finish_months(ee, X, [ym], m, n)
+
+
+def extract_status():
+    """Collect any finished months of the last 24 and print the quota gate. Starts nothing."""
+    ee, X, m, n = _setup()
+    done = _finish_months(ee, X, X.month_list(X.latest_full_month(), config.HISTORY_MONTHS), m, n)
+    print(f'📅 months ready: {len(done)} / {config.HISTORY_MONTHS}', done[-3:])
+
+
+def backfill():
+    """Fill the 24-month history, as many months as fit under 80 % of this calendar month's quota (gate must pass)."""
+    ee, X, m, n = _setup()
+    months = X.month_list(X.latest_full_month(), config.HISTORY_MONTHS)
+    ops = X.operations(ee)
+    per_month = [X.month_state(ops, ym, n)[1] for ym in months]
+    measured = [e for e in per_month if e > 0]
+    if not measured:
+        raise SystemExit("⛔ no measured month yet – run step 'extract' first (it measures the cost of one month)")
+    cost = max(measured)                                             # cautious: the most expensive month seen
+    g = X.gate(cost)
+    print('🚦 Phase 3 quota gate:', g)
+    if not g['pass']:
+        raise SystemExit('⛔ gate failed – one month of data costs more than 80 % of the free quota; back-fill not started')
+    room = g['limit_h'] - X.used_this_month(ops)
+    def busy(ym):
+        c = X.month_state(ops, ym, n)[0]
+        return any(s in c for s in ('READY', 'RUNNING', 'CANCELLING'))
+    todo = [ym for ym in months if not os.path.exists(X.csv_path(ym))
+            and X.month_state(ops, ym, n)[0].get('COMPLETED', 0) < n and not busy(ym)]
+    take = todo[-max(0, int(room // cost)):] if room >= cost else []
+    print(f'📅 missing months: {len(todo)} | budget left this calendar month: {room:.1f} EECU-h → starting {len(take)}: {take}')
+    for ym in take:
+        X.submit(ee, ym, n)
+    if take and not _wait_months(ee, X, take, n):
+        print("⏳ still running – run step 'extract-status' later")
+    _finish_months(ee, X, months, m, n)
+    left = len([ym for ym in months if not os.path.exists(X.csv_path(ym))])
+    print(f'📅 months still missing: {left}' + (' – run backfill again next calendar month' if left else ' ✅ history complete'))
+
+
+STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill}
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog='cropintel')
-    p.add_argument('step', choices=['check', 'stats', 'master', 'points', 'points-status'])
+    p.add_argument('step', choices=list(STEPS))
     a = p.parse_args(argv)
-    {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status}[a.step]()
+    STEPS[a.step]()
 
 
 if __name__ == '__main__':
