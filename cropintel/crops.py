@@ -19,6 +19,7 @@ IDP_RESOURCE = 'ead44f5f-6471-48ec-a488-4b5894302aaa'          # India Data Port
 IDP_APIS = ['https://ckandev.indiadataportal.com/api/3/action/resource_show',
             'https://indiadataportal.com/api/3/action/resource_show']
 GROUPS = re.compile(r'^(?:total|cereals$|nutri|shree anna|food ?grains|pulses$|oil ?seeds|nine oilseeds)', re.I)
+ANNUAL_CROPS = {'Sugarcane'}       # field duration ~10–18 months → stage by crop age, season group "Whole Year"
 SEASON_GROUP = {'Kharif': 'Kharif', 'Autumn': 'Kharif', 'Winter': 'Kharif', 'Rabi': 'Rabi', 'Summer': 'Summer',
                 'Whole Year': 'Whole Year'}
 # official renames / spellings seen between DES and LGD (both directions are normalised before lookup)
@@ -119,6 +120,10 @@ def parse_state_file(text):
     out = pd.DataFrame({'state': df.State.str.strip(), 'crop': df.Crop.str.strip(), 'season': df.Season.str.strip(),
                         'area_ha': df.a * LAKH, 'year': df.year})
     out['season_group'] = out.season.map(SEASON_GROUP).fillna(out.season)
+    out.loc[out.crop.isin(ANNUAL_CROPS), 'season_group'] = 'Whole Year'     # e.g. sugarcane is reported under "Kharif"
+    # 'Jute & Mesta' is the sum of Jute and Mesta – keep it only where a state reports no separate figures
+    sep = set(out[out.crop.isin(['Jute', 'Mesta'])].state)
+    out = out[~(out.crop.eq('Jute & Mesta') & out.state.isin(sep))]
     return out.reset_index(drop=True)
 
 
@@ -194,23 +199,33 @@ def build_mix(master, des, state_df, idp=None):
         parts.append(d2[['district_lgd', 'crop', 'season', 'season_group', 'area_ha', 'source', 'evidence']])
         rep['idp_districts'] = int(d2.district_lgd.nunique())
     mix = pd.concat(parts, ignore_index=True)
-    # 3. state file. (a) Districts with district figures in a season: each crop they lack gets an estimated area =
-    #    district area of the crops it has × (state area of the missing crop / state area of those same crops) – Inferred.
+    # 3. state file. (a) Crops the district file never covers (oilseeds, sugarcane, cotton, jute …): district area =
+    #    state area of the crop × the district's share of the state's covered-crop area in that season (all seasons for
+    #    Whole-Year crops) – Inferred. A crop the district file DOES cover but a district lacks is genuinely not reported
+    #    there and is never inferred (fixed 8-Dec-2026: inferring those inflated maize / bajra / soybean totals by 30–55 %).
     #    (b) Districts with no district figures at all (e.g. Chhattisgarh, Jharkhand, newer districts): state proportions only.
     mix['district_lgd'] = mix.district_lgd.astype(str)
     st = state_df.assign(sk=state_df.state.map(state_key))
     lgd_d = lgd_d.assign(sk=lgd_d.state.map(state_key), district_lgd=lgd_d.district_lgd.astype(str))
     sk_of = dict(zip(lgd_d.district_lgd, lgd_d.sk))
+    covered = set(mix.crop.str.lower())                                  # crops the district statistics report
+    st_cov = st[st.crop.str.lower().isin(covered)]
+    st_new = st[~st.crop.str.lower().isin(covered)]
+    state_cov_season = st_cov.groupby(['sk', 'season_group']).area_ha.sum().to_dict()
+    state_cov_all = st_cov.groupby('sk').area_ha.sum().to_dict()
+    dist_season = mix.groupby(['district_lgd', 'season_group']).area_ha.sum().to_dict()
+    dist_all = mix.groupby('district_lgd').area_ha.sum().to_dict()
     extra = []
-    for (d, sg), g in mix.groupby(['district_lgd', 'season_group']):
-        s_rows = st[(st.sk == sk_of.get(d)) & (st.season_group == sg)]
-        have_c = set(g.crop.str.lower())
-        base = s_rows[s_rows.crop.str.lower().isin(have_c)].area_ha.sum()
-        if base <= 0:
-            continue
-        for r in s_rows[~s_rows.crop.str.lower().isin(have_c)].itertuples():
-            extra.append((d, r.crop, r.season, sg, g.area_ha.sum() * r.area_ha / base, f'DES state-wise APY {r.year} ratio',
-                          'Inferred (district area × state crop ratio)'))
+    for d in mix.district_lgd.unique():
+        sk = sk_of.get(d)
+        for r in st_new[st_new.sk == sk].itertuples():
+            if r.season_group == 'Whole Year':
+                num, den = dist_all.get(d, 0), state_cov_all.get(sk, 0)
+            else:
+                num, den = dist_season.get((d, r.season_group), 0), state_cov_season.get((sk, r.season_group), 0)
+            if num > 0 and den > 0:
+                extra.append((d, r.crop, r.season, r.season_group, r.area_ha * num / den,
+                              f'DES state-wise APY {r.year}, district share of state area', 'Inferred (state crop area × district share)'))
     mix = pd.concat([mix, pd.DataFrame(extra, columns=['district_lgd', 'crop', 'season', 'season_group', 'area_ha', 'source',
                                                        'evidence'])], ignore_index=True)
     no_district_data = set(lgd_d.district_lgd) - set(mix.district_lgd)
@@ -230,6 +245,21 @@ def build_mix(master, des, state_df, idp=None):
     rep['districts_state_level_only'] = len(no_district_data)
     rep['crops'] = int(mix.crop.nunique())
     return mix.sort_values(['district_lgd', 'season_group', 'share'], ascending=[True, True, False]), rep
+
+
+def national_check(mix, state_df, master):
+    """Self-consistency gate: per crop, sum of district areas vs the official state totals of the same states.
+    Inferred allocation must not create or lose area (±10 %)."""
+    sk_of = dict(zip(master.district_lgd.astype(str), master.state.map(state_key)))
+    dmix = mix.dropna(subset=['area_ha'])
+    states = {sk_of.get(d) for d in dmix.district_lgd}
+    ref = state_df[state_df.state.map(state_key).isin(states)].groupby('crop').area_ha.sum()
+    got = dmix.groupby('crop').area_ha.sum()
+    t = pd.DataFrame({'districts_lakh_ha': got.div(LAKH).round(1), 'state_official_lakh_ha': ref.div(LAKH).round(1)}).dropna()
+    t = t[t.state_official_lakh_ha > 0]
+    t['ratio'] = (t.districts_lakh_ha / t.state_official_lakh_ha).round(2)
+    t['check'] = t.ratio.between(0.9, 1.1).map({True: 'ok', False: 'CHECK'})
+    return t.sort_values('state_official_lakh_ha', ascending=False)
 
 
 def coverage_report(mix):
@@ -254,4 +284,8 @@ def run(master, des, data_dir, get):
     rep['state_file'] = f'{state_df.state.nunique()} states, {state_df.crop.nunique()} crops, years {sorted(state_df.year.unique())}'
     rep['district_all_crops_source'] = note
     mix.to_csv(os.path.join(out, 'crop_mix_district.csv'), index=False)
+    chk = national_check(mix, state_df, master)
+    rep['national_check'] = f"{int((chk.check == 'ok').sum())} of {len(chk)} crops within ±10 % of the official state totals"
+    print('🧮 district sums vs official state totals (same states):')
+    print(chk.to_string())
     return mix, rep

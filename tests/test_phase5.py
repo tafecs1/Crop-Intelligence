@@ -47,10 +47,13 @@ def test_build_mix_shares_and_evidence():
     k = mix[(mix.district_lgd == '104') & (mix.season_group == 'Kharif')].set_index('crop')
     assert k.loc['Rice', 'evidence'] == 'Official (district)' and k.loc['Rice', 'area_ha'] == 100
     assert k.loc['Cotton', 'evidence'].startswith('Inferred') and k.loc['Cotton', 'area_ha'] == 50     # 100 × 5/10
-    assert abs(k.share.sum() - 1) < 1e-3 and k.loc['Rice', 'share'] == 0.5
+    assert abs(k.share.sum() - 1) < 1e-3 and k.loc['Rice', 'share'] == 0.6667                            # sugarcane → Whole Year
+    w = mix[(mix.district_lgd == '104') & (mix.season_group == 'Whole Year')].set_index('crop')
+    assert w.loc['Sugarcane', 'area_ha'] == 50 and w.loc['Sugarcane', 'share'] == 1                      # 5 × 300/30
+    assert 'Wheat' not in set(mix[(mix.district_lgd == '104') & mix.evidence.str.startswith('Inferred')].crop)  # covered crop
     r = mix[mix.district_lgd == '105'].set_index(['season_group', 'crop'])                                # Chhattisgarh: state only
     assert r.loc[('Kharif', 'Rice'), 'evidence'] == 'Official (state level)' and pd.isna(r.loc[('Kharif', 'Rice'), 'area_ha'])
-    assert r.loc[('Kharif', 'Rice'), 'share'] == 0.5 and r.loc[('Rabi', 'Wheat'), 'share'] == 1
+    assert r.loc[('Kharif', 'Rice'), 'share'] == 0.6667 and r.loc[('Rabi', 'Wheat'), 'share'] == 1
     assert rep['des_matched'] == 1 and rep['districts_state_level_only'] >= 1
     g = mix.groupby(['district_lgd', 'season_group']).share.sum()
     assert ((g - 1).abs() < 1e-3).all()
@@ -98,3 +101,16 @@ def test_idp_code_used_only_when_name_agrees():
     ct = mix[(mix.crop == 'Cotton') & (mix.evidence.str.contains('older'))]
     assert sc.district_lgd.tolist() == ['104']                 # code 104 + name Karnal agree
     assert ct.district_lgd.tolist() == ['103']                 # code 104 but name Gurgaon → matched by name to Gurugram
+
+
+def test_covered_crop_missing_in_a_district_is_not_inferred_and_totals_hold():
+    m = pd.DataFrame({'state': ['HARYANA'] * 2, 'state_lgd': ['6'] * 2, 'district': ['Karnal', 'Hisar'], 'district_lgd': ['104', '106'],
+                      'tehsil': ['A', 'B'], 'tehsil_lgd': ['1', '2']})
+    des = pd.DataFrame({'state': ['Haryana'] * 3, 'district': ['Karnal', 'Karnal', 'Hisar'], 'crop': ['Rice', 'Maize', 'Rice'],
+                        'season': ['Kharif'] * 3, 'season_group': ['Kharif'] * 3, 'area_ha': [6e5, 1e5, 3e5], 'year': ['2023-24'] * 3})
+    sf = pd.DataFrame({'state': ['Haryana'] * 3, 'crop': ['Rice', 'Maize', 'Cotton'], 'season': ['Kharif'] * 3,
+                       'season_group': ['Kharif'] * 3, 'area_ha': [9e5, 1e5, 5e5], 'year': ['2023-24'] * 3})
+    mix, _ = C.build_mix(m, des, sf)
+    assert not ((mix.district_lgd == '106') & (mix.crop == 'Maize')).any()                 # Hisar reports no maize → none invented
+    chk = C.national_check(mix, sf, m)
+    assert (chk.check == 'ok').all() and chk.loc['Cotton', 'ratio'] == 1.0
