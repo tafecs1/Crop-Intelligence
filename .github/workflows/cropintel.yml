@@ -9,7 +9,7 @@ on:
         required: true
         default: 'check'
         type: choice
-        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland]
+        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland, sources-probe]
       month:
         description: 'Month for extract (YYYY-MM, blank = latest finished month)'
         required: false
@@ -40,6 +40,7 @@ jobs:
       EE_KEY_JSON: ${{ secrets.EE_KEY_JSON }}
       EE_PROJECT: ${{ secrets.EE_PROJECT }}
       CROP_SHEET_ID: ${{ secrets.CROP_SHEET_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       PYTHONUNBUFFERED: '1'
       MONTH: ${{ github.event.inputs.month }}
     steps:
