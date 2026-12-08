@@ -9,7 +9,8 @@ def test_months():
     ms = X.month_list('2026-11', 24)
     assert ms[0] == '2024-12' and ms[-1] == '2026-11' and len(set(ms)) == 24
     assert X.month_bounds('2024-02') == ('2024-02-01', '2024-03-01')
-    assert X.task_name('2026-11', 3) == 'cropintel_idx_202611_b003'
+    assert X.task_name('2026-11', 3) == 'cropintel_idx_202611_s30_b003'
+    assert X.csv_path('2026-11').endswith('indices/s30/2026-11.csv')
 
 
 def test_tidy_flags_and_hides_low_coverage():
@@ -51,11 +52,11 @@ def op(desc, state, eecu=0, created='2026-12-08T00:00:00Z', err=None):
 
 
 def test_operations_states_and_eecu():
-    ee = FakeEE([op('cropintel_idx_202611_b000', 'SUCCEEDED', 3600),
-                 op('cropintel_idx_202611_b001', 'RUNNING'),
-                 op('cropintel_idx_202611_b001', 'FAILED', err='old'),           # older duplicate ignored
+    ee = FakeEE([op('cropintel_idx_202611_s30_b000', 'SUCCEEDED', 3600),
+                 op('cropintel_idx_202611_s30_b001', 'RUNNING'),
+                 op('cropintel_idx_202611_s30_b001', 'FAILED', err='old'),           # older duplicate ignored
                  op('cropintel_points_b000', 'SUCCEEDED', 99999),                # not an index task
-                 op('cropintel_idx_202610_b000', 'SUCCEEDED', 1800, created='2026-11-30T00:00:00Z')])
+                 op('cropintel_idx_202610_s30_b000', 'SUCCEEDED', 1800, created='2026-11-30T00:00:00Z')])
     ops = X.operations(ee)
     counts, eecu_h, failed = X.month_state(ops, '2026-11', 3)
     assert counts == {'COMPLETED': 1, 'RUNNING': 1, 'NOT_STARTED': 1} and eecu_h == 1.0 and failed == []
@@ -68,9 +69,9 @@ def test_steps_registered():
 
 def test_cancel_only_our_queued_tasks():
     cancelled = []
-    ee = FakeEE([dict(op('cropintel_idx_202611_b005', 'PENDING'), name='o1'),
-                 dict(op('cropintel_idx_202611_b006', 'RUNNING'), name='o2'),
-                 dict(op('cropintel_idx_202611_b000', 'FAILED'), name='o3'),
+    ee = FakeEE([dict(op('cropintel_idx_202611_s30_b005', 'PENDING'), name='o1'),
+                 dict(op('cropintel_idx_202611_s30_b006', 'RUNNING'), name='o2'),
+                 dict(op('cropintel_idx_202611_s30_b000', 'FAILED'), name='o3'),
                  dict(op('cropintel_points_b000', 'RUNNING'), name='o4')])
     ee.data.cancelOperation = cancelled.append
     assert X.cancel(ee) == 2 and cancelled == ['o1', 'o2']

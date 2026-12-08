@@ -1,5 +1,8 @@
 """Phase 3 – monthly satellite index readings at the cropland sample points (all India).
 
+Cost note (8-Dec-2026): reading 1.57 M points at 10 m cost 194 EECU-h for one month (130 % of the free quota) because the points
+cover nearly every 10 m processing tile of Indian cropland. Readings are now taken at SAMPLE_SCALE = 30 m (≈ 1/9 of the pixels).
+
 For one calendar month: a cloud-free Sentinel-2 composite (Cloud Score+ mask), six indices with the same formulas as v4, read
 only at the Phase 2 sample points and summarised per tehsil inside Earth Engine (median, 25th / 75th percentile, clear points).
 One export task per point batch writes a small table asset; `collect` turns the assets into data/indices/YYYY-MM.csv.
@@ -43,16 +46,28 @@ def tag(ym):
     return ym.replace('-', '')
 
 
-def asset_id(ym, k):
-    return f'{config.ASSET_ROOT}/idx_{tag(ym)}_b{k:03d}'
+def asset_id(ym, k, scale=None):
+    return f'{config.ASSET_ROOT}/idx_{tag(ym)}_s{scale or config.SAMPLE_SCALE}_b{k:03d}'
 
 
-def task_name(ym, k):
-    return f'{TASK_PREFIX}{tag(ym)}_b{k:03d}'
+def task_name(ym, k, scale=None):
+    return f'{TASK_PREFIX}{tag(ym)}_s{scale or config.SAMPLE_SCALE}_b{k:03d}'
 
 
-def csv_path(ym):
-    return os.path.join(config.DATA_DIR, 'indices', f'{ym}.csv')
+def csv_path(ym, scale=None):
+    """data/indices/s30/YYYY-MM.csv – one folder per sampling scale, so months read at different scales are never mixed."""
+    return os.path.join(config.DATA_DIR, 'indices', f's{scale or config.SAMPLE_SCALE}', f'{ym}.csv')
+
+
+def available(scale):
+    """Months on disk for one scale. The first November 2026 run (10 m, before the cost fix) sits in data/indices/ itself."""
+    folder = os.path.dirname(csv_path('2000-01', scale))
+    files = {f[:7]: os.path.join(folder, f) for f in os.listdir(folder)} if os.path.isdir(folder) else {}
+    if scale == 10:
+        legacy = os.path.join(config.DATA_DIR, 'indices')
+        if os.path.isdir(legacy):
+            files.update({f[:7]: os.path.join(legacy, f) for f in os.listdir(legacy) if f.endswith('.csv')})
+    return dict(sorted(files.items()))
 
 
 # ---------- Earth Engine ----------
@@ -79,7 +94,8 @@ def composite(ee, ym):
 def batch_table(ee, img, k):
     """Per-tehsil summary for one point batch: {idx}_{stat} for 6 indices × 3 stats, plus n_clear."""
     pts = ee.FeatureCollection(P.asset_id(k))
-    samples = img.sampleRegions(collection=pts, properties=['tehsil_lgd'], scale=10, tileScale=4, geometries=False)
+    samples = img.sampleRegions(collection=pts, properties=['tehsil_lgd'], scale=config.SAMPLE_SCALE, tileScale=4,
+                                geometries=False)
     red = (ee.Reducer.median().combine(ee.Reducer.percentile([25, 75]), sharedInputs=True)
            .combine(ee.Reducer.count(), sharedInputs=True).repeat(len(INDICES)).group(groupField=len(INDICES),
                                                                                     groupName='tehsil_lgd'))
@@ -173,7 +189,8 @@ def tidy(rows, npts, ym):
     for c in cols:
         df[c] = pd.to_numeric(df.get(c), errors='coerce').round(4)
     df.loc[df.coverage != 'ok', cols] = None                  # never publish a value from too few clear points
-    return df[['tehsil_lgd', 'month', 'n_points', 'n_clear', 'clear_share', 'coverage'] + cols]
+    df['scale_m'] = config.SAMPLE_SCALE
+    return df[['tehsil_lgd', 'month', 'n_points', 'n_clear', 'clear_share', 'coverage'] + cols + ['scale_m']]
 
 
 def collect(ee, ym, master, n_batches):

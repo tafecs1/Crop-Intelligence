@@ -175,8 +175,33 @@ def cancel():
     print(f'🛑 cancelled {X.cancel(ee)} index tasks')
 
 
+def tabs():
+    """Phase 4: write the six index tabs (all India, last 24 months) to the Google Sheet. No Earth Engine use."""
+    import pandas as pd
+    from . import extract as X, tabs as T, sheet
+    m = pd.read_csv(config.MASTER_CSV, dtype=str)
+    months = X.month_list(X.latest_full_month(), config.HISTORY_MONTHS)
+    scale = T.choose_scale()
+    if scale is None:
+        raise SystemExit("⛔ no monthly index file yet – run step 'extract' first")
+    frames = T.load(scale, months)
+    if scale != config.SAMPLE_SCALE:
+        print(f'⚠️ no {config.SAMPLE_SCALE} m months yet – building from the {scale} m readings (shown in column "Scale (m)")')
+    print(f'📅 measured months ({scale} m): {list(frames)} of {months[0]} … {months[-1]}')
+    _, sh = connect.sheets(connect.sheet_id(config.SHEET_ID_RAW))
+    run_id = 'RUN-' + dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime('%Y%m%d-%H%M%S')
+    for idx, name in T.TAB_OF.items():
+        df = T.build(idx, months, frames, m, run_id, scale)
+        n = sheet.write_tab(sh, name, df)
+        have = df['Valid Months (out of 24)']
+        print(f'✅ {name}: {len(df):,} tehsils × {len(df.columns)} columns ({n:,} cells) | tehsils with a latest value: '
+              f'{int(df["Latest Value"].notna().sum()):,} | median latest {idx}: {df["Latest Value"].median():.3f} | '
+              f'months per tehsil: {int(have.min())}–{int(have.max())}')
+    print(f'🧾 Run ID {run_id}')
+
+
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
-         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel}
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs}
 
 
 def main(argv=None):
