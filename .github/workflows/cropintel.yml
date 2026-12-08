@@ -9,7 +9,7 @@ on:
         required: true
         default: 'check'
         type: choice
-        options: [check, stats, master, points, points-status, extract, extract-status, backfill]
+        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel]
       month:
         description: 'Month for extract (YYYY-MM, blank = latest finished month)'
         required: false
