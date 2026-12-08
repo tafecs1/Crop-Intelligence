@@ -43,3 +43,11 @@ def test_assam_rice_seasons_are_not_merged():
     df = govstats.parse(raw, '2023-24')
     assert len(df) == 3 and round(df.area_ha.sum()) == 130_000
     assert list(df.season_group) == ['Kharif', 'Kharif', 'Summer']
+
+
+def test_millet_group_is_not_double_counted():
+    raw = ('"State","District","Crop","Season","Area-2023-24","Production-2023-24","Yield-2023-24"\n'
+           '"Karnataka","Tumakuru","Ragi","Kharif","1.00","1","1"\n'
+           '"Karnataka","Tumakuru","Shree Anna /Nutri Cereals","Kharif","1.20","1","1"\n'
+           '"Karnataka","Tumakuru","Nutri/Coarse Cereals","Kharif","1.50","1","1"\n')
+    assert list(govstats.parse(raw, '2023-24').crop) == ['Ragi']

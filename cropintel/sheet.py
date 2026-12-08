@@ -3,10 +3,12 @@ import math
 
 
 def cell(v):
+    """None → JSON null: the API skips the cell, so after clear() it stays truly blank (not an empty text that Looker Studio
+    would read as text in a number column)."""
     if v is None:
-        return ''
+        return None
     if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
-        return ''
+        return None
     if hasattr(v, 'item'):                       # numpy scalar → plain Python
         v = v.item()
     return v

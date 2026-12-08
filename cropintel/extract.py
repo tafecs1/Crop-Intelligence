@@ -88,7 +88,8 @@ def composite(ee, ym):
         G.subtract(N).divide(G.add(N)).rename('NDWI'),
         N.subtract(RE).divide(N.add(RE)).rename('NDRE'),
         N.subtract(R).multiply(1.5).divide(N.add(R).add(0.5)).rename('SAVI'),
-        S.add(R).subtract(N.add(B)).divide(S.add(R).add(N).add(B)).rename('BSI')]).toFloat()
+        S.add(R).subtract(N.add(B)).divide(S.add(R).add(N).add(B)).rename('BSI'),
+        N.subtract(R).divide(N.add(R)).gt(config.GREEN_NDVI).rename('GREEN')]).toFloat()   # 1 = actively green this month
 
 
 def batch_table(ee, img, k):
@@ -96,16 +97,19 @@ def batch_table(ee, img, k):
     pts = ee.FeatureCollection(P.asset_id(k))
     samples = img.sampleRegions(collection=pts, properties=['tehsil_lgd'], scale=config.SAMPLE_SCALE, tileScale=4,
                                 geometries=False)
+    bands = INDICES + ['GREEN']
     red = (ee.Reducer.median().combine(ee.Reducer.percentile([25, 75]), sharedInputs=True)
-           .combine(ee.Reducer.count(), sharedInputs=True).repeat(len(INDICES)).group(groupField=len(INDICES),
-                                                                                    groupName='tehsil_lgd'))
-    groups = ee.List(samples.reduceColumns(red, INDICES + ['tehsil_lgd']).get('groups'))
+           .combine(ee.Reducer.mean(), sharedInputs=True).combine(ee.Reducer.count(), sharedInputs=True)
+           .repeat(len(bands)).group(groupField=len(bands), groupName='tehsil_lgd'))
+    groups = ee.List(samples.reduceColumns(red, bands + ['tehsil_lgd']).get('groups'))
 
     def to_feature(g):
         g = ee.Dictionary(g)
-        props = ee.Dictionary({'tehsil_lgd': g.get('tehsil_lgd'), 'n_clear': ee.List(g.get('count')).get(0)})
+        props = ee.Dictionary({'tehsil_lgd': g.get('tehsil_lgd'), 'n_clear': ee.List(g.get('count')).get(0),
+                               'green_share': ee.List(g.get('mean')).get(len(INDICES))})
         for st in STATS:
-            props = props.combine(ee.Dictionary.fromLists([f'{i}_{st}' for i in INDICES], ee.List(g.get(st))))
+            props = props.combine(ee.Dictionary.fromLists([f'{i}_{st}' for i in INDICES],
+                                                          ee.List(g.get(st)).slice(0, len(INDICES))))
         return ee.Feature(ee.Geometry.Point([0, 0]), props)    # table assets need a geometry; a dummy point is enough
     return ee.FeatureCollection(groups.map(to_feature))
 
@@ -127,13 +131,13 @@ def submit(ee, ym, n_batches):
     return started
 
 
-def operations(ee):
-    """Our index tasks from Earth Engine: newest state + EECU per task description."""
+def operations(ee, prefix=TASK_PREFIX):
+    """Our tasks (index tasks by default) from Earth Engine: newest state + EECU per task description."""
     out = {}
     for op in ee.data.listOperations():
         md = op.get('metadata', {})
         d = md.get('description', '')
-        if not d.startswith(TASK_PREFIX) or d in out:          # newest first
+        if not d.startswith(prefix) or d in out:               # newest first
             continue
         state = {'SUCCEEDED': 'COMPLETED', 'PENDING': 'READY'}.get(md.get('state'), md.get('state'))
         out[d] = {'state': state, 'eecu_s': float(md.get('batchEecuUsageSeconds') or 0),
@@ -185,7 +189,7 @@ def tidy(rows, npts, ym):
     df['coverage'] = 'ok'
     df.loc[df.clear_share < MIN_CLEAR_SHARE, 'coverage'] = 'low (cloud)'
     df.loc[df.n_points == 0, 'coverage'] = 'no cropland points'
-    cols = [f'{i}_{s}' for i in INDICES for s in STATS]
+    cols = [f'{i}_{s}' for i in INDICES for s in STATS] + ['green_share']
     for c in cols:
         df[c] = pd.to_numeric(df.get(c), errors='coerce').round(4)
     df.loc[df.coverage != 'ok', cols] = None                  # never publish a value from too few clear points
@@ -223,11 +227,11 @@ def gate(eecu_month_h, quota_h=150, share=0.8):
 
 
 def cancel(ee):
-    """Cancel every queued or running index task (used after a code fix, so stale tasks do not block or waste quota)."""
+    """Cancel every queued or running index / cropland task (used after a code fix, so stale tasks do not block or waste quota)."""
     n = 0
     for op in ee.data.listOperations():
         md = op.get('metadata', {})
-        if md.get('description', '').startswith(TASK_PREFIX) and md.get('state') in ('PENDING', 'RUNNING'):
+        if md.get('description', '').startswith((TASK_PREFIX, 'cropintel_crop_')) and md.get('state') in ('PENDING', 'RUNNING'):
             ee.data.cancelOperation(op['name'])
             n += 1
     return n

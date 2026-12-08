@@ -61,4 +61,4 @@ def test_write_tab_chunks_raw():
     sh = FakeSheet()
     n = sheet.write_tab(sh, 'NDVI_MoM', df, chunk=2000)
     assert n == 4501 * 2 and [c[0] for c in sh.ws.calls] == ['A1', 'A2001', 'A4001'] and sh.ws.calls[0][2] == 'RAW'
-    assert sheet.cell(float('nan')) == ''
+    assert sheet.cell(float('nan')) is None and sheet.cell(None) is None

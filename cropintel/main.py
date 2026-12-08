@@ -19,6 +19,15 @@ def stats():
     from . import govstats
     done = govstats.fetch(os.path.join(config.DATA_DIR, 'govstats'))
     print('✅ Official statistics saved:', {y: f'{n:,} rows' for y, (_, n, _) in done.items()})
+    # Phase 5 part A: all principal crops (state file + district all-crops portal) → crop mix per LGD district
+    import pandas as pd, requests
+    from . import crops
+    m = pd.read_csv(config.MASTER_CSV, dtype=str)
+    des = pd.read_csv(os.path.join(config.DATA_DIR, 'govstats', 'des_district_apy_latest.csv'))
+    mix, rep = crops.run(m, des, config.DATA_DIR, requests.get)
+    print('🌾 crop mix report:', rep)
+    print('🌾 area by crop where district figures exist (lakh ha):')
+    print(crops.coverage_report(mix).to_string())
 
 
 def _geo():
@@ -175,6 +184,41 @@ def cancel():
     print(f'🛑 cancelled {X.cancel(ee)} index tasks')
 
 
+def cropland():
+    """Phase 5: one-off cropland area per tehsil (ESA WorldCover) → data/cropland_area.csv. Uses Earth Engine once."""
+    import ee
+    from . import cropland as CL, extract as X
+    connect.earth_engine(config.EE_PROJECT)
+    if os.path.exists(CL.csv_path()):
+        print('✅ cropland area already saved:', CL.csv_path()); return
+    m, geo, _ = _geo()
+    n = len(P_batches(m))
+    started = CL.submit(ee, geo, X.operations(ee, CL.TASK_PREFIX))
+    print(f'🚀 cropland: {len(started)} export tasks started ({n} batches)')
+    t0 = time.time()
+    while time.time() - t0 < 4.5 * 3600:
+        ops = X.operations(ee, CL.TASK_PREFIX)
+        states = [(ops.get(CL.task_name(k)) or {}).get('state', 'NOT_STARTED') for k in range(n)]
+        counts = {s: states.count(s) for s in set(states)}
+        print(time.strftime('%H:%M'), counts)
+        bad = [CL.task_name(k) + ': ' + ops[CL.task_name(k)]['error'][:200] for k in range(n) if states[k] in ('FAILED', 'CANCELLED')]
+        if bad:
+            raise SystemExit('⛔ export failed: ' + '; '.join(bad[:5]))
+        if set(states) == {'COMPLETED'}:
+            break
+        time.sleep(300)
+    else:
+        raise SystemExit("⏳ still running – run step 'cropland' again later (finished batches are kept)")
+    df = CL.collect(ee, m, n)
+    eecu = sum(ops[CL.task_name(k)]['eecu_s'] for k in range(n)) / 3600
+    print(f'💾 {CL.csv_path()}:', CL.summary(df), f'| compute {eecu:.2f} EECU-h (one-off)')
+
+
+def P_batches(m):
+    from . import points as P
+    return P.batches(m.tehsil_lgd, config.POINT_BATCH)
+
+
 def tabs():
     """Phase 4: write the six index tabs (all India, last 24 months) to the Google Sheet. No Earth Engine use."""
     import pandas as pd
@@ -201,7 +245,7 @@ def tabs():
 
 
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
-         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs}
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland}
 
 
 def main(argv=None):

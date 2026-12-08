@@ -20,7 +20,9 @@ BASELINE_YEAR = '2023-24'
 MIN_STATES, MIN_ROWS, MIN_AREA_LAKH_HA = 28, 3_000, 800
 LAKH = 100_000
 # crop groups / totals that would double-count individual crops
-AGGREGATE_RE = re.compile(r'total|food ?grain|^cereals$|coarse cereals|^pulses$|^oilseeds$|nine oilseeds|^kharif|^rabi', re.I)
+# ('Shree Anna /Nutri Cereals' = Jowar + Bajra + Ragi + Small Millets – it was double-counted before 8-Dec-2026)
+AGGREGATE_RE = re.compile(r'total|food ?grain|^cereals$|coarse cereals|shree anna|nutri|^pulses$|^oil ?seeds$|nine oilseeds|'
+                          r'^kharif|^rabi', re.I)
 # Season labels are kept as published (Assam/Bengal/Odisha report Autumn/Winter/Summer rice separately – merging them
 # into Kharif/Rabi would lose rows). season_group gives the broad Kharif / Rabi / Summer / Whole Year class.
 SEASONS = {'kharif': 'Kharif', 'rabi': 'Rabi', 'summer': 'Summer', 'whole year': 'Whole Year', 'autumn': 'Autumn',
@@ -105,3 +107,4 @@ def fetch(out_dir, years=None):
           f'{latest.groupby("year").state.nunique().to_dict()} · area {latest.area_ha.sum() / LAKH:,.1f} lakh ha')
     print(summary(latest).head(40).to_string(index=False))
     return done
+
