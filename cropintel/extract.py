@@ -90,7 +90,7 @@ def batch_table(ee, img, k):
         props = ee.Dictionary({'tehsil_lgd': g.get('tehsil_lgd'), 'n_clear': ee.List(g.get('count')).get(0)})
         for st in STATS:
             props = props.combine(ee.Dictionary.fromLists([f'{i}_{st}' for i in INDICES], ee.List(g.get(st))))
-        return ee.Feature(None, props)
+        return ee.Feature(ee.Geometry.Point([0, 0]), props)    # table assets need a geometry; a dummy point is enough
     return ee.FeatureCollection(groups.map(to_feature))
 
 
@@ -203,3 +203,14 @@ def gate(eecu_month_h, quota_h=150, share=0.8):
     per_month = int(limit // eecu_month_h) if eecu_month_h > 0 else 0
     return {'eecu_h_per_month_of_data': round(eecu_month_h, 2), 'limit_h': limit, 'pass': fits,
             'share_of_quota': f'{eecu_month_h / quota_h:.0%}', 'backfill_months_per_calendar_month': per_month}
+
+
+def cancel(ee):
+    """Cancel every queued or running index task (used after a code fix, so stale tasks do not block or waste quota)."""
+    n = 0
+    for op in ee.data.listOperations():
+        md = op.get('metadata', {})
+        if md.get('description', '').startswith(TASK_PREFIX) and md.get('state') in ('PENDING', 'RUNNING'):
+            ee.data.cancelOperation(op['name'])
+            n += 1
+    return n

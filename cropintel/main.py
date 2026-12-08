@@ -167,8 +167,16 @@ def backfill():
     print(f'📅 months still missing: {left}' + (' – run backfill again next calendar month' if left else ' ✅ history complete'))
 
 
+def cancel():
+    """Cancel all queued / running index tasks (starts nothing)."""
+    import ee
+    from . import extract as X
+    connect.earth_engine(config.EE_PROJECT)
+    print(f'🛑 cancelled {X.cancel(ee)} index tasks')
+
+
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
-         'extract': extract, 'extract-status': extract_status, 'backfill': backfill}
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel}
 
 
 def main(argv=None):

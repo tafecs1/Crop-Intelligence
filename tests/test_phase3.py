@@ -63,4 +63,14 @@ def test_operations_states_and_eecu():
 
 
 def test_steps_registered():
-    assert {'extract', 'extract-status', 'backfill'} <= set(main.STEPS)
+    assert {'extract', 'extract-status', 'backfill', 'cancel'} <= set(main.STEPS)
+
+
+def test_cancel_only_our_queued_tasks():
+    cancelled = []
+    ee = FakeEE([dict(op('cropintel_idx_202611_b005', 'PENDING'), name='o1'),
+                 dict(op('cropintel_idx_202611_b006', 'RUNNING'), name='o2'),
+                 dict(op('cropintel_idx_202611_b000', 'FAILED'), name='o3'),
+                 dict(op('cropintel_points_b000', 'RUNNING'), name='o4')])
+    ee.data.cancelOperation = cancelled.append
+    assert X.cancel(ee) == 2 and cancelled == ['o1', 'o2']
