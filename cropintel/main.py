@@ -244,8 +244,21 @@ def tabs():
     print(f'🧾 Run ID {run_id}')
 
 
+def sources_probe():
+    """Phase 6 step 1: can GitHub reach the contingency plans and Agromet bulletins, and does the Gemini key work? No EE use."""
+    import requests
+    from . import probe
+    rep = probe.run(requests.get, requests.post, os.path.join(config.DATA_DIR, 'phase6'), os.environ.get('GEMINI_API_KEY', '').strip())
+    for group in ('crida_index', 'imd'):
+        print(f'🔎 {group}:')
+        for f in rep[group]:
+            print('   ', {k: v for k, v in f.items() if k != 'examples'}, f.get('examples', ''))
+    print('📄 contingency plan sample:', rep['crida_sample'])
+    print('🤖 Gemini:', rep['gemini'])
+
+
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
-         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland}
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland, 'sources-probe': sources_probe}
 
 
 def main(argv=None):
