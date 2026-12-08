@@ -1,0 +1,746 @@
+state,crop,season,area_ha,year,season_group
+Andhra Pradesh,Rice,Kharif,1346000.0,2024-25,Kharif
+Assam,Rice,Kharif,1802000.0,2024-25,Kharif
+Bihar,Rice,Kharif,3139000.0,2024-25,Kharif
+Chhattisgarh,Rice,Kharif,3835000.0,2024-25,Kharif
+Gujarat,Rice,Kharif,946000.0000000001,2024-25,Kharif
+Haryana,Rice,Kharif,1644000.0000000002,2024-25,Kharif
+Himachal Pradesh,Rice,Kharif,70000.0,2024-25,Kharif
+Jharkhand,Rice,Kharif,1381000.0,2024-25,Kharif
+Karnataka,Rice,Kharif,848000.0,2024-25,Kharif
+Kerala,Rice,Kharif,41000.0,2024-25,Kharif
+Madhya Pradesh,Rice,Kharif,3640000.0,2024-25,Kharif
+Maharashtra,Rice,Kharif,1411000.0,2024-25,Kharif
+Odisha,Rice,Kharif,3336000.0,2024-25,Kharif
+Punjab,Rice,Kharif,3243000.0,2024-25,Kharif
+Rajasthan,Rice,Kharif,279000.0,2024-25,Kharif
+Tamil Nadu,Rice,Kharif,657000.0,2024-25,Kharif
+Telangana,Rice,Kharif,2344000.0,2024-25,Kharif
+Uttar Pradesh,Rice,Kharif,7976000.000000001,2024-25,Kharif
+Uttarakhand,Rice,Kharif,206999.99999999997,2024-25,Kharif
+West Bengal,Rice,Kharif,4200000.0,2024-25,Kharif
+Andhra Pradesh,Maize,Kharif,140000.0,2024-25,Kharif
+Assam,Maize,Kharif,42000.0,2024-25,Kharif
+Bihar,Maize,Kharif,190000.0,2024-25,Kharif
+Chhattisgarh,Maize,Kharif,117000.0,2024-25,Kharif
+Gujarat,Maize,Kharif,305000.0,2024-25,Kharif
+Haryana,Maize,Kharif,7000.000000000001,2024-25,Kharif
+Himachal Pradesh,Maize,Kharif,252999.99999999997,2024-25,Kharif
+Jharkhand,Maize,Kharif,252999.99999999997,2024-25,Kharif
+Karnataka,Maize,Kharif,1545000.0,2024-25,Kharif
+Madhya Pradesh,Maize,Kharif,2080000.0,2024-25,Kharif
+Maharashtra,Maize,Kharif,1107000.0,2024-25,Kharif
+Odisha,Maize,Kharif,70000.0,2024-25,Kharif
+Punjab,Maize,Kharif,86000.0,2024-25,Kharif
+Rajasthan,Maize,Kharif,949000.0,2024-25,Kharif
+Tamil Nadu,Maize,Kharif,227999.99999999997,2024-25,Kharif
+Telangana,Maize,Kharif,223000.0,2024-25,Kharif
+Uttar Pradesh,Maize,Kharif,287000.0,2024-25,Kharif
+Uttarakhand,Maize,Kharif,17000.0,2024-25,Kharif
+West Bengal,Maize,Kharif,35000.0,2024-25,Kharif
+Andhra Pradesh,Jowar,Kharif,5000.0,2024-25,Kharif
+Bihar,Jowar,Kharif,1000.0,2024-25,Kharif
+Gujarat,Jowar,Kharif,451999.99999999994,2024-25,Kharif
+Haryana,Jowar,Kharif,139000.0,2024-25,Kharif
+Jharkhand,Jowar,Kharif,2000.0,2024-25,Kharif
+Karnataka,Jowar,Kharif,60000.0,2024-25,Kharif
+Madhya Pradesh,Jowar,Kharif,90000.0,2024-25,Kharif
+Maharashtra,Jowar,Kharif,108000.0,2024-25,Kharif
+Odisha,Jowar,Kharif,1000.0,2024-25,Kharif
+Rajasthan,Jowar,Kharif,605000.0,2024-25,Kharif
+Tamil Nadu,Jowar,Kharif,167000.0,2024-25,Kharif
+Telangana,Jowar,Kharif,18000.0,2024-25,Kharif
+Uttar Pradesh,Jowar,Kharif,268000.0,2024-25,Kharif
+Andhra Pradesh,Bajra,Kharif,25000.0,2024-25,Kharif
+Bihar,Bajra,Kharif,3000.0,2024-25,Kharif
+Gujarat,Bajra,Kharif,227000.0,2024-25,Kharif
+Haryana,Bajra,Kharif,470000.0,2024-25,Kharif
+Jharkhand,Bajra,Kharif,1000.0,2024-25,Kharif
+Karnataka,Bajra,Kharif,138000.0,2024-25,Kharif
+Madhya Pradesh,Bajra,Kharif,284000.0,2024-25,Kharif
+Maharashtra,Bajra,Kharif,399000.0,2024-25,Kharif
+Odisha,Bajra,Kharif,1000.0,2024-25,Kharif
+Punjab,Bajra,Kharif,1000.0,2024-25,Kharif
+Rajasthan,Bajra,Kharif,4227000.0,2024-25,Kharif
+Tamil Nadu,Bajra,Kharif,40000.0,2024-25,Kharif
+Uttar Pradesh,Bajra,Kharif,903999.9999999999,2024-25,Kharif
+Andhra Pradesh,Ragi,Kharif,20000.0,2024-25,Kharif
+Bihar,Ragi,Kharif,2000.0,2024-25,Kharif
+Chhattisgarh,Ragi,Kharif,4000.0,2024-25,Kharif
+Gujarat,Ragi,Kharif,9000.0,2024-25,Kharif
+Himachal Pradesh,Ragi,Kharif,1000.0,2024-25,Kharif
+Jharkhand,Ragi,Kharif,35000.0,2024-25,Kharif
+Karnataka,Ragi,Kharif,694000.0,2024-25,Kharif
+Maharashtra,Ragi,Kharif,67000.0,2024-25,Kharif
+Odisha,Ragi,Kharif,41000.0,2024-25,Kharif
+Tamil Nadu,Ragi,Kharif,53000.0,2024-25,Kharif
+Uttarakhand,Ragi,Kharif,63000.0,2024-25,Kharif
+West Bengal,Ragi,Kharif,6000.0,2024-25,Kharif
+Andhra Pradesh,Small Millets,Kharif,22000.0,2024-25,Kharif
+Assam,Small Millets,Kharif,5000.0,2024-25,Kharif
+Bihar,Small Millets,Kharif,2000.0,2024-25,Kharif
+Chhattisgarh,Small Millets,Kharif,40000.0,2024-25,Kharif
+Gujarat,Small Millets,Kharif,14000.000000000002,2024-25,Kharif
+Himachal Pradesh,Small Millets,Kharif,2000.0,2024-25,Kharif
+Karnataka,Small Millets,Kharif,40000.0,2024-25,Kharif
+Madhya Pradesh,Small Millets,Kharif,81000.0,2024-25,Kharif
+Maharashtra,Small Millets,Kharif,32000.0,2024-25,Kharif
+Odisha,Small Millets,Kharif,28999.999999999996,2024-25,Kharif
+Rajasthan,Small Millets,Kharif,1000.0,2024-25,Kharif
+Tamil Nadu,Small Millets,Kharif,17000.0,2024-25,Kharif
+Uttar Pradesh,Small Millets,Kharif,15000.0,2024-25,Kharif
+Uttarakhand,Small Millets,Kharif,40000.0,2024-25,Kharif
+West Bengal,Small Millets,Kharif,1000.0,2024-25,Kharif
+Andhra Pradesh,Tur,Kharif,288000.0,2024-25,Kharif
+Assam,Tur,Kharif,6000.0,2024-25,Kharif
+Bihar,Tur,Kharif,14000.000000000002,2024-25,Kharif
+Chhattisgarh,Tur,Kharif,34000.0,2024-25,Kharif
+Gujarat,Tur,Kharif,173000.0,2024-25,Kharif
+Jharkhand,Tur,Kharif,216000.0,2024-25,Kharif
+Karnataka,Tur,Kharif,1560000.0,2024-25,Kharif
+Madhya Pradesh,Tur,Kharif,144000.0,2024-25,Kharif
+Maharashtra,Tur,Kharif,1210000.0,2024-25,Kharif
+Odisha,Tur,Kharif,15000.0,2024-25,Kharif
+Punjab,Tur,Kharif,1000.0,2024-25,Kharif
+Rajasthan,Tur,Kharif,6000.0,2024-25,Kharif
+Tamil Nadu,Tur,Kharif,56999.99999999999,2024-25,Kharif
+Telangana,Tur,Kharif,206999.99999999997,2024-25,Kharif
+Uttar Pradesh,Tur,Kharif,84000.0,2024-25,Kharif
+Uttarakhand,Tur,Kharif,3000.0,2024-25,Kharif
+West Bengal,Tur,Kharif,3000.0,2024-25,Kharif
+Andhra Pradesh,Urad,Kharif,32000.0,2024-25,Kharif
+Assam,Urad,Kharif,57999.99999999999,2024-25,Kharif
+Bihar,Urad,Kharif,6000.0,2024-25,Kharif
+Chhattisgarh,Urad,Kharif,64000.0,2024-25,Kharif
+Gujarat,Urad,Kharif,85000.0,2024-25,Kharif
+Himachal Pradesh,Urad,Kharif,6000.0,2024-25,Kharif
+Jharkhand,Urad,Kharif,114999.99999999999,2024-25,Kharif
+Karnataka,Urad,Kharif,91000.0,2024-25,Kharif
+Madhya Pradesh,Urad,Kharif,433000.0,2024-25,Kharif
+Maharashtra,Urad,Kharif,389000.0,2024-25,Kharif
+Odisha,Urad,Kharif,17000.0,2024-25,Kharif
+Punjab,Urad,Kharif,1000.0,2024-25,Kharif
+Rajasthan,Urad,Kharif,298000.0,2024-25,Kharif
+Tamil Nadu,Urad,Kharif,34000.0,2024-25,Kharif
+Telangana,Urad,Kharif,9000.0,2024-25,Kharif
+Uttar Pradesh,Urad,Kharif,364000.0,2024-25,Kharif
+Uttarakhand,Urad,Kharif,10000.0,2024-25,Kharif
+West Bengal,Urad,Kharif,60000.0,2024-25,Kharif
+Andhra Pradesh,Moong,Kharif,6000.0,2024-25,Kharif
+Assam,Moong,Kharif,13000.0,2024-25,Kharif
+Bihar,Moong,Kharif,6000.0,2024-25,Kharif
+Chhattisgarh,Moong,Kharif,3000.0,2024-25,Kharif
+Gujarat,Moong,Kharif,28999.999999999996,2024-25,Kharif
+Haryana,Moong,Kharif,45000.0,2024-25,Kharif
+Jharkhand,Moong,Kharif,19000.0,2024-25,Kharif
+Karnataka,Moong,Kharif,433000.0,2024-25,Kharif
+Madhya Pradesh,Moong,Kharif,45000.0,2024-25,Kharif
+Maharashtra,Moong,Kharif,231999.99999999997,2024-25,Kharif
+Odisha,Moong,Kharif,1000.0,2024-25,Kharif
+Punjab,Moong,Kharif,5000.0,2024-25,Kharif
+Rajasthan,Moong,Kharif,2396000.0,2024-25,Kharif
+Tamil Nadu,Moong,Kharif,18000.0,2024-25,Kharif
+Telangana,Moong,Kharif,28999.999999999996,2024-25,Kharif
+Uttar Pradesh,Moong,Kharif,25000.0,2024-25,Kharif
+West Bengal,Moong,Kharif,1000.0,2024-25,Kharif
+Andhra Pradesh,Other Pulses,Kharif,9000.0,2024-25,Kharif
+Bihar,Other Pulses,Kharif,9000.0,2024-25,Kharif
+Chhattisgarh,Other Pulses,Kharif,18000.0,2024-25,Kharif
+Gujarat,Other Pulses,Kharif,28999.999999999996,2024-25,Kharif
+Himachal Pradesh,Other Pulses,Kharif,9000.0,2024-25,Kharif
+Jharkhand,Other Pulses,Kharif,25000.0,2024-25,Kharif
+Karnataka,Other Pulses,Kharif,107000.0,2024-25,Kharif
+Madhya Pradesh,Other Pulses,Kharif,6000.0,2024-25,Kharif
+Maharashtra,Other Pulses,Kharif,71000.0,2024-25,Kharif
+Odisha,Other Pulses,Kharif,8000.0,2024-25,Kharif
+Rajasthan,Other Pulses,Kharif,1110000.0,2024-25,Kharif
+Tamil Nadu,Other Pulses,Kharif,74000.0,2024-25,Kharif
+Telangana,Other Pulses,Kharif,1000.0,2024-25,Kharif
+Uttar Pradesh,Other Pulses,Kharif,14000.000000000002,2024-25,Kharif
+Uttarakhand,Other Pulses,Kharif,25000.0,2024-25,Kharif
+West Bengal,Other Pulses,Kharif,1000.0,2024-25,Kharif
+Andhra Pradesh,Groundnut,Kharif,279000.0,2024-25,Kharif
+Bihar,Groundnut,Kharif,1000.0,2024-25,Kharif
+Chhattisgarh,Groundnut,Kharif,17000.0,2024-25,Kharif
+Gujarat,Groundnut,Kharif,1895000.0,2024-25,Kharif
+Haryana,Groundnut,Kharif,13000.0,2024-25,Kharif
+Jharkhand,Groundnut,Kharif,25000.0,2024-25,Kharif
+Karnataka,Groundnut,Kharif,326000.0,2024-25,Kharif
+Madhya Pradesh,Groundnut,Kharif,697000.0,2024-25,Kharif
+Maharashtra,Groundnut,Kharif,147000.0,2024-25,Kharif
+Odisha,Groundnut,Kharif,11000.0,2024-25,Kharif
+Punjab,Groundnut,Kharif,2000.0,2024-25,Kharif
+Rajasthan,Groundnut,Kharif,903999.9999999999,2024-25,Kharif
+Tamil Nadu,Groundnut,Kharif,204999.99999999997,2024-25,Kharif
+Telangana,Groundnut,Kharif,9000.0,2024-25,Kharif
+Uttar Pradesh,Groundnut,Kharif,370000.0,2024-25,Kharif
+West Bengal,Groundnut,Kharif,8000.0,2024-25,Kharif
+Andhra Pradesh,Castorseed,Kharif,36000.0,2024-25,Kharif
+Assam,Castorseed,Kharif,1000.0,2024-25,Kharif
+Gujarat,Castorseed,Kharif,560000.0,2024-25,Kharif
+Haryana,Castorseed,Kharif,1000.0,2024-25,Kharif
+Jharkhand,Castorseed,Kharif,4000.0,2024-25,Kharif
+Karnataka,Castorseed,Kharif,4000.0,2024-25,Kharif
+Maharashtra,Castorseed,Kharif,2000.0,2024-25,Kharif
+Rajasthan,Castorseed,Kharif,173000.0,2024-25,Kharif
+Tamil Nadu,Castorseed,Kharif,5000.0,2024-25,Kharif
+Telangana,Castorseed,Kharif,1000.0,2024-25,Kharif
+Andhra Pradesh,Sesamum,Kharif,8000.0,2024-25,Kharif
+Assam,Sesamum,Kharif,4000.0,2024-25,Kharif
+Bihar,Sesamum,Kharif,1000.0,2024-25,Kharif
+Chhattisgarh,Sesamum,Kharif,14000.000000000002,2024-25,Kharif
+Gujarat,Sesamum,Kharif,45000.0,2024-25,Kharif
+Himachal Pradesh,Sesamum,Kharif,2000.0,2024-25,Kharif
+Jharkhand,Sesamum,Kharif,3000.0,2024-25,Kharif
+Karnataka,Sesamum,Kharif,15000.0,2024-25,Kharif
+Madhya Pradesh,Sesamum,Kharif,278000.0,2024-25,Kharif
+Maharashtra,Sesamum,Kharif,8000.0,2024-25,Kharif
+Odisha,Sesamum,Kharif,7000.000000000001,2024-25,Kharif
+Punjab,Sesamum,Kharif,1000.0,2024-25,Kharif
+Rajasthan,Sesamum,Kharif,210000.0,2024-25,Kharif
+Tamil Nadu,Sesamum,Kharif,18000.0,2024-25,Kharif
+Uttar Pradesh,Sesamum,Kharif,405999.99999999994,2024-25,Kharif
+Uttarakhand,Sesamum,Kharif,2000.0,2024-25,Kharif
+West Bengal,Sesamum,Kharif,1000.0,2024-25,Kharif
+Assam,Nigerseed,Kharif,5000.0,2024-25,Kharif
+Chhattisgarh,Nigerseed,Kharif,22000.0,2024-25,Kharif
+Jharkhand,Nigerseed,Kharif,1000.0,2024-25,Kharif
+Karnataka,Nigerseed,Kharif,1000.0,2024-25,Kharif
+Madhya Pradesh,Nigerseed,Kharif,10000.0,2024-25,Kharif
+Maharashtra,Nigerseed,Kharif,4000.0,2024-25,Kharif
+Odisha,Nigerseed,Kharif,4000.0,2024-25,Kharif
+Andhra Pradesh,Soybean,Kharif,7000.000000000001,2024-25,Kharif
+Bihar,Soybean,Kharif,9000.0,2024-25,Kharif
+Chhattisgarh,Soybean,Kharif,24000.0,2024-25,Kharif
+Gujarat,Soybean,Kharif,293000.0,2024-25,Kharif
+Karnataka,Soybean,Kharif,413999.99999999994,2024-25,Kharif
+Madhya Pradesh,Soybean,Kharif,5777000.0,2024-25,Kharif
+Maharashtra,Soybean,Kharif,5052000.0,2024-25,Kharif
+Rajasthan,Soybean,Kharif,1134000.0,2024-25,Kharif
+Telangana,Soybean,Kharif,162000.0,2024-25,Kharif
+Uttar Pradesh,Soybean,Kharif,32000.0,2024-25,Kharif
+Uttarakhand,Soybean,Kharif,7000.000000000001,2024-25,Kharif
+Andhra Pradesh,Sunflower,Kharif,2000.0,2024-25,Kharif
+Bihar,Sunflower,Kharif,1000.0,2024-25,Kharif
+Karnataka,Sunflower,Kharif,56999.99999999999,2024-25,Kharif
+Maharashtra,Sunflower,Kharif,10000.0,2024-25,Kharif
+Andhra Pradesh,Sugarcane,Kharif,22000.0,2024-25,Kharif
+Assam,Sugarcane,Kharif,28999.999999999996,2024-25,Kharif
+Bihar,Sugarcane,Kharif,208000.0,2024-25,Kharif
+Chhattisgarh,Sugarcane,Kharif,33000.0,2024-25,Kharif
+Gujarat,Sugarcane,Kharif,240000.0,2024-25,Kharif
+Haryana,Sugarcane,Kharif,102000.0,2024-25,Kharif
+Himachal Pradesh,Sugarcane,Kharif,1000.0,2024-25,Kharif
+Karnataka,Sugarcane,Kharif,466000.0,2024-25,Kharif
+Madhya Pradesh,Sugarcane,Kharif,107000.0,2024-25,Kharif
+Maharashtra,Sugarcane,Kharif,1364000.0,2024-25,Kharif
+Odisha,Sugarcane,Kharif,10000.0,2024-25,Kharif
+Punjab,Sugarcane,Kharif,95000.0,2024-25,Kharif
+Rajasthan,Sugarcane,Kharif,5000.0,2024-25,Kharif
+Tamil Nadu,Sugarcane,Kharif,101000.0,2024-25,Kharif
+Telangana,Sugarcane,Kharif,20000.0,2024-25,Kharif
+Uttar Pradesh,Sugarcane,Kharif,2442000.0,2024-25,Kharif
+Uttarakhand,Sugarcane,Kharif,97000.0,2024-25,Kharif
+West Bengal,Sugarcane,Kharif,13000.0,2024-25,Kharif
+Andhra Pradesh,Cotton,Kharif,453000.0,2024-25,Kharif
+Assam,Cotton,Kharif,1000.0,2024-25,Kharif
+Chhattisgarh,Cotton,Kharif,7000.000000000001,2024-25,Kharif
+Gujarat,Cotton,Kharif,2392000.0,2024-25,Kharif
+Haryana,Cotton,Kharif,476000.0,2024-25,Kharif
+Karnataka,Cotton,Kharif,667000.0,2024-25,Kharif
+Madhya Pradesh,Cotton,Kharif,512000.0,2024-25,Kharif
+Maharashtra,Cotton,Kharif,4084000.0000000005,2024-25,Kharif
+Odisha,Cotton,Kharif,147000.0,2024-25,Kharif
+Punjab,Cotton,Kharif,100000.0,2024-25,Kharif
+Rajasthan,Cotton,Kharif,662000.0,2024-25,Kharif
+Tamil Nadu,Cotton,Kharif,56000.00000000001,2024-25,Kharif
+Telangana,Cotton,Kharif,1782000.0,2024-25,Kharif
+Uttar Pradesh,Cotton,Kharif,17000.0,2024-25,Kharif
+Assam,Jute,Kharif,57999.99999999999,2024-25,Kharif
+Bihar,Jute,Kharif,51000.0,2024-25,Kharif
+Odisha,Jute,Kharif,1000.0,2024-25,Kharif
+West Bengal,Jute,Kharif,409999.99999999994,2024-25,Kharif
+Andhra Pradesh,Mesta,Kharif,1000.0,2024-25,Kharif
+Assam,Mesta,Kharif,3000.0,2024-25,Kharif
+Bihar,Mesta,Kharif,13000.0,2024-25,Kharif
+West Bengal,Mesta,Kharif,12000.0,2024-25,Kharif
+Andhra Pradesh,Jute & Mesta,Kharif,1000.0,2024-25,Kharif
+Assam,Jute & Mesta,Kharif,61000.0,2024-25,Kharif
+Bihar,Jute & Mesta,Kharif,64000.0,2024-25,Kharif
+Odisha,Jute & Mesta,Kharif,1000.0,2024-25,Kharif
+West Bengal,Jute & Mesta,Kharif,422000.0,2024-25,Kharif
+Andaman And Nicobar Islands,Rice,Kharif,5000.0,2023-24,Kharif
+Andhra Pradesh,Rice,Rabi,573000.0,2023-24,Rabi
+Arunachal Pradesh,Rice,Kharif,137000.0,2023-24,Kharif
+Arunachal Pradesh,Rice,Rabi,1000.0,2023-24,Rabi
+Assam,Rice,Summer,378000.0,2023-24,Summer
+Bihar,Rice,Summer,60000.0,2023-24,Summer
+Dadra And Nagar Haveli,Rice,Kharif,17000.0,2023-24,Kharif
+Delhi,Rice,Kharif,6000.0,2023-24,Kharif
+Goa,Rice,Kharif,23000.0,2023-24,Kharif
+Goa,Rice,Rabi,9000.0,2023-24,Rabi
+Gujarat,Rice,Summer,95000.0,2023-24,Summer
+Jammu And Kashmir,Rice,Kharif,258000.0,2023-24,Kharif
+Karnataka,Rice,Rabi,43000.0,2023-24,Rabi
+Karnataka,Rice,Summer,61000.0,2023-24,Summer
+Kerala,Rice,Rabi,72000.0,2023-24,Rabi
+Kerala,Rice,Summer,63000.0,2023-24,Summer
+Madhya Pradesh,Rice,Summer,40000.0,2023-24,Summer
+Maharashtra,Rice,Summer,168000.0,2023-24,Summer
+Manipur,Rice,Kharif,6000.0,2023-24,Kharif
+Manipur,Rice,Summer,165000.0,2023-24,Summer
+Meghalaya,Rice,Kharif,95000.0,2023-24,Kharif
+Meghalaya,Rice,Rabi,12000.0,2023-24,Rabi
+Mizoram,Rice,Kharif,24000.0,2023-24,Kharif
+Mizoram,Rice,Rabi,1000.0,2023-24,Rabi
+Nagaland,Rice,Kharif,208000.0,2023-24,Kharif
+Nagaland,Rice,Rabi,2000.0,2023-24,Rabi
+Odisha,Rice,Summer,371000.0,2023-24,Summer
+Puducherry,Rice,Kharif,4000.0,2023-24,Kharif
+Puducherry,Rice,Rabi,10000.0,2023-24,Rabi
+Puducherry,Rice,Summer,5000.0,2023-24,Summer
+Sikkim,Rice,Kharif,6000.0,2023-24,Kharif
+Tamil Nadu,Rice,Rabi,1179000.0,2023-24,Rabi
+Tamil Nadu,Rice,Summer,243000.00000000003,2023-24,Summer
+Telangana,Rice,Rabi,2111000.0,2023-24,Rabi
+Tripura,Rice,Kharif,179000.0,2023-24,Kharif
+Tripura,Rice,Rabi,63000.0,2023-24,Rabi
+Uttar Pradesh,Rice,Summer,36000.0,2023-24,Summer
+Uttarakhand,Rice,Summer,23000.0,2023-24,Summer
+West Bengal,Rice,Summer,1310000.0,2023-24,Summer
+Arunachal Pradesh,Wheat,Rabi,4000.0,2023-24,Rabi
+Assam,Wheat,Rabi,9000.0,2023-24,Rabi
+Bihar,Wheat,Rabi,2276000.0,2023-24,Rabi
+Chandigarh,Wheat,Rabi,1000.0,2023-24,Rabi
+Chhattisgarh,Wheat,Rabi,134000.0,2023-24,Rabi
+Delhi,Wheat,Rabi,17000.0,2023-24,Rabi
+Gujarat,Wheat,Rabi,1246000.0,2023-24,Rabi
+Haryana,Wheat,Rabi,2370000.0,2023-24,Rabi
+Himachal Pradesh,Wheat,Rabi,317000.0,2023-24,Rabi
+Jammu And Kashmir,Wheat,Rabi,284000.0,2023-24,Rabi
+Jharkhand,Wheat,Rabi,227999.99999999997,2023-24,Rabi
+Karnataka,Wheat,Rabi,145000.0,2023-24,Rabi
+Ladakh,Wheat,Rabi,4000.0,2023-24,Rabi
+Madhya Pradesh,Wheat,Rabi,7497000.0,2023-24,Rabi
+Maharashtra,Wheat,Rabi,1047000.0000000001,2023-24,Rabi
+Manipur,Wheat,Rabi,2000.0,2023-24,Rabi
+Nagaland,Wheat,Rabi,1000.0,2023-24,Rabi
+Punjab,Wheat,Rabi,3515999.9999999995,2023-24,Rabi
+Rajasthan,Wheat,Rabi,2740000.0,2023-24,Rabi
+Telangana,Wheat,Rabi,4000.0,2023-24,Rabi
+Uttar Pradesh,Wheat,Rabi,9532000.0,2023-24,Rabi
+Uttarakhand,Wheat,Rabi,268000.0,2023-24,Rabi
+West Bengal,Wheat,Rabi,190000.0,2023-24,Rabi
+Andhra Pradesh,Maize,Rabi,154000.0,2023-24,Rabi
+Arunachal Pradesh,Maize,Kharif,44000.0,2023-24,Kharif
+Arunachal Pradesh,Maize,Rabi,11000.0,2023-24,Rabi
+Assam,Maize,Rabi,62000.0,2023-24,Rabi
+Bihar,Maize,Rabi,558000.0,2023-24,Rabi
+Bihar,Maize,Summer,182000.0,2023-24,Summer
+Gujarat,Maize,Rabi,115999.99999999999,2023-24,Rabi
+Gujarat,Maize,Summer,7000.000000000001,2023-24,Summer
+Jammu And Kashmir,Maize,Kharif,288000.0,2023-24,Kharif
+Jharkhand,Maize,Rabi,10000.0,2023-24,Rabi
+Karnataka,Maize,Rabi,192000.0,2023-24,Rabi
+Karnataka,Maize,Summer,35000.0,2023-24,Summer
+Madhya Pradesh,Maize,Summer,13000.0,2023-24,Summer
+Maharashtra,Maize,Rabi,357000.0,2023-24,Rabi
+Maharashtra,Maize,Summer,60000.0,2023-24,Summer
+Manipur,Maize,Rabi,7000.000000000001,2023-24,Rabi
+Manipur,Maize,Summer,17000.0,2023-24,Summer
+Meghalaya,Maize,Kharif,19000.0,2023-24,Kharif
+Mizoram,Maize,Kharif,6000.0,2023-24,Kharif
+Mizoram,Maize,Rabi,1000.0,2023-24,Rabi
+Nagaland,Maize,Kharif,39000.0,2023-24,Kharif
+Nagaland,Maize,Rabi,5000.0,2023-24,Rabi
+Odisha,Maize,Summer,8000.0,2023-24,Summer
+Rajasthan,Maize,Rabi,19000.0,2023-24,Rabi
+Sikkim,Maize,Kharif,30000.0,2023-24,Kharif
+Tamil Nadu,Maize,Rabi,192000.0,2023-24,Rabi
+Tamil Nadu,Maize,Summer,23000.0,2023-24,Summer
+Telangana,Maize,Rabi,274000.0,2023-24,Rabi
+Tripura,Maize,Kharif,11000.0,2023-24,Kharif
+Tripura,Maize,Rabi,4000.0,2023-24,Rabi
+Uttar Pradesh,Maize,Rabi,15000.0,2023-24,Rabi
+Uttar Pradesh,Maize,Summer,250000.0,2023-24,Summer
+West Bengal,Maize,Rabi,200000.0,2023-24,Rabi
+West Bengal,Maize,Summer,142000.0,2023-24,Summer
+Bihar,Barley,Rabi,9000.0,2023-24,Rabi
+Haryana,Barley,Rabi,12000.0,2023-24,Rabi
+Himachal Pradesh,Barley,Rabi,17000.0,2023-24,Rabi
+Jammu And Kashmir,Barley,Rabi,7000.000000000001,2023-24,Rabi
+Ladakh,Barley,Rabi,10000.0,2023-24,Rabi
+Madhya Pradesh,Barley,Rabi,19000.0,2023-24,Rabi
+Punjab,Barley,Rabi,5000.0,2023-24,Rabi
+Rajasthan,Barley,Rabi,283000.0,2023-24,Rabi
+Uttar Pradesh,Barley,Rabi,170000.0,2023-24,Rabi
+Uttarakhand,Barley,Rabi,18000.0,2023-24,Rabi
+Andhra Pradesh,Jowar,Rabi,97000.0,2023-24,Rabi
+Delhi,Jowar,Kharif,3000.0,2023-24,Kharif
+Gujarat,Jowar,Rabi,23000.0,2023-24,Rabi
+Karnataka,Jowar,Rabi,745000.0,2023-24,Rabi
+Kerala,Jowar,Kharif,1000.0,2023-24,Kharif
+Maharashtra,Jowar,Rabi,1591000.0,2023-24,Rabi
+Maharashtra,Jowar,Summer,38000.0,2023-24,Summer
+Nagaland,Jowar,Kharif,1000.0,2023-24,Kharif
+Tamil Nadu,Jowar,Rabi,183000.0,2023-24,Rabi
+Tamil Nadu,Jowar,Summer,13000.0,2023-24,Summer
+Telangana,Jowar,Rabi,97000.0,2023-24,Rabi
+Andhra Pradesh,Bajra,Summer,3000.0,2023-24,Summer
+Dadra And Nagar Haveli,Bajra,Kharif,1000.0,2023-24,Kharif
+Delhi,Bajra,Kharif,2000.0,2023-24,Kharif
+Gujarat,Bajra,Summer,323000.0,2023-24,Summer
+Jammu And Kashmir,Bajra,Kharif,19000.0,2023-24,Kharif
+Maharashtra,Bajra,Summer,37000.0,2023-24,Summer
+Nagaland,Bajra,Kharif,3000.0,2023-24,Kharif
+Rajasthan,Bajra,Summer,31000.0,2023-24,Summer
+Tamil Nadu,Bajra,Summer,14000.000000000002,2023-24,Summer
+Telangana,Bajra,Kharif,5000.0,2023-24,Kharif
+Arunachal Pradesh,Ragi,Kharif,28000.000000000004,2023-24,Kharif
+Assam,Ragi,Kharif,1000.0,2023-24,Kharif
+Dadra And Nagar Haveli,Ragi,Kharif,1000.0,2023-24,Kharif
+Sikkim,Ragi,Kharif,2000.0,2023-24,Kharif
+Meghalaya,Small Millets,Kharif,3000.0,2023-24,Kharif
+Nagaland,Small Millets,Kharif,14000.000000000002,2023-24,Kharif
+Tripura,Small Millets,Kharif,1000.0,2023-24,Kharif
+Arunachal Pradesh,Tur,Kharif,1000.0,2023-24,Kharif
+Haryana,Tur,Kharif,1000.0,2023-24,Kharif
+Meghalaya,Tur,Kharif,1000.0,2023-24,Kharif
+Nagaland,Tur,Kharif,1000.0,2023-24,Kharif
+Tripura,Tur,Kharif,4000.0,2023-24,Kharif
+Andhra Pradesh,Gram,Rabi,302000.0,2023-24,Rabi
+Assam,Gram,Rabi,3000.0,2023-24,Rabi
+Bihar,Gram,Rabi,81000.0,2023-24,Rabi
+Chhattisgarh,Gram,Rabi,254999.99999999997,2023-24,Rabi
+Gujarat,Gram,Rabi,622000.0,2023-24,Rabi
+Haryana,Gram,Rabi,11000.0,2023-24,Rabi
+Jharkhand,Gram,Rabi,239000.0,2023-24,Rabi
+Karnataka,Gram,Rabi,638000.0,2023-24,Rabi
+Madhya Pradesh,Gram,Rabi,2110000.0,2023-24,Rabi
+Maharashtra,Gram,Rabi,2688000.0,2023-24,Rabi
+Manipur,Gram,Rabi,1000.0,2023-24,Rabi
+Meghalaya,Gram,Rabi,2000.0,2023-24,Rabi
+Nagaland,Gram,Rabi,1000.0,2023-24,Rabi
+Odisha,Gram,Rabi,38000.0,2023-24,Rabi
+Punjab,Gram,Rabi,1000.0,2023-24,Rabi
+Rajasthan,Gram,Rabi,1775000.0,2023-24,Rabi
+Tamil Nadu,Gram,Rabi,3000.0,2023-24,Rabi
+Telangana,Gram,Rabi,97000.0,2023-24,Rabi
+Uttar Pradesh,Gram,Rabi,682000.0,2023-24,Rabi
+Uttarakhand,Gram,Rabi,1000.0,2023-24,Rabi
+West Bengal,Gram,Rabi,39000.0,2023-24,Rabi
+Andhra Pradesh,Urad,Rabi,274000.0,2023-24,Rabi
+Arunachal Pradesh,Urad,Kharif,1000.0,2023-24,Kharif
+Arunachal Pradesh,Urad,Rabi,1000.0,2023-24,Rabi
+Assam,Urad,Rabi,55000.00000000001,2023-24,Rabi
+Assam,Urad,Summer,11000.0,2023-24,Summer
+Chhattisgarh,Urad,Rabi,3000.0,2023-24,Rabi
+Gujarat,Urad,Summer,21000.0,2023-24,Summer
+Jammu And Kashmir,Urad,Kharif,11000.0,2023-24,Kharif
+Karnataka,Urad,Rabi,4000.0,2023-24,Rabi
+Madhya Pradesh,Urad,Summer,60000.0,2023-24,Summer
+Maharashtra,Urad,Summer,1000.0,2023-24,Summer
+Manipur,Urad,Kharif,1000.0,2023-24,Kharif
+Odisha,Urad,Summer,20000.0,2023-24,Summer
+Sikkim,Urad,Kharif,2000.0,2023-24,Kharif
+Tamil Nadu,Urad,Rabi,231000.0,2023-24,Rabi
+Tamil Nadu,Urad,Summer,87000.0,2023-24,Summer
+Telangana,Urad,Rabi,14000.000000000002,2023-24,Rabi
+Tripura,Urad,Kharif,3000.0,2023-24,Kharif
+Tripura,Urad,Rabi,3000.0,2023-24,Rabi
+Uttar Pradesh,Urad,Summer,66000.0,2023-24,Summer
+West Bengal,Urad,Rabi,3000.0,2023-24,Rabi
+Andhra Pradesh,Moong,Rabi,55000.00000000001,2023-24,Rabi
+Arunachal Pradesh,Moong,Kharif,1000.0,2023-24,Kharif
+Assam,Moong,Rabi,13000.0,2023-24,Rabi
+Assam,Moong,Summer,6000.0,2023-24,Summer
+Bihar,Moong,Summer,159000.0,2023-24,Summer
+Chhattisgarh,Moong,Rabi,1000.0,2023-24,Rabi
+Gujarat,Moong,Rabi,24000.0,2023-24,Rabi
+Gujarat,Moong,Summer,46000.0,2023-24,Summer
+Haryana,Moong,Summer,6000.0,2023-24,Summer
+Jammu And Kashmir,Moong,Kharif,1000.0,2023-24,Kharif
+Karnataka,Moong,Rabi,14000.000000000002,2023-24,Rabi
+Madhya Pradesh,Moong,Summer,1137000.0,2023-24,Summer
+Maharashtra,Moong,Summer,14000.000000000002,2023-24,Summer
+Nagaland,Moong,Kharif,1000.0,2023-24,Kharif
+Odisha,Moong,Summer,212000.0,2023-24,Summer
+Punjab,Moong,Summer,68000.0,2023-24,Summer
+Rajasthan,Moong,Summer,3000.0,2023-24,Summer
+Tamil Nadu,Moong,Rabi,22000.0,2023-24,Rabi
+Tamil Nadu,Moong,Summer,88000.0,2023-24,Summer
+Telangana,Moong,Rabi,7000.000000000001,2023-24,Rabi
+Tripura,Moong,Kharif,1000.0,2023-24,Kharif
+Tripura,Moong,Rabi,1000.0,2023-24,Rabi
+Uttar Pradesh,Moong,Summer,72000.0,2023-24,Summer
+West Bengal,Moong,Rabi,1000.0,2023-24,Rabi
+West Bengal,Moong,Summer,63000.0,2023-24,Summer
+Assam,Lentil,Rabi,27000.0,2023-24,Rabi
+Bihar,Lentil,Rabi,140000.0,2023-24,Rabi
+Chhattisgarh,Lentil,Rabi,13000.0,2023-24,Rabi
+Jharkhand,Lentil,Rabi,57999.99999999999,2023-24,Rabi
+Madhya Pradesh,Lentil,Rabi,715000.0,2023-24,Rabi
+Manipur,Lentil,Rabi,1000.0,2023-24,Rabi
+Odisha,Lentil,Rabi,15000.0,2023-24,Rabi
+Rajasthan,Lentil,Rabi,27000.0,2023-24,Rabi
+Tripura,Lentil,Rabi,1000.0,2023-24,Rabi
+Uttar Pradesh,Lentil,Rabi,577000.0,2023-24,Rabi
+Uttarakhand,Lentil,Rabi,10000.0,2023-24,Rabi
+West Bengal,Lentil,Rabi,158000.0,2023-24,Rabi
+Andhra Pradesh,Other Pulses,Rabi,34000.0,2023-24,Rabi
+Arunachal Pradesh,Other Pulses,Kharif,3000.0,2023-24,Kharif
+Arunachal Pradesh,Other Pulses,Rabi,6000.0,2023-24,Rabi
+Assam,Other Pulses,Rabi,42000.0,2023-24,Rabi
+Bihar,Other Pulses,Rabi,55000.00000000001,2023-24,Rabi
+Chhattisgarh,Other Pulses,Rabi,154000.0,2023-24,Rabi
+Goa,Other Pulses,Rabi,4000.0,2023-24,Rabi
+Gujarat,Other Pulses,Rabi,22000.0,2023-24,Rabi
+Haryana,Other Pulses,Kharif,1000.0,2023-24,Kharif
+Haryana,Other Pulses,Rabi,2000.0,2023-24,Rabi
+Himachal Pradesh,Other Pulses,Rabi,13000.0,2023-24,Rabi
+Jammu And Kashmir,Other Pulses,Kharif,19000.0,2023-24,Kharif
+Jammu And Kashmir,Other Pulses,Rabi,1000.0,2023-24,Rabi
+Jharkhand,Other Pulses,Rabi,70000.0,2023-24,Rabi
+Karnataka,Other Pulses,Rabi,107000.0,2023-24,Rabi
+Kerala,Other Pulses,Rabi,1000.0,2023-24,Rabi
+Ladakh,Other Pulses,Kharif,1000.0,2023-24,Kharif
+Madhya Pradesh,Other Pulses,Rabi,129000.0,2023-24,Rabi
+Maharashtra,Other Pulses,Rabi,110000.00000000001,2023-24,Rabi
+Manipur,Other Pulses,Kharif,2000.0,2023-24,Kharif
+Manipur,Other Pulses,Rabi,25000.0,2023-24,Rabi
+Meghalaya,Other Pulses,Rabi,5000.0,2023-24,Rabi
+Mizoram,Other Pulses,Kharif,1000.0,2023-24,Kharif
+Mizoram,Other Pulses,Rabi,2000.0,2023-24,Rabi
+Nagaland,Other Pulses,Kharif,16000.0,2023-24,Kharif
+Nagaland,Other Pulses,Rabi,14000.000000000002,2023-24,Rabi
+Odisha,Other Pulses,Rabi,163000.0,2023-24,Rabi
+Rajasthan,Other Pulses,Rabi,14000.000000000002,2023-24,Rabi
+Sikkim,Other Pulses,Kharif,4000.0,2023-24,Kharif
+Tamil Nadu,Other Pulses,Rabi,120000.0,2023-24,Rabi
+Telangana,Other Pulses,Rabi,4000.0,2023-24,Rabi
+Tripura,Other Pulses,Kharif,4000.0,2023-24,Kharif
+Tripura,Other Pulses,Rabi,5000.0,2023-24,Rabi
+Uttar Pradesh,Other Pulses,Rabi,468000.0,2023-24,Rabi
+Uttarakhand,Other Pulses,Rabi,5000.0,2023-24,Rabi
+West Bengal,Other Pulses,Rabi,108000.0,2023-24,Rabi
+Andhra Pradesh,Groundnut,Rabi,70000.0,2023-24,Rabi
+Arunachal Pradesh,Groundnut,Kharif,1000.0,2023-24,Kharif
+Gujarat,Groundnut,Summer,60000.0,2023-24,Summer
+Karnataka,Groundnut,Rabi,100000.0,2023-24,Rabi
+Karnataka,Groundnut,Summer,14000.000000000002,2023-24,Summer
+Madhya Pradesh,Groundnut,Summer,11000.0,2023-24,Summer
+Maharashtra,Groundnut,Summer,81000.0,2023-24,Summer
+Manipur,Groundnut,Summer,3000.0,2023-24,Summer
+Nagaland,Groundnut,Kharif,2000.0,2023-24,Kharif
+Odisha,Groundnut,Summer,28000.000000000004,2023-24,Summer
+Rajasthan,Groundnut,Summer,7000.000000000001,2023-24,Summer
+Tamil Nadu,Groundnut,Rabi,85000.0,2023-24,Rabi
+Tamil Nadu,Groundnut,Summer,44000.0,2023-24,Summer
+Telangana,Groundnut,Rabi,82000.0,2023-24,Rabi
+Tripura,Groundnut,Rabi,1000.0,2023-24,Rabi
+West Bengal,Groundnut,Rabi,4000.0,2023-24,Rabi
+West Bengal,Groundnut,Summer,73000.0,2023-24,Summer
+Madhya Pradesh,Castorseed,Kharif,2000.0,2023-24,Kharif
+Odisha,Castorseed,Kharif,7000.000000000001,2023-24,Kharif
+Andhra Pradesh,Sesamum,Rabi,25000.0,2023-24,Rabi
+Arunachal Pradesh,Sesamum,Kharif,2000.0,2023-24,Kharif
+Assam,Sesamum,Summer,4000.0,2023-24,Summer
+Bihar,Sesamum,Rabi,1000.0,2023-24,Rabi
+Gujarat,Sesamum,Summer,114999.99999999999,2023-24,Summer
+Haryana,Sesamum,Kharif,1000.0,2023-24,Kharif
+Jammu And Kashmir,Sesamum,Kharif,4000.0,2023-24,Kharif
+Maharashtra,Sesamum,Rabi,1000.0,2023-24,Rabi
+Maharashtra,Sesamum,Summer,22000.0,2023-24,Summer
+Meghalaya,Sesamum,Rabi,2000.0,2023-24,Rabi
+Mizoram,Sesamum,Kharif,1000.0,2023-24,Kharif
+Nagaland,Sesamum,Kharif,2000.0,2023-24,Kharif
+Odisha,Sesamum,Summer,12000.0,2023-24,Summer
+Tamil Nadu,Sesamum,Rabi,6000.0,2023-24,Rabi
+Tamil Nadu,Sesamum,Summer,44000.0,2023-24,Summer
+Telangana,Sesamum,Rabi,14000.000000000002,2023-24,Rabi
+Tripura,Sesamum,Kharif,5000.0,2023-24,Kharif
+West Bengal,Sesamum,Summer,276000.0,2023-24,Summer
+Andhra Pradesh,Nigerseed,Kharif,1000.0,2023-24,Kharif
+Gujarat,Nigerseed,Kharif,1000.0,2023-24,Kharif
+West Bengal,Nigerseed,Kharif,1000.0,2023-24,Kharif
+Arunachal Pradesh,Soybean,Kharif,4000.0,2023-24,Kharif
+Manipur,Soybean,Kharif,3000.0,2023-24,Kharif
+Meghalaya,Soybean,Kharif,2000.0,2023-24,Kharif
+Mizoram,Soybean,Kharif,1000.0,2023-24,Kharif
+Nagaland,Soybean,Kharif,14000.000000000002,2023-24,Kharif
+Tamil Nadu,Soybean,Kharif,2000.0,2023-24,Kharif
+Andhra Pradesh,Sunflower,Rabi,2000.0,2023-24,Rabi
+Arunachal Pradesh,Sunflower,Kharif,1000.0,2023-24,Kharif
+Bihar,Sunflower,Rabi,2000.0,2023-24,Rabi
+Bihar,Sunflower,Summer,4000.0,2023-24,Summer
+Haryana,Sunflower,Rabi,15000.0,2023-24,Rabi
+Jharkhand,Sunflower,Rabi,2000.0,2023-24,Rabi
+Karnataka,Sunflower,Rabi,15000.0,2023-24,Rabi
+Karnataka,Sunflower,Summer,2000.0,2023-24,Summer
+Maharashtra,Sunflower,Rabi,2000.0,2023-24,Rabi
+Maharashtra,Sunflower,Summer,1000.0,2023-24,Summer
+Odisha,Sunflower,Summer,18000.0,2023-24,Summer
+Punjab,Sunflower,Rabi,1000.0,2023-24,Rabi
+Tamil Nadu,Sunflower,Kharif,1000.0,2023-24,Kharif
+Tamil Nadu,Sunflower,Rabi,5000.0,2023-24,Rabi
+Telangana,Sunflower,Rabi,9000.0,2023-24,Rabi
+Uttar Pradesh,Sunflower,Summer,2000.0,2023-24,Summer
+West Bengal,Sunflower,Summer,4000.0,2023-24,Summer
+Andhra Pradesh,Rapeseed & Mustard,Rabi,1000.0,2023-24,Rabi
+Arunachal Pradesh,Rapeseed & Mustard,Rabi,28999.999999999996,2023-24,Rabi
+Assam,Rapeseed & Mustard,Rabi,320000.0,2023-24,Rabi
+Bihar,Rapeseed & Mustard,Rabi,97000.0,2023-24,Rabi
+Chhattisgarh,Rapeseed & Mustard,Rabi,28000.000000000004,2023-24,Rabi
+Delhi,Rapeseed & Mustard,Rabi,5000.0,2023-24,Rabi
+Gujarat,Rapeseed & Mustard,Rabi,277000.0,2023-24,Rabi
+Haryana,Rapeseed & Mustard,Rabi,741000.0,2023-24,Rabi
+Himachal Pradesh,Rapeseed & Mustard,Rabi,8000.0,2023-24,Rabi
+Jammu And Kashmir,Rapeseed & Mustard,Rabi,41000.0,2023-24,Rabi
+Jharkhand,Rapeseed & Mustard,Rabi,413999.99999999994,2023-24,Rabi
+Karnataka,Rapeseed & Mustard,Rabi,4000.0,2023-24,Rabi
+Ladakh,Rapeseed & Mustard,Rabi,1000.0,2023-24,Rabi
+Madhya Pradesh,Rapeseed & Mustard,Rabi,1335000.0,2023-24,Rabi
+Maharashtra,Rapeseed & Mustard,Rabi,19000.0,2023-24,Rabi
+Manipur,Rapeseed & Mustard,Rabi,31000.0,2023-24,Rabi
+Meghalaya,Rapeseed & Mustard,Rabi,10000.0,2023-24,Rabi
+Nagaland,Rapeseed & Mustard,Rabi,16000.0,2023-24,Rabi
+Odisha,Rapeseed & Mustard,Rabi,21000.0,2023-24,Rabi
+Punjab,Rapeseed & Mustard,Rabi,43000.0,2023-24,Rabi
+Rajasthan,Rapeseed & Mustard,Rabi,3765999.9999999995,2023-24,Rabi
+Sikkim,Rapeseed & Mustard,Rabi,2000.0,2023-24,Rabi
+Tripura,Rapeseed & Mustard,Rabi,7000.000000000001,2023-24,Rabi
+Uttar Pradesh,Rapeseed & Mustard,Rabi,1311000.0,2023-24,Rabi
+Uttarakhand,Rapeseed & Mustard,Rabi,24000.0,2023-24,Rabi
+West Bengal,Rapeseed & Mustard,Rabi,633000.0,2023-24,Rabi
+Assam,Linseed,Rabi,5000.0,2023-24,Rabi
+Bihar,Linseed,Rabi,6000.0,2023-24,Rabi
+Chhattisgarh,Linseed,Rabi,8000.0,2023-24,Rabi
+Jharkhand,Linseed,Rabi,24000.0,2023-24,Rabi
+Madhya Pradesh,Linseed,Rabi,49000.0,2023-24,Rabi
+Maharashtra,Linseed,Rabi,7000.000000000001,2023-24,Rabi
+Nagaland,Linseed,Rabi,3000.0,2023-24,Rabi
+Odisha,Linseed,Rabi,8000.0,2023-24,Rabi
+Rajasthan,Linseed,Rabi,12000.0,2023-24,Rabi
+Uttar Pradesh,Linseed,Rabi,49000.0,2023-24,Rabi
+West Bengal,Linseed,Rabi,3000.0,2023-24,Rabi
+Andhra Pradesh,Safflower,Rabi,2000.0,2023-24,Rabi
+Karnataka,Safflower,Rabi,17000.0,2023-24,Rabi
+Maharashtra,Safflower,Rabi,41000.0,2023-24,Rabi
+Odisha,Safflower,Rabi,1000.0,2023-24,Rabi
+Telangana,Safflower,Rabi,4000.0,2023-24,Rabi
+Arunachal Pradesh,Sugarcane,Kharif,2000.0,2023-24,Kharif
+Kerala,Sugarcane,Kharif,1000.0,2023-24,Kharif
+Manipur,Sugarcane,Kharif,5000.0,2023-24,Kharif
+Mizoram,Sugarcane,Kharif,1000.0,2023-24,Kharif
+Nagaland,Sugarcane,Kharif,3000.0,2023-24,Kharif
+Puducherry,Sugarcane,Kharif,1000.0,2023-24,Kharif
+Tripura,Sugarcane,Kharif,1000.0,2023-24,Kharif
+Meghalaya,Cotton,Kharif,2000.0,2023-24,Kharif
+Puducherry,Cotton,Kharif,1000.0,2023-24,Kharif
+Meghalaya,Jute,Kharif,3000.0,2023-24,Kharif
+Nagaland,Jute,Kharif,3000.0,2023-24,Kharif
+Meghalaya,Mesta,Kharif,4000.0,2023-24,Kharif
+Nagaland,Mesta,Kharif,2000.0,2023-24,Kharif
+Odisha,Mesta,Kharif,4000.0,2023-24,Kharif
+Meghalaya,Jute & Mesta,Kharif,8000.0,2023-24,Kharif
+Nagaland,Jute & Mesta,Kharif,5000.0,2023-24,Kharif
+Tripura,Jute & Mesta,Kharif,1000.0,2023-24,Kharif
+Andhra Pradesh,Tobacco,Kharif,84000.0,2023-24,Kharif
+Bihar,Tobacco,Kharif,11000.0,2023-24,Kharif
+Gujarat,Tobacco,Kharif,189000.0,2023-24,Kharif
+Karnataka,Tobacco,Kharif,77000.0,2023-24,Kharif
+Maharashtra,Tobacco,Kharif,1000.0,2023-24,Kharif
+Meghalaya,Tobacco,Kharif,1000.0,2023-24,Kharif
+Tamil Nadu,Tobacco,Kharif,2000.0,2023-24,Kharif
+Telangana,Tobacco,Kharif,5000.0,2023-24,Kharif
+Uttar Pradesh,Tobacco,Kharif,28000.000000000004,2023-24,Kharif
+West Bengal,Tobacco,Kharif,12000.0,2023-24,Kharif
+Bihar,Sannhemp,Kharif,1000.0,2023-24,Kharif
+Odisha,Sannhemp,Kharif,6000.0,2023-24,Kharif
+Uttar Pradesh,Sannhemp,Kharif,2000.0,2023-24,Kharif
+Gujarat,Guarseed,Kharif,103000.0,2023-24,Kharif
+Haryana,Guarseed,Kharif,93000.0,2023-24,Kharif
+Punjab,Guarseed,Kharif,9000.0,2023-24,Kharif
+Rajasthan,Guarseed,Kharif,2882000.0,2023-24,Kharif
+Uttar Pradesh,Guarseed,Kharif,2000.0,2023-24,Kharif
+Chhattisgarh,Barley,Rabi,1000.0,2022-23,Rabi
+Chhattisgarh,Jowar,Kharif,1000.0,2022-23,Kharif
+Himachal Pradesh,Bajra,Kharif,1000.0,2022-23,Kharif
+Karnataka,Bajra,Summer,12000.0,2022-23,Summer
+Telangana,Small Millets,Kharif,1000.0,2022-23,Kharif
+Manipur,Tur,Kharif,1000.0,2022-23,Kharif
+Puducherry,Moong,Summer,1000.0,2022-23,Summer
+Punjab,Lentil,Rabi,1000.0,2022-23,Rabi
+Punjab,Other Pulses,Rabi,3000.0,2022-23,Rabi
+Sikkim,Other Pulses,Rabi,2000.0,2022-23,Rabi
+Uttarakhand,Groundnut,Kharif,1000.0,2022-23,Kharif
+Assam,Sesamum,Rabi,14000.000000000002,2022-23,Rabi
+Puducherry,Sesamum,Summer,1000.0,2022-23,Summer
+Jharkhand,Soybean,Kharif,1000.0,2022-23,Kharif
+Sikkim,Soybean,Kharif,3000.0,2022-23,Kharif
+Gujarat,Sunflower,Rabi,2000.0,2022-23,Rabi
+Tamil Nadu,Sunflower,Summer,1000.0,2022-23,Summer
+Mizoram,Rapeseed & Mustard,Rabi,1000.0,2022-23,Rabi
+Telangana,Rapeseed & Mustard,Rabi,1000.0,2022-23,Rabi
+Karnataka,Linseed,Rabi,1000.0,2022-23,Rabi
+Chhattisgarh,Sannhemp,Kharif,1000.0,2022-23,Kharif
+Karnataka,Sannhemp,Kharif,2000.0,2022-23,Kharif
+Rajasthan,Sannhemp,Kharif,1000.0,2022-23,Kharif
+Assam,Rice,Rabi,370000.0,2021-22,Rabi
+Bihar,Rice,Rabi,54000.0,2021-22,Rabi
+Daman And Diu,Rice,Kharif,1000.0,2021-22,Kharif
+Gujarat,Rice,Rabi,74000.0,2021-22,Rabi
+Maharashtra,Rice,Rabi,103000.0,2021-22,Rabi
+Manipur,Rice,Rabi,195000.0,2021-22,Rabi
+Odisha,Rice,Rabi,299000.0,2021-22,Rabi
+Uttar Pradesh,Rice,Rabi,27000.0,2021-22,Rabi
+Uttarakhand,Rice,Rabi,24000.0,2021-22,Rabi
+West Bengal,Rice,Rabi,1300000.0,2021-22,Rabi
+Manipur,Maize,Kharif,16000.0,2021-22,Kharif
+Odisha,Maize,Rabi,4000.0,2021-22,Rabi
+Telangana,Ragi,Kharif,1000.0,2021-22,Kharif
+Arunachal Pradesh,Small Millets,Kharif,27000.0,2021-22,Kharif
+Jammu And Kashmir,Small Millets,Kharif,2000.0,2021-22,Kharif
+Gujarat,Urad,Rabi,26000.0,2021-22,Rabi
+Madhya Pradesh,Urad,Rabi,82000.0,2021-22,Rabi
+Odisha,Urad,Rabi,12000.0,2021-22,Rabi
+Uttar Pradesh,Urad,Rabi,47000.0,2021-22,Rabi
+Bihar,Moong,Rabi,157000.0,2021-22,Rabi
+Madhya Pradesh,Moong,Rabi,850000.0,2021-22,Rabi
+Maharashtra,Moong,Rabi,25000.0,2021-22,Rabi
+Odisha,Moong,Rabi,151000.0,2021-22,Rabi
+Puducherry,Moong,Rabi,1000.0,2021-22,Rabi
+Punjab,Moong,Rabi,52000.0,2021-22,Rabi
+Uttar Pradesh,Moong,Rabi,47000.0,2021-22,Rabi
+Haryana,Lentil,Rabi,1000.0,2021-22,Rabi
+Gujarat,Groundnut,Rabi,61000.0,2021-22,Rabi
+Madhya Pradesh,Groundnut,Rabi,3000.0,2021-22,Rabi
+Maharashtra,Groundnut,Rabi,88000.0,2021-22,Rabi
+Manipur,Groundnut,Kharif,3000.0,2021-22,Kharif
+Odisha,Groundnut,Rabi,24000.0,2021-22,Rabi
+Tripura,Groundnut,Kharif,1000.0,2021-22,Kharif
+Kerala,Sesamum,Kharif,1000.0,2021-22,Kharif
+Meghalaya,Sesamum,Kharif,2000.0,2021-22,Kharif
+Puducherry,Sesamum,Kharif,1000.0,2021-22,Kharif
+Telangana,Sesamum,Kharif,34000.0,2021-22,Kharif
+Odisha,Sunflower,Rabi,15000.0,2021-22,Rabi
+Uttar Pradesh,Sunflower,Rabi,4000.0,2021-22,Rabi
+West Bengal,Sunflower,Rabi,4000.0,2021-22,Rabi
+Goa,Sugarcane,Kharif,1000.0,2021-22,Kharif
+Tripura,Cotton,Kharif,1000.0,2021-22,Kharif
+Madhya Pradesh,Rice,Rabi,37000.0,2020-21,Rabi
+Madhya Pradesh,Maize,Rabi,22000.0,2020-21,Rabi
+Maharashtra,Barley,Rabi,63000.0,2020-21,Rabi
+Nagaland,Barley,Rabi,1000.0,2020-21,Rabi
+Sikkim,Small Millets,Kharif,2000.0,2020-21,Kharif
+Kerala,Gram,Rabi,1000.0,2020-21,Rabi
+Nagaland,Urad,Rabi,1000.0,2020-21,Rabi
+Rajasthan,Moong,Rabi,4000.0,2020-21,Rabi
+Nagaland,Lentil,Rabi,2000.0,2020-21,Rabi
+Rajasthan,Groundnut,Rabi,4000.0,2020-21,Rabi
+Himachal Pradesh,Soybean,Kharif,1000.0,2020-21,Kharif
+Nagaland,Sunflower,Rabi,2000.0,2020-21,Rabi
+Arunachal Pradesh,Safflower,Rabi,1000.0,2020-21,Rabi
+Jharkhand,Safflower,Rabi,1000.0,2020-21,Rabi
+Chhattisgarh,Mesta,Kharif,1000.0,2020-21,Kharif
+Chhattisgarh,Jute & Mesta,Kharif,1000.0,2020-21,Kharif
