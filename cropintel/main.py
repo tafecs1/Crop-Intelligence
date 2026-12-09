@@ -253,6 +253,11 @@ def sources_probe():
         print(f'🔎 {group}:')
         for f in rep[group]:
             print('   ', {k: v for k, v in f.items() if k != 'examples'}, f.get('examples', ''))
+    c = rep['crida_crawl']
+    print(f"🕸️ CRIDA homepage: {c.get('home_links_matching')} matching links, {c.get('home_direct_cp_pdfs')} direct plan PDFs; "
+          'best pages:')
+    for p in c.get('pages', []):
+        print('   ', p)
     print('📄 contingency plan sample:', rep['crida_sample'])
     print('🤖 Gemini:', rep['gemini'])
 

@@ -16,7 +16,8 @@ CRIDA_INDEX = ['https://www.icar-crida.res.in/contingency.html', 'https://www.ic
                'https://www.icar-crida.res.in/']
 CRIDA_SAMPLE = 'https://www.icar-crida.res.in/CP/Bihar/BR36_Vaishali_28.12.2013.pdf'
 # IMD / ICAR district Agromet Advisory bulletins
-IMD_PAGES = ['https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/district_current_en.php',
+IMD_PAGES = ['https://imdagrimet.gov.in/AGDistrictBulletin.php',
+             'https://icar-crida.res.in/WDU/2026/JULY_2026/NAAS-Bulletin-27-July-2026.pdf','https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/district_current_en.php',
              'https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/englishmain.php',
              'https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/block_current_en.php',
              'https://imdagrimet.gov.in/cropAdvisory_3.php']
@@ -37,11 +38,12 @@ CALENDAR_SCHEMA = {
     'required': ['state', 'district', 'crops']}
 
 CALENDAR_PROMPT = (
-    'This is an ICAR-CRIDA District Agriculture Contingency Plan (India). Extract ONLY what the document states in section 1.12 '
+    'Below is the text of pages from an ICAR-CRIDA District Agriculture Contingency Plan (India); tables may be garbled into '
+    'lines. Extract ONLY what the document states in section 1.12 '
     '"Sowing window for 5 major field crops" (or the equivalent sowing-window table). One item per crop × season × farming '
     'situation. Copy the sowing window words exactly into sowing_window_text, then give start/end month (1-12) and week of month '
     '(1-4) only as written. If a value is not in the document, leave it out. Do not add crops, dates or advice that are not in the '
-    'document. Give the PDF page number where the table is.')
+    'document. Give the PDF page number (from the --- PDF page N --- markers) where each row is.')
 
 
 def fetch(get, url, **kw):
@@ -52,6 +54,38 @@ def fetch(get, url, **kw):
                 'type': r.headers.get('content-type', '')[:40], '_body': r.content}
     except Exception as e:
         return {'url': url, 'status': 'error', 'error': f'{type(e).__name__}: {str(e)[:120]}'}
+
+
+def all_links(html_bytes):
+    html = html_bytes.decode('utf-8', 'replace')
+    return sorted(set(re.findall(r'href=["\']([^"\'#]+)["\']', html, flags=re.I)))
+
+
+def absolute(base, href):
+    from urllib.parse import urljoin
+    return urljoin(base, href.replace(' ', '%20'))
+
+
+def crawl_crida(get, home='https://www.icar-crida.res.in/', limit=40):
+    """Follow homepage links that look like contingency-plan or weekly-bulletin pages (one level) and count the
+    district plan PDFs (/CP/…pdf) and weekly National Agromet Advisory bulletins (WDU/…NAAS…pdf) each page links to."""
+    f = fetch(get, home)
+    body = f.pop('_body', b'')
+    if f.get('status') != 200:
+        return {'home': f, 'pages': []}
+    cands = [absolute(home, h) for h in all_links(body) if re.search(r'contingen|/CP|CP-20|WDU|NAAS|agromet', h, re.I)]
+    direct_cp = [c for c in cands if re.search(r'/CP/.+\.pdf$', c, re.I)]
+    pages = []
+    for u in [c for c in cands if not c.lower().endswith('.pdf')][:limit]:
+        g = fetch(get, u)
+        b = g.pop('_body', b'')
+        links = [absolute(u, h) for h in all_links(b)] if g.get('status') == 200 else []
+        cp = [l for l in links if re.search(r'/CP[^/]*/.+\.pdf$', l, re.I)]
+        naas = [l for l in links if re.search(r'NAAS.*\.pdf$', l, re.I)]
+        pages.append({'url': u, 'status': g.get('status'), 'cp_pdfs': len(cp), 'naas_pdfs': len(naas),
+                      'examples': (cp or naas)[:2]})
+    pages.sort(key=lambda p: -(p['cp_pdfs'] + p['naas_pdfs']))
+    return {'home_links_matching': len(cands), 'home_direct_cp_pdfs': len(direct_cp), 'pages': pages[:12]}
 
 
 def pdf_links(html_bytes):
@@ -75,14 +109,36 @@ def gemini_models(get, key):
     return r.json().get('models', [])
 
 
-def gemini_pdf_json(post, key, model, pdf_bytes, prompt, schema):
-    body = {'contents': [{'parts': [{'inline_data': {'mime_type': 'application/pdf',
-                                                     'data': base64.b64encode(pdf_bytes).decode()}},
-                                    {'text': prompt}]}],
+def sowing_pages(pdf_bytes, pattern=r'sowing\s*window', extra=1):
+    """Text of the pages that hold the sowing-window table (+ the next page), with page numbers. Sending a few pages of text
+    instead of the whole PDF keeps each Gemini call small and fast (the whole 20-page PDF timed out at 180 s)."""
+    import io
+    from pypdf import PdfReader
+    pages = [(i + 1, (p.extract_text() or '')) for i, p in enumerate(PdfReader(io.BytesIO(pdf_bytes)).pages)]
+    hits = [n for n, t in pages if re.search(pattern, t, re.I)]
+    keep = sorted({k for n in hits for k in range(n, n + 1 + extra) if k <= len(pages)})
+    return ''.join(f'\n--- PDF page {n} ---\n{pages[n - 1][1]}' for n in keep), keep, len(pages)
+
+
+def gemini_json(post, key, model, text, prompt, schema, timeout=300):
+    base = {'contents': [{'parts': [{'text': prompt + '\n\nDOCUMENT TEXT:\n' + text}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json', 'responseSchema': schema}}
-    r = post(f'{GEMINI}/models/{model}:generateContent', params={'key': key}, json=body, timeout=180)
-    if r.status_code != 200:
-        raise RuntimeError(f'Gemini HTTP {r.status_code}: {r.text[:300]}')
+    attempts = [dict(base, generationConfig=dict(base['generationConfig'], thinkingConfig={'thinkingBudget': 0})), base, base]
+    last = ''
+    for body in attempts:
+        try:
+            r = post(f'{GEMINI}/models/{model}:generateContent', params={'key': key}, json=body, timeout=timeout)
+        except Exception as e:                                  # timeout / connection – retry once more
+            last = f'{type(e).__name__}'
+            continue
+        if r.status_code == 200:
+            break
+        last = f'Gemini HTTP {r.status_code}: {r.text[:300]}'
+        if r.status_code not in (400, 429, 500, 503):
+            raise RuntimeError(last)
+        time.sleep(5)
+    else:
+        raise RuntimeError(last or 'Gemini call failed')
     j = r.json()
     text = j['candidates'][0]['content']['parts'][0]['text']
     usage = j.get('usageMetadata', {})
@@ -108,6 +164,7 @@ def validate_calendar(rows):
 
 def run(get, post, out_dir, key):
     rep = {'crida_index': [], 'imd': [], 'crida_sample': None, 'gemini': None}
+    rep['crida_crawl'] = crawl_crida(get)
     for u in CRIDA_INDEX:
         f = fetch(get, u)
         body = f.pop('_body', b'')
@@ -133,7 +190,11 @@ def run(get, post, out_dir, key):
             model = pick_model(gemini_models(get, key))
             g = {'ok': True, 'model': model}
             if model and s['is_pdf']:
-                data, usage = gemini_pdf_json(post, key, model, pdf, CALENDAR_PROMPT, CALENDAR_SCHEMA)
+                text, pages, n_pages = sowing_pages(pdf)
+                g.update({'pdf_pages': n_pages, 'pages_sent': pages, 'chars_sent': len(text)})
+                if not text:
+                    raise RuntimeError('no "sowing window" page found in the PDF text')
+                data, usage = gemini_json(post, key, model, text, CALENDAR_PROMPT, CALENDAR_SCHEMA)
                 kept, bad = validate_calendar(data.get('crops', []))
                 g.update({'test_district': f"{data.get('district')}, {data.get('state')}", 'rows_kept': len(kept),
                           'rows_rejected': len(bad), 'tokens': usage.get('totalTokenCount')})
