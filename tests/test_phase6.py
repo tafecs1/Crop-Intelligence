@@ -99,3 +99,23 @@ def test_run_end_to_end_with_fakes_never_leaks_key(tmp_path):
 
 def test_step_registered():
     assert 'sources-probe' in main.STEPS
+
+
+def test_deep_scan_follows_state_pages():
+    def get(url, **k):
+        if url.endswith('Crop_Contingency_Plan.html'):
+            return R(content=b'<a href="cp_bihar.html">Bihar</a><a href="https://other.site/x.html">x</a>')
+        if url.endswith('cp_bihar.html'):
+            return R(content=b'<a href="CP/Bihar/BR36 Vaishali.pdf">V</a><a href="CP/Bihar/BR27_Patna.pdf">P</a>')
+        return R(status=404)
+    d = probe.deep_scan(get, 'https://www.icar-crida.res.in/Crop_Contingency_Plan.html')
+    assert d['cp_pdfs'] == 2 and d['subpages_checked'] == 1 and len(d['_all']) == 2
+
+
+def test_subset_pdf_keeps_only_requested_pages():
+    import io
+    from pypdf import PdfReader
+    pdf = make_pdf(['a', 'b sowing window', 'c', 'd'])
+    sub = probe.subset_pdf(pdf, [2, 3])
+    r = PdfReader(io.BytesIO(sub))
+    assert len(r.pages) == 2 and 'sowing window' in r.pages[0].extract_text()

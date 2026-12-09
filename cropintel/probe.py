@@ -10,7 +10,8 @@ UA = {'User-Agent': 'Mozilla/5.0 (CropIntel pipeline; research use)'}
 GEMINI = 'https://generativelanguage.googleapis.com/v1beta'
 
 # ICAR-CRIDA district contingency plans: file names are irregular, so we look for an index or a folder listing
-CRIDA_INDEX = ['https://www.icar-crida.res.in/contingency.html', 'https://www.icar-crida.res.in/CP.html',
+CRIDA_INDEX = ['https://www.icar-crida.res.in/Crop_Contingency_Plan.html', 'http://agricoop.nic.in/acp.html',
+               'https://www.icar-crida.res.in/contingency.html', 'https://www.icar-crida.res.in/CP.html',
                'https://www.icar-crida.res.in/CP/', 'https://www.icar-crida.res.in/CP/Bihar/',
                'https://www.icar-crida.res.in/CP-2012/statewiseplans/', 'https://agriwelfare.gov.in/en/Contingency',
                'https://www.icar-crida.res.in/']
@@ -88,6 +89,26 @@ def crawl_crida(get, home='https://www.icar-crida.res.in/', limit=40):
     return {'home_links_matching': len(cands), 'home_direct_cp_pdfs': len(direct_cp), 'pages': pages[:12]}
 
 
+def deep_scan(get, start, limit=60):
+    """Index page → its same-site sub-pages (e.g. one page per state) → count district plan PDFs (/CP…/….pdf)."""
+    from urllib.parse import urlparse
+    f = fetch(get, start)
+    body = f.pop('_body', b'')
+    if f.get('status') != 200:
+        return {'url': start, 'status': f.get('status'), 'cp_pdfs': 0}
+    host = urlparse(start).netloc
+    links = [absolute(start, h) for h in all_links(body)]
+    cp = {l for l in links if re.search(r'/CP[^/]*/.+\.pdf$', l, re.I)}
+    subs = [l for l in links if urlparse(l).netloc == host and not l.lower().endswith('.pdf') and l != start][:limit]
+    for u in subs:
+        g = fetch(get, u)
+        b = g.pop('_body', b'')
+        if g.get('status') == 200:
+            cp |= {l for l in (absolute(u, h) for h in all_links(b)) if re.search(r'/CP[^/]*/.+\.pdf$', l, re.I)}
+    return {'url': start, 'status': 200, 'subpages_checked': len(subs), 'cp_pdfs': len(cp), 'examples': sorted(cp)[:3],
+            '_all': sorted(cp)}
+
+
 def pdf_links(html_bytes):
     html = html_bytes.decode('utf-8', 'replace')
     return sorted(set(re.findall(r'href=["\']([^"\']+\.pdf)["\']', html, flags=re.I)))
@@ -120,8 +141,21 @@ def sowing_pages(pdf_bytes, pattern=r'sowing\s*window', extra=1):
     return ''.join(f'\n--- PDF page {n} ---\n{pages[n - 1][1]}' for n in keep), keep, len(pages)
 
 
-def gemini_json(post, key, model, text, prompt, schema, timeout=300):
-    base = {'contents': [{'parts': [{'text': prompt + '\n\nDOCUMENT TEXT:\n' + text}]}],
+def subset_pdf(pdf_bytes, pages):
+    """A small PDF with only the given 1-based pages (keeps the table layout for Gemini to read)."""
+    import io
+    from pypdf import PdfReader, PdfWriter
+    r, w = PdfReader(io.BytesIO(pdf_bytes)), PdfWriter()
+    for n in pages:
+        w.add_page(r.pages[n - 1])
+    buf = io.BytesIO()
+    w.write(buf)
+    return buf.getvalue()
+
+
+def gemini_json(post, key, model, text, prompt, schema, timeout=300, pdf_part=None):
+    parts = [{'inline_data': {'mime_type': 'application/pdf', 'data': base64.b64encode(pdf_part).decode()}}] if pdf_part else []
+    base = {'contents': [{'parts': parts + [{'text': prompt + '\n\nDOCUMENT TEXT (same pages):\n' + text}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json', 'responseSchema': schema}}
     attempts = [dict(base, generationConfig=dict(base['generationConfig'], thinkingConfig={'thinkingBudget': 0})), base, base]
     last = ''
@@ -165,6 +199,15 @@ def validate_calendar(rows):
 def run(get, post, out_dir, key):
     rep = {'crida_index': [], 'imd': [], 'crida_sample': None, 'gemini': None}
     rep['crida_crawl'] = crawl_crida(get)
+    rep['crida_deep'] = []
+    for u in CRIDA_INDEX[:2]:
+        d = deep_scan(get, u)
+        allp = d.pop('_all', [])
+        if allp:
+            os.makedirs(out_dir, exist_ok=True)
+            with open(os.path.join(out_dir, 'crida_plan_urls.txt'), 'w') as fh:
+                fh.write('\n'.join(allp))
+        rep['crida_deep'].append(d)
     for u in CRIDA_INDEX:
         f = fetch(get, u)
         body = f.pop('_body', b'')
@@ -194,10 +237,14 @@ def run(get, post, out_dir, key):
                 g.update({'pdf_pages': n_pages, 'pages_sent': pages, 'chars_sent': len(text)})
                 if not text:
                     raise RuntimeError('no "sowing window" page found in the PDF text')
-                data, usage = gemini_json(post, key, model, text, CALENDAR_PROMPT, CALENDAR_SCHEMA)
+                data, usage = gemini_json(post, key, model, text, CALENDAR_PROMPT, CALENDAR_SCHEMA,
+                                          pdf_part=subset_pdf(pdf, pages))
                 kept, bad = validate_calendar(data.get('crops', []))
                 g.update({'test_district': f"{data.get('district')}, {data.get('state')}", 'rows_kept': len(kept),
-                          'rows_rejected': len(bad), 'tokens': usage.get('totalTokenCount')})
+                          'rows_rejected': len(bad), 'tokens': usage.get('totalTokenCount'),
+                          'kept': [f"{r['crop']} | {r['season']} | {r.get('farming_situation', '')} | {r['sowing_window_text']}"
+                                   for r in kept],
+                          'rejected': [f"{r.get('crop')} | {r.get('sowing_window_text')} | {r['rejected_because']}" for r in bad]})
                 os.makedirs(out_dir, exist_ok=True)
                 with open(os.path.join(out_dir, 'test_calendar_vaishali.json'), 'w') as fh:
                     json.dump({'source': CRIDA_SAMPLE, 'model': model, 'extracted': data, 'kept': kept, 'rejected': bad},

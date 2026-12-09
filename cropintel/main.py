@@ -258,8 +258,17 @@ def sources_probe():
           'best pages:')
     for p in c.get('pages', []):
         print('   ', p)
+    print('🧭 deep scan of index pages:')
+    for d in rep['crida_deep']:
+        print('   ', d)
     print('📄 contingency plan sample:', rep['crida_sample'])
-    print('🤖 Gemini:', rep['gemini'])
+    g = dict(rep['gemini'] or {})
+    kept, bad = g.pop('kept', []), g.pop('rejected', [])
+    print('🤖 Gemini:', g)
+    for r in kept:
+        print('   ✅', r)
+    for r in bad:
+        print('   ❌', r)
 
 
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
