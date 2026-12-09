@@ -32,15 +32,24 @@ def test_validate_calendar_rejects_bad_months():
 
 
 def make_pdf(pages):
-    import io
-    from reportlab.pdfgen import canvas
-    buf = io.BytesIO()
-    c = canvas.Canvas(buf)
+    """Tiny hand-built PDF (one text line per page) – no extra test dependency."""
+    objs = ['<< /Type /Catalog /Pages 2 0 R >>', None, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>']
+    kids = []
     for t in pages:
-        c.drawString(72, 720, t)
-        c.showPage()
-    c.save()
-    return buf.getvalue()
+        stream = f'BT /F1 12 Tf 72 720 Td ({t}) Tj ET'
+        objs.append(f'<< /Length {len(stream)} >>\nstream\n{stream}\nendstream')
+        objs.append(f'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> '
+                    f'/Contents {len(objs)} 0 R >>')
+        kids.append(f'{len(objs)} 0 R')
+    objs[1] = f'<< /Type /Pages /Kids [{" ".join(kids)}] /Count {len(kids)} >>'
+    out, offs = '%PDF-1.4\n', []
+    for i, o in enumerate(objs, 1):
+        offs.append(len(out.encode()))
+        out += f'{i} 0 obj\n{o}\nendobj\n'
+    x = len(out.encode())
+    out += f'xref\n0 {len(objs) + 1}\n0000000000 65535 f \n' + ''.join(f'{o:010d} 00000 n \n' for o in offs)
+    out += f'trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{x}\n%%EOF\n'
+    return out.encode()
 
 
 def test_sowing_pages_finds_table_and_next_page():
