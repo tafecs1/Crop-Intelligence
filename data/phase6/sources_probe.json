@@ -1,0 +1,217 @@
+{
+ "crida_index": [
+  {
+   "url": "https://www.icar-crida.res.in/Crop_Contingency_Plan.html",
+   "status": 200,
+   "bytes": 105915,
+   "secs": 2.4,
+   "type": "text/html",
+   "pdf_links": 647,
+   "examples": [
+    "  CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%207-Surendranagar%2030.04.2011.pdf",
+    "./CP/A&N/A&N%202-South%20Andaman-03.05.2016.pdf",
+    "./CP/A&N/A&N3-N%20&%20M%20Andaman-03.05.2016.pdf"
+   ]
+  },
+  {
+   "url": "http://agricoop.nic.in/acp.html",
+   "status": "error",
+   "error": "ConnectionError: HTTPConnectionPool(host='agricoop.nic.in', port=80): Max retries exceeded with url: /acp.html (Caused by NameResolutionE"
+  },
+  {
+   "url": "https://www.icar-crida.res.in/contingency.html",
+   "status": 200,
+   "bytes": 1172,
+   "secs": 1.1,
+   "type": "text/html",
+   "pdf_links": 0,
+   "examples": []
+  },
+  {
+   "url": "https://www.icar-crida.res.in/CP.html",
+   "status": 200,
+   "bytes": 1172,
+   "secs": 0.9,
+   "type": "text/html",
+   "pdf_links": 0,
+   "examples": []
+  },
+  {
+   "url": "https://www.icar-crida.res.in/CP/",
+   "status": 403,
+   "bytes": 1233,
+   "secs": 1.0,
+   "type": "text/html"
+  },
+  {
+   "url": "https://www.icar-crida.res.in/CP/Bihar/",
+   "status": 403,
+   "bytes": 1233,
+   "secs": 1.1,
+   "type": "text/html"
+  },
+  {
+   "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/",
+   "status": 403,
+   "bytes": 1233,
+   "secs": 1.1,
+   "type": "text/html"
+  },
+  {
+   "url": "https://agriwelfare.gov.in/en/Contingency",
+   "status": 403,
+   "bytes": 134,
+   "secs": 1.0,
+   "type": "text/html; charset=UTF-8"
+  },
+  {
+   "url": "https://www.icar-crida.res.in/",
+   "status": 200,
+   "bytes": 210020,
+   "secs": 1.3,
+   "type": "text/html",
+   "pdf_links": 393,
+   "examples": [
+    "Recruitment/2026/Apr_2026/Advt-03-26.pdf",
+    "Recruitment/2026/Apr_2026/Contract-Research-Project-SRF.pdf",
+    "Recruitment/2026/Aug_2026/19-08-2026.pdf"
+   ]
+  }
+ ],
+ "imd": [
+  {
+   "url": "https://imdagrimet.gov.in/AGDistrictBulletin.php",
+   "status": 200,
+   "bytes": 26,
+   "secs": 1.0,
+   "type": "text/html; charset=UTF-8",
+   "pdf_links": 0,
+   "mentions_district": 0
+  },
+  {
+   "url": "https://icar-crida.res.in/WDU/2026/JULY_2026/NAAS-Bulletin-27-July-2026.pdf",
+   "status": 200,
+   "bytes": 1096713,
+   "secs": 16.2,
+   "type": "application/pdf",
+   "pdf_links": 0,
+   "mentions_district": 0
+  },
+  {
+   "url": "https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/district_current_en.php",
+   "status": 404,
+   "bytes": 258,
+   "secs": 1.4,
+   "type": "text/html; charset=iso-8859-1"
+  },
+  {
+   "url": "https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/englishmain.php",
+   "status": 404,
+   "bytes": 250,
+   "secs": 1.8,
+   "type": "text/html; charset=iso-8859-1"
+  },
+  {
+   "url": "https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/block_current_en.php",
+   "status": 200,
+   "bytes": 24956,
+   "secs": 1.7,
+   "type": "text/html; charset=UTF-8",
+   "pdf_links": 0,
+   "mentions_district": 14
+  },
+  {
+   "url": "https://imdagrimet.gov.in/cropAdvisory_3.php",
+   "status": 200,
+   "bytes": 46574,
+   "secs": 1.2,
+   "type": "text/html; charset=utf-8",
+   "pdf_links": 91,
+   "mentions_district": 17
+  }
+ ],
+ "crida_sample": {
+  "url": "https://www.icar-crida.res.in/CP/Bihar/BR36_Vaishali_28.12.2013.pdf",
+  "status": 200,
+  "bytes": 534446,
+  "secs": 3.2,
+  "type": "application/pdf",
+  "is_pdf": true
+ },
+ "gemini": {
+  "ok": true,
+  "model": "gemini-3.8-flash",
+  "pdf_pages": 33,
+  "pages_sent": [
+   7,
+   8
+  ],
+  "chars_sent": 2179,
+  "test_district": "Not specified, Not specified",
+  "rows_kept": 15,
+  "rows_rejected": 0,
+  "tokens": 8053,
+  "kept": [
+   "Rice | Kharif |  | 3rd week of June",
+   "Maize | Kharif |  | 3rd week of June",
+   "Greengram | Kharif |  | 2nd week of March-2nd week of April",
+   "Rice | Kharif |  | 1st week of July - 2nd week of July",
+   "Rice | Kharif |  | 2nd week of June - 3 rd week of June",
+   "Rice | Kharif |  | 3rd week of May - 2nd week of June",
+   "Maize | Rabi |  | 2nd week of October- 3rd week of November",
+   "Wheat | Rabi |  | 3rd week of October - 3rd week of November",
+   "Rai & Mustard | Rabi |  | 2nd week of October - 4th week of October",
+   "Wheat | Rabi |  | 3rd week of November - 2nd week of December",
+   "Wheat | Rabi |  | 2nd week of December to 4th week of December",
+   "Wheat | Rabi |  | 1st week of January to 2nd week of January",
+   "Maize | Rabi |  | 2nd week of October to 3rd week of November",
+   "Wheat | Rabi |  | 2nd week of November - 4th week of November",
+   "Rai & Mustard | Rabi |  | 2nd week of Oct.\u2013 4th week of Oct."
+  ],
+  "rejected": []
+ },
+ "crida_crawl": {
+  "home_links_matching": 113,
+  "home_direct_cp_pdfs": 0,
+  "pages": [
+   {
+    "url": "https://www.icar-crida.res.in/AGROMET_ADVISORY_Archives.html",
+    "status": 200,
+    "cp_pdfs": 0,
+    "naas_pdfs": 120,
+    "examples": [
+     "https://www.icar-crida.res.in/WDU/archieves/NAAS%20Bulletin-10-March-2023.pdf",
+     "https://www.icar-crida.res.in/WDU/archives/AgrometAdv/Aug2023/NAASBulletin-07-August-2023.pdf"
+    ]
+   },
+   {
+    "url": "https://www.icar-crida.res.in/Weather_info_Agromet_Advisory.html",
+    "status": 200,
+    "cp_pdfs": 0,
+    "naas_pdfs": 83,
+    "examples": [
+     "https://www.icar-crida.res.in/WDU/2026/APR_2026/NAAS-Bulletin-06-April-2026.pdf",
+     "https://www.icar-crida.res.in/WDU/2026/APR_2026/NAAS-Bulletin-13-April-2026.pdf"
+    ]
+   }
+  ]
+ },
+ "crida_deep": [
+  {
+   "url": "https://www.icar-crida.res.in/Crop_Contingency_Plan.html",
+   "status": 200,
+   "subpages_checked": 60,
+   "cp_pdfs": 646,
+   "examples": [
+    "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP1-Guntur%2031.1.11.pdf",
+    "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP10-Nalgonda%2031.1.2011.pdf",
+    "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP11-Nellore%2031.1.2011.pdf"
+   ]
+  },
+  {
+   "url": "http://agricoop.nic.in/acp.html",
+   "status": "error",
+   "cp_pdfs": 0
+  }
+ ]
+}

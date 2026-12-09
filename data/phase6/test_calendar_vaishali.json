@@ -1,0 +1,253 @@
+{
+ "source": "https://www.icar-crida.res.in/CP/Bihar/BR36_Vaishali_28.12.2013.pdf",
+ "model": "gemini-3.8-flash",
+ "extracted": {
+  "state": "Not specified",
+  "district": "Not specified",
+  "crops": [
+   {
+    "crop": "Rice",
+    "season": "Kharif",
+    "sowing_window_text": "3rd week of June",
+    "sowing_start_month": 6,
+    "sowing_end_month": 6,
+    "sowing_start_week": 3
+   },
+   {
+    "crop": "Maize",
+    "season": "Kharif",
+    "sowing_window_text": "3rd week of June",
+    "sowing_start_month": 6,
+    "sowing_end_month": 6,
+    "sowing_start_week": 3
+   },
+   {
+    "crop": "Greengram",
+    "season": "Kharif",
+    "sowing_window_text": "2nd week of March-2nd week of April",
+    "sowing_start_month": 3,
+    "sowing_end_month": 4,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Rice",
+    "season": "Kharif",
+    "sowing_window_text": "1st week of July - 2nd week of July",
+    "sowing_start_month": 7,
+    "sowing_end_month": 7,
+    "sowing_start_week": 1
+   },
+   {
+    "crop": "Rice",
+    "season": "Kharif",
+    "sowing_window_text": "2nd week of June - 3 rd week of June",
+    "sowing_start_month": 6,
+    "sowing_end_month": 6,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Rice",
+    "season": "Kharif",
+    "sowing_window_text": "3rd week of May - 2nd week of June",
+    "sowing_start_month": 5,
+    "sowing_end_month": 6,
+    "sowing_start_week": 3
+   },
+   {
+    "crop": "Maize",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of October- 3rd week of November",
+    "sowing_start_month": 10,
+    "sowing_end_month": 11,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "sowing_window_text": "3rd week of October - 3rd week of November",
+    "sowing_start_month": 10,
+    "sowing_end_month": 11,
+    "sowing_start_week": 3
+   },
+   {
+    "crop": "Rai & Mustard",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of October - 4th week of October",
+    "sowing_start_month": 10,
+    "sowing_end_month": 10,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "sowing_window_text": "3rd week of November - 2nd week of December",
+    "sowing_start_month": 11,
+    "sowing_end_month": 12,
+    "sowing_start_week": 3
+   },
+   {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of December to 4th week of December",
+    "sowing_start_month": 12,
+    "sowing_end_month": 12,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "sowing_window_text": "1st week of January to 2nd week of January",
+    "sowing_start_month": 1,
+    "sowing_end_month": 1,
+    "sowing_start_week": 1
+   },
+   {
+    "crop": "Maize",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of October to 3rd week of November",
+    "sowing_start_month": 10,
+    "sowing_end_month": 11,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of November - 4th week of November",
+    "sowing_start_month": 11,
+    "sowing_end_month": 11,
+    "sowing_start_week": 2
+   },
+   {
+    "crop": "Rai & Mustard",
+    "season": "Rabi",
+    "sowing_window_text": "2nd week of Oct.– 4th week of Oct.",
+    "sowing_start_month": 10,
+    "sowing_end_month": 10,
+    "sowing_start_week": 2
+   }
+  ]
+ },
+ "kept": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 3
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 3
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of March-2nd week of April",
+   "sowing_start_month": 3,
+   "sowing_end_month": 4,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July - 2nd week of July",
+   "sowing_start_month": 7,
+   "sowing_end_month": 7,
+   "sowing_start_week": 1
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June - 3 rd week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May - 2nd week of June",
+   "sowing_start_month": 5,
+   "sowing_end_month": 6,
+   "sowing_start_week": 3
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 3rd week of November",
+   "sowing_start_month": 10,
+   "sowing_end_month": 11,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 3rd week of November",
+   "sowing_start_month": 10,
+   "sowing_end_month": 11,
+   "sowing_start_week": 3
+  },
+  {
+   "crop": "Rai & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "sowing_start_month": 10,
+   "sowing_end_month": 10,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November - 2nd week of December",
+   "sowing_start_month": 11,
+   "sowing_end_month": 12,
+   "sowing_start_week": 3
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of December to 4th week of December",
+   "sowing_start_month": 12,
+   "sowing_end_month": 12,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of January to 2nd week of January",
+   "sowing_start_month": 1,
+   "sowing_end_month": 1,
+   "sowing_start_week": 1
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 3rd week of November",
+   "sowing_start_month": 10,
+   "sowing_end_month": 11,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 4th week of November",
+   "sowing_start_month": 11,
+   "sowing_end_month": 11,
+   "sowing_start_week": 2
+  },
+  {
+   "crop": "Rai & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct.– 4th week of Oct.",
+   "sowing_start_month": 10,
+   "sowing_end_month": 10,
+   "sowing_start_week": 2
+  }
+ ],
+ "rejected": []
+}
