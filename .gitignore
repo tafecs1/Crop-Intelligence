@@ -2,4 +2,5 @@ work/
 __pycache__/
 .pytest_cache/
 *.json
+!data/**/*.json
 .env
