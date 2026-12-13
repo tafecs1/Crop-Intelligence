@@ -1,0 +1,28 @@
+{
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR29_Nalanda%20_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Nalanda",
+ "district_lgd": "209",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-13",
+ "pdf_pages": 31,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 34,
+   "rejected_because": "sowing_start_week=34"
+  }
+ ],
+ "tokens": 2358
+}

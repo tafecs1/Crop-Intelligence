@@ -1,0 +1,647 @@
+url,state,district,plan_date,updated_folder,district_lgd,lgd_district,match,chosen
+https://www.icar-crida.res.in/CP/A&N/A&N%202-South%20Andaman-03.05.2016.pdf,Andaman & Nicobar,South Andaman,2016-05-03,True,602,South Andamans,fuzzy 0.96,True
+https://www.icar-crida.res.in/CP/A&N/A&N3-N%20&%20M%20Andaman-03.05.2016.pdf,Andaman & Nicobar,north and middle andaman,2016-05-03,True,632,North And Middle Andaman,exact,True
+https://www.icar-crida.res.in/CP/A&N/A&N%201-Nicobar-03.05.2015.pdf,Andaman & Nicobar,Nicobar,2015-05-03,True,603,Nicobars,fuzzy 0.93,True
+https://www.icar-crida.res.in/CP/Bihar/BR27_Patna_28.12.2013.pdf,Bihar,Patna,2013-12-28,True,212,Patna,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR15_Buxar_28.12.2013.pdf,Bihar,Buxar,2013-12-28,True,194,Buxar,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR26_Muzaffarpur_28.12.2013.pdf,Bihar,Muzaffarpur,2013-12-28,True,208,Muzaffarpur,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR10_Arwal_28.12.2013.pdf,Bihar,Arwal,2013-12-28,True,611,Arwal,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR12_Begusarai%20_28.12.2013.pdf,Bihar,Begusarai,2013-12-28,True,191,Begusarai,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR13_Bhagalpur_28.12.2013.pdf,Bihar,Bhagalpur,2013-12-28,True,192,Bhagalpur,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR14_Bhojpur_28.12.2013.pdf,Bihar,Bhojpur,2013-12-28,True,193,Bhojpur,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR16_East%20Champaran_28.12.2013.pdf,Bihar,purbi champaran,2013-12-28,True,213,Purbi Champaran,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR29_Nalanda%20_28.12.2013.pdf,Bihar,Nalanda,2013-12-28,True,209,Nalanda,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR17_Gaya%20_28.12.2013.pdf,Bihar,Gaya,2013-12-28,True,196,Gaya,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR18_Jehanabad%20_28.12.2013.pdf,Bihar,Jehanabad,2013-12-28,True,199,Jehanabad,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR19_Kaimur%20_28.12.2013.pdf,Bihar,Kaimur,2013-12-28,True,200,Kaimur (Bhabua),exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR20_Khagaria_28.12.2013.pdf,Bihar,Khagaria,2013-12-28,True,202,Khagaria,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR21_Kishanganj%20_28.12.2013.pdf,Bihar,Kishanganj,2013-12-28,True,203,Kishanganj,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR25_Munger_28.12.2013.pdf,Bihar,Munger,2013-12-28,True,207,Munger,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR22_Lakhisaria_28.12.2013.pdf,Bihar,Lakhisaria,2013-12-28,True,204,Lakhisarai,fuzzy 0.90,True
+https://www.icar-crida.res.in/CP/Bihar/BR23_Madhepura_28.12.2013.pdf,Bihar,Madhepura,2013-12-28,True,205,Madhepura,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR28_Purnea_28.12.2013.pdf,Bihar,purnia,2013-12-28,True,214,Purnia,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR24_Madhubani_28.12.2013.pdf,Bihar,Madhubani,2013-12-28,True,206,Madhubani,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR7_Jamui_28.12.2013.pdf,Bihar,Jamui,2013-12-28,True,198,Jamui,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR38_West%20Champaran_28.12.2013.pdf,Bihar,pashchim champaran,2013-12-28,True,211,Pashchim Champaran,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR36_Vaishali_28.12.2013.pdf,Bihar,Vaishali,2013-12-28,True,224,Vaishali,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR3_Samastipur_28.12.2013.pdf,Bihar,Samastipur,2013-12-28,True,217,Samastipur,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR35_Supaul_28.12.2013.pdf,Bihar,Supaul,2013-12-28,True,223,Supaul,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR4_Saharsa_28.12.2013.pdf,Bihar,Saharsa,2013-12-28,True,216,Saharsa,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR34_Siwan_28.12.2013.pdf,Bihar,Siwan,2013-12-28,True,222,Siwan,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR33_Sheikhpura_28.12.2013.pdf,Bihar,Sheikhpura,2013-12-28,True,219,Sheikhpura,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR32_Sheohar_28.12.2013.pdf,Bihar,Sheohar,2013-12-28,True,220,Sheohar,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR8_Gopalganj_28.12.2013.pdf,Bihar,Gopalganj,2013-12-28,True,197,Gopalganj,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR31_Araria_28.12.13.pdf,Bihar,Araria,2013-12-28,True,188,Araria,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR5_Nawada_28.12.2013.pdf,Bihar,Nawada,2013-12-28,True,210,Nawada,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR30_Rohtas_28.12.2013.pdf,Bihar,Rohtas,2013-12-28,True,215,Rohtas,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR9_Saran_28.12.2013.pdf,Bihar,Saran,2013-12-28,True,218,Saran,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR6_Katihar_28.12.2013.pdf,Bihar,Katihar,2013-12-28,True,201,Katihar,exact,True
+https://www.icar-crida.res.in/CP/J&K/J&K17_Poonch_28.12.2013.pdf,Jammu & Kashmir,Poonch,2013-12-28,True,10,Poonch,exact,True
+https://www.icar-crida.res.in/CP/Uttar_Pradesh/UP29_Ballia%20_28.12.13.pdf,Uttar Pradesh,Ballia,2013-12-28,True,126,Ballia,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BR37_Sitamarhi%20_28.12.2013.pdf,Bihar,Sitamarhi,2013-12-28,True,221,Sitamarhi,exact,True
+https://www.icar-crida.res.in/cp/Bihar/BI1-%20Aurangabad-10.08.12-.pdf,Bihar,Aurangabad,2012-08-10,True,189,Aurangabad,exact,True
+https://www.icar-crida.res.in/CP/Chattisgarh/CHH1-BASTAR-10.08.12.pdf,Chhattisgarh,BASTAR,2012-08-10,True,374,Bastar,exact,True
+https://www.icar-crida.res.in/CP/Bihar/BI2-Dharbhanga-10.08.12-.pdf,Bihar,Dharbhanga,2012-08-10,True,195,Darbhanga,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP/Bihar/BR11_Banka_28.12.203.pdf,Bihar,Banka,0203-12-28,True,190,Banka,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN20-KANYAKUMARI%2031.3.3011.pdf",Tamil Nadu,KANYAKUMARI,3011-03-31,False,575,Kanniyakumari,fuzzy 0.92,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM26-Goalpara-10.02.2017.pdf,Assam,Goalpara,2017-02-10,False,287,Goalpara,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM25-Morigaon-09.02.2017.pdf,Assam,Morigaon,2017-02-09,False,296,Marigaon,fuzzy 0.88,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM24-Udalguri-09.02.2017.pdf,Assam,Udalguri,2017-02-09,False,617,Udalguri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM23-Baksa-09.02.2017.pdf,Assam,Baksa,2017-02-09,False,616,Baksa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/HAR21-Palwal-10.05.2016.pdf,Haryana,Palwal,2016-05-10,False,619,Palwal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/HAR20-Mewat-10.05.2016.pdf,Haryana,Mewat,2016-05-10,False,604,Nuh,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/GUJ26-Devbhumi%20Dwarka-07.05.2016.pdf,Gujarat,Devbhumi Dwarka,2016-05-07,False,674,Devbhumi Dwarka,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/GUJ27-Gir%20Somnath-07.05.2016.pdf,Gujarat,Gir Somnath,2016-05-07,False,675,Gir Somnath,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PUNJAB%2022-Fazilka-07.05.2016.pdf,Punjab,Fazilka,2016-05-07,False,651,Fazilka,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MH34-Palghar-07.05.2016.pdf,Maharashtra,Palghar,2016-05-07,False,665,Palghar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PUNJAB%2021-Mohali-07.05.2016.pdf,Punjab,Mohali,2016-05-07,False,608,S.A.S Nagar,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PUNJAB%2020-Pathankot-07.05.2016.pdf,Punjab,Pathankot,2016-05-07,False,662,Pathankot,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP51-Agar%20Malwa-07.05.2016.pdf,Madhya Pradesh,Agar Malwa,2016-05-07,False,667,Agar Malwa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/GUJ28-Morbi-07.05.2016.pdf,Gujarat,Morbi,2016-05-07,False,673,Morbi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/GUJ29-Gandhinagar-07.05.2016.pdf,Gujarat,Gandhinagar,2016-05-07,False,446,Gandhinagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/Alipurduar-01.04.2016.pdf,West Bengal,Alipurduar,2016-04-01,False,664,Alipurduar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL6-Longleng-01.07.2015.pdf,Nagaland,Longleng,2015-07-01,False,615,Longleng,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR12-Tirap-01.07.2015.pdf,Arunachal Pradesh,Tirap,2015-07-01,False,239,Tirap,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR13-West%20Kameng-01.07.2015.pdf,Arunachal Pradesh,West Kameng,2015-07-01,False,242,West Kameng,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR14-West%20Siang-01.07.2015.pdf,Arunachal Pradesh,West Siang,2015-07-01,False,243,West Siang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR2-Lohit-01.07.2015.pdf,Arunachal Pradesh,Lohit,2015-07-01,False,234,Lohit,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam22-Dima%20Hasao-01.07.2015.pdf,Assam,Dima Hasao,2015-07-01,False,299,Dima Hasao,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam21-Chirang-01.07.2015.pdf,Assam,Chirang,2015-07-01,False,612,Chirang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/TR1-West%20Tripura-01.07.2015.pdf,Tripura,West Tripura,2015-07-01,False,272,West Tripura,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR4-Changlang-01.07.2015.pdf,Arunachal Pradesh,Changlang,2015-07-01,False,229,Changlang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL8-Peren-01.07.2015.pdf,Nagaland,Peren,2015-07-01,False,613,Peren,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR3-Anjaw-01.07.2015.pdf,Arunachal Pradesh,Anjaw,2015-07-01,False,628,Anjaw,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR9-Papumpare-01.07.2015.pdf,Arunachal Pradesh,Papumpare,2015-07-01,False,237,Papum Pare,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR8-East%20Siang-01.07.2015.pdf,Arunachal Pradesh,East Siang,2015-07-01,False,232,East Siang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR7-East%20Kameng-01.07.2015.pdf,Arunachal Pradesh,East Kameng,2015-07-01,False,231,East Kameng,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR6-Upper%20Siang-01.07.2015.pdf,Arunachal Pradesh,Upper Siang,2015-07-01,False,240,Upper Siang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL7-Kiphire-01.07.2015.pdf,Nagaland,Kiphire,2015-07-01,False,614,Kiphire,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR5-Lower%20Subansiri-01.07.2015.pdf,Arunachal Pradesh,Lower Subansiri,2015-07-01,False,236,Lower Subansiri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR10-Upper%20Subansiri-01.07.2015.pdf,Arunachal Pradesh,Upper Subansiri,2015-07-01,False,241,Upper Subansiri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR1-Tawang-01.07.2015.pdf,Arunachal Pradesh,Tawang,2015-07-01,False,238,Tawang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR11-Lower%20Dibang%20Valley-01.07.2015.pdf,Arunachal Pradesh,Lower Dibang Valley,2015-07-01,False,235,Lower Dibang Valley,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL3-Zunheboto-20.11.2014.pdf,Nagaland,Zunheboto,2014-11-20,False,251,Zunheboto,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL5-Tuensang-20.11.2014.pdf,Nagaland,Tuensang,2014-11-20,False,249,Tuensang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL4-Mon-20.11.2014.pdf,Nagaland,Mon,2014-11-20,False,247,Mon,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL2-Wokha-20.11.2014.pdf,Nagaland,Wokha,2014-11-20,False,250,Wokha,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML3-East%20Jaintia%20Hills-05.09.14.pdf,Meghalaya,East Jaintia Hills,2014-09-05,False,657,East Jaintia Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML9-South%20Garo%20Hills-05.09.14.pdf,Meghalaya,South Garo Hills,2014-09-05,False,277,South Garo Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML5-West%20Garo%20Hills-05.09.14.pdf,Meghalaya,West Garo Hills,2014-09-05,False,278,West Garo Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML11-South%20West%20Khasi%20Hills-05.09.14.pdf,Meghalaya,South West Khasi Hills,2014-09-05,False,658,South West Khasi Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML2-East%20Khasi%20Hills-05.09.14.pdf,Meghalaya,East Khasi Hills,2014-09-05,False,274,East Khasi Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML6-West%20Khasi%20Hills-05.09.14.pdf,Meghalaya,West Khasi Hills,2014-09-05,False,279,West Khasi Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML4-Ri%20Bhoi-05.09.14.pdf,Meghalaya,Ri Bhoi,2014-09-05,False,276,Ri Bhoi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML8-North%20Garo%20Hills-05.09.14.pdf,Meghalaya,North Garo Hills,2014-09-05,False,656,North Garo Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML10-South%20West%20Garo%20Hills-05.09.14.pdf,Meghalaya,South West Garo Hills,2014-09-05,False,663,South West Garo Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML1-East%20Garo%20Hills-05.09.14.pdf,Meghalaya,East Garo Hills,2014-09-05,False,273,East Garo Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML7-West%20Jaintia%20Hills-05.09.14.pdf,Meghalaya,West Jaintia Hills,2014-09-05,False,275,West Jaintia Hills,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH22-Bemetara-30.08.2014.pdf,Chhattisgarh,Bemetara,2014-08-30,False,650,Bemetara,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH23-Gariyaband-30.08.2014.pdf,Chhattisgarh,Gariyaband,2014-08-30,False,645,Gariyaband,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH19-Balod-30.08.2014.pdf,Chhattisgarh,Balod,2014-08-30,False,646,Balod,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH20-Baloda%20Bazar-30.08.2014.pdf,Chhattisgarh,Baloda Bazar,2014-08-30,False,644,Baloda Bazar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH21-Balrampur-30.08.2014.pdf,Chhattisgarh,Balrampur,2014-08-30,False,649,Balrampur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH27-Surajpur-30.08.2014.pdf,Chhattisgarh,Surajpur,2014-08-30,False,648,Surajpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH26-Sukma-30.08.2014.pdf,Chhattisgarh,Sukma,2014-08-30,False,642,Sukma,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH25-Mungeli-30.08.2014.pdf,Chhattisgarh,Mungeli,2014-08-30,False,647,Mungeli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH24-Kondagaon-30.08.2014.pdf,Chhattisgarh,Kondagaon,2014-08-30,False,643,Kondagaon,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP73-Kasganj-07.08.2014.pdf,Uttar Pradesh,Kasganj,2014-08-07,False,633,Kasganj,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP72-Hapur-07.08.2014.pdf,Uttar Pradesh,Hapur,2014-08-07,False,661,Hapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP74-Shambhal-07.08.2014.pdf,Uttar Pradesh,Shambhal,2014-08-07,False,659,Sambhal,fuzzy 0.93,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP75-Kanpur%20Nagar-07.08.2014.pdf,Uttar Pradesh,Kanpur Nagar,2014-08-07,False,157,Kanpur Nagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP71-Amethi-07.08.2014.pdf,Uttar Pradesh,Amethi,2014-08-07,False,640,Amethi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD13-Uttarkashi-01.08.14.pdf,Uttarakhand,Uttarkashi,2014-08-01,False,57,Uttar Kashi,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD12-Pauri%20Garhwal-01.08.14.pdf,Uttarakhand,Pauri Garhwal,2014-08-01,False,52,Pauri Garhwal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD11-Bageshwar-01.08.14.pdf,Uttarakhand,Bageshwar,2014-08-01,False,46,Bageshwar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP63-Unnao-31.07.14.pdf,Uttar Pradesh,Unnao,2014-07-31,False,186,Unnao,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP70-Hathras-31.07.14.pdf,Uttar Pradesh,Hathras,2014-07-31,False,163,Hathras,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP69-Shamli-31.07.14.pdf,Uttar Pradesh,Shamli,2014-07-31,False,660,Shamli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP68-Barabanki-31.07.14.pdf,Uttar Pradesh,Barabanki,2014-07-31,False,129,Barabanki,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP67-Lakhimpur%20Kheri-31.07.14.pdf,Uttar Pradesh,kheri,2014-07-31,False,159,Kheri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP66-Pratapgarh-31.07.14.pdf,Uttar Pradesh,Pratapgarh,2014-07-31,False,174,Pratapgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP64-Shravasti-31.07.14.pdf,Uttar Pradesh,Shravasti,2014-07-31,False,181,Shravasti,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP65-Sitapur-31.07.14.pdf,Uttar Pradesh,Sitapur,2014-07-31,False,183,Sitapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP62-Allahabad-28.07.14.pdf,Uttar Pradesh,Allahabad,2014-07-28,False,120,Prayagraj,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP56-Etah-28.07.14.pdf,Uttar Pradesh,Etah,2014-07-28,False,138,Etah,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP57-Etawah-28.07.14.pdf,Uttar Pradesh,Etawah,2014-07-28,False,139,Etawah,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP58-Fatehpur-28.07.14.pdf,Uttar Pradesh,Fatehpur,2014-07-28,False,142,Fatehpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP59-Firozabad-28.07.14.pdf,Uttar Pradesh,Firozabad,2014-07-28,False,143,Firozabad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP60-Kaushambi-28.07.14.pdf,Uttar Pradesh,Kaushambi,2014-07-28,False,158,Kaushambi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP61-Mainpuri-28.07.14.pdf,Uttar Pradesh,Mainpuri,2014-07-28,False,166,Mainpuri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP53-Aligarh-28.07.14.pdf,Uttar Pradesh,Aligarh,2014-07-28,False,119,Aligarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP55-Auraiya-28.07.14.pdf,Uttar Pradesh,Auraiya,2014-07-28,False,122,Auraiya,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP54-Ambedkarnagar-28.07.14.pdf,Uttar Pradesh,Ambedkarnagar,2014-07-28,False,121,Ambedkar Nagar,fuzzy 0.96,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP50-Mahoba-26.07.14.pdf,Uttar Pradesh,Mahoba,2014-07-26,False,165,Mahoba,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP47-Kannauj-26.07.14.pdf,Uttar Pradesh,Kannauj,2014-07-26,False,155,Kannauj,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP48-Kanpur%20Dehat-26.07.14.pdf,Uttar Pradesh,Kanpur Dehat,2014-07-26,False,156,Kanpur Dehat,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP52-Raebareli-26.07.14.pdf,Uttar Pradesh,Raebareli,2014-07-26,False,175,Rae Bareli,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP51-Mathura-26.07.14.pdf,Uttar Pradesh,Mathura,2014-07-26,False,167,Mathura,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP49-Lucknow-26.07.14.pdf,Uttar Pradesh,Lucknow,2014-07-26,False,162,Lucknow,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP44-Basti-26.07.14.pdf,Uttar Pradesh,Basti,2014-07-26,False,131,Basti,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP43-Agra-26.07.14.pdf,Uttar Pradesh,Agra,2014-07-26,False,118,Agra,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP45-Farrukhabad-26.07.14.pdf,Uttar Pradesh,Farrukhabad,2014-07-26,False,141,Farrukhabad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP46-Hardoi-26.07.14.pdf,Uttar Pradesh,Hardoi,2014-07-26,False,150,Hardoi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP2_Singrauli_22.07.2014.pdf,Madhya Pradesh,Singrauli,2014-07-22,False,638,Singrauli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP35_Sidhi_22.07.2014.pdf,Madhya Pradesh,Sidhi,2014-07-22,False,433,Sidhi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP50-Alirajpur-22.07.14.pdf,Madhya Pradesh,Alirajpur,2014-07-22,False,639,Alirajpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD8-Nainital-10.07.14.pdf,Uttarakhand,Nainital,2014-07-10,False,51,Nainital,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD5-Champawat-10.07.14.pdf,Uttarakhand,Champawat,2014-07-10,False,48,Champawat,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD6-Tehri%20Garhwal-10.07.14.pdf,Uttarakhand,Tehri Garhwal,2014-07-10,False,55,Tehri Garhwal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD4-Chamoli-10.07.14.pdf,Uttarakhand,Chamoli,2014-07-10,False,47,Chamoli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD7-Dehradun-10.07.14.pdf,Uttarakhand,Dehradun,2014-07-10,False,49,Dehradun,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD9-Pithoragarh%2010.07.14.pdf,Uttarakhand,Pithoragarh,2014-07-10,False,53,Pithoragarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP39-Hamirpur%20draft%20plan-10.07.14.pdf,Uttar Pradesh,Hamirpur,2014-07-10,False,149,Hamirpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD10-Rudraprayag-10.07.14.pdf,Uttarakhand,Rudraprayag,2014-07-10,False,54,Rudra Prayag,fuzzy 0.96,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH13-Dhamtari%20draft%20plan-10.07.14.pdf,Chhattisgarh,Dhamtari,2014-07-10,False,377,Dhamtari,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP37-Banda%20draft%20plan-10.07.14.pdf,Uttar Pradesh,Banda,2014-07-10,False,128,Banda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP38-Chitrakut%20draft%20plan-10.07.14.pdf,Uttar Pradesh,chitrakoot,2014-07-10,False,136,Chitrakoot,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH18-Bilaspur%20draft%20plan-10.07.14.pdf,Chhattisgarh,Bilaspur,2014-07-10,False,375,Bilaspur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH15-Korba%20draft%20plan-10.07.14.pdf,Chhattisgarh,Korba,2014-07-10,False,383,Korba,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH14-Kanker%20draft%20plan-10.07.14.pdf,Chhattisgarh,Kanker,2014-07-10,False,381,Kanker,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH16-Mahasamund%20draft%20plan-10.07.14.pdf,Chhattisgarh,Mahasamund,2014-07-10,False,385,Mahasamund,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH12-Dantewada%20draft%20plan-10.07.14.pdf,Chhattisgarh,Dantewada,2014-07-10,False,376,Dantewada,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH-17-Narayanpur%20draft%20plan-10.7.14.pdf,Chhattisgarh,Narayanpur,2014-07-10,False,637,Narayanpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP40-Jalaun%20draft%20plan-10.07.14.pdf,Uttar Pradesh,Jalaun,2014-07-10,False,151,Jalaun,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP42-Lalitpur%20Draft%20plan-10.07.14.pdf,Uttar Pradesh,Lalitpur,2014-07-10,False,161,Lalitpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP41-Jhansi%20draft%20plan-10.07.14.pdf,Uttar Pradesh,Jhansi,2014-07-10,False,153,Jhansi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP28_Bahraich%20-28.12.13.pdf,Uttar Pradesh,Bahraich,2013-12-28,False,125,Bahraich,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP36_Sultanpur_28.12.13.pdf,Uttar Pradesh,Sultanpur,2013-12-28,False,185,Sultanpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP34_Sant%20kabir%20nagar_28.12.13.pdf,Uttar Pradesh,Sant kabir nagar,2013-12-28,False,178,Sant Kabeer Nagar,fuzzy 0.91,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL1_Dimapur_28.12.2013.pdf,Nagaland,Dimapur,2013-12-28,False,244,Dimapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP33_Mau_28.12.13.pdf,Uttar Pradesh,Mau,2013-12-28,False,168,Mau,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP32_Gonda_28.12.13.pdf,Uttar Pradesh,Gonda,2013-12-28,False,147,Gonda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP31_Faizabad_28.12.13.pdf,Uttar Pradesh,Faizabad,2013-12-28,False,140,Ayodhya,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP30_Balrampur_28.12.13.pdf,Uttar Pradesh,Balrampur,2013-12-28,False,127,Balrampur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP35_Shiddarthnagar_%2028.12.13.pdf,Uttar Pradesh,Shiddarthnagar,2013-12-28,False,182,Siddharth Nagar,fuzzy 0.90,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP27_Azamgarh-28.12.13.pdf,Uttar Pradesh,Azamgarh,2013-12-28,False,123,Azamgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K21_Samba_28.12.2013.pdf,Jammu & Kashmir,Samba,2013-12-28,False,624,Samba,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K13_Doda_28.12.2013.pdf,Jammu & Kashmir,Doda,2013-12-28,False,4,Doda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K14_Jammu_28.12.2013.pdf,Jammu & Kashmir,Jammu,2013-12-28,False,5,Jammu,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K15_Kathua%20_28.12.2013.pdf,Jammu & Kashmir,Kathua,2013-12-28,False,7,Kathua,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K16_Kistwar_28.12.2013.pdf,Jammu & Kashmir,Kistwar,2013-12-28,False,620,Kishtwar,fuzzy 0.93,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K18_Rajouri_28.12.2013.pdf,Jammu & Kashmir,Rajouri,2013-12-28,False,12,Rajouri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K20_Reashi_28.12.2013.pdf,Jammu & Kashmir,Reashi,2013-12-28,False,627,Reasi,fuzzy 0.91,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K19_Ramban_28.12.2013.pdf,Jammu & Kashmir,Ramban,2013-12-28,False,621,Ramban,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K22_Udhampur_28.12.2013.pdf,Jammu & Kashmir,Udhampur,2013-12-28,False,14,Udhampur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP12_Solan_05.10.13.pdf,Himachal Pradesh,Solan,2013-10-05,False,25,Solan,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP11_Shimla_05.10.13.pdf,Himachal Pradesh,Shimla,2013-10-05,False,23,Shimla,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP9_Chamba_05.10.13.pdf,Himachal Pradesh,Chamba,2013-10-05,False,16,Chamba,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP10_Kinnaur_05.10.13.pdf,Himachal Pradesh,Kinnaur,2013-10-05,False,19,Kinnaur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD25_Ramgarh_30.09.2013.pdf,Jharkhand,Ramgarh,2013-09-30,False,607,Ramgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD3_Palamau_30.09.2013.pdf,Jharkhand,Palamau,2013-09-30,False,338,Palamu,fuzzy 0.92,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD21_Bokaro_30.09.2013.pdf,Jharkhand,Bokaro,2013-09-30,False,322,Bokaro,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD22_Gumla_30.09.2013.pdf,Jharkhand,Gumla,2013-09-30,False,331,Gumla,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP44_Damoh_24.09.13.pdf,Madhya Pradesh,Damoh,2013-09-24,False,400,Damoh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP43_Chhindhwara_24.09.13.pdf,Madhya Pradesh,Chhindhwara,2013-09-24,False,399,Chhindwara,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP42_Bhopal_24.09.13.pdf,Madhya Pradesh,Bhopal,2013-09-24,False,396,Bhopal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP45_Harda_24.09.13.pdf,Madhya Pradesh,Harda,2013-09-24,False,408,Harda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP46_Hoshangabad_24.09.13.pdf,Madhya Pradesh,Hoshangabad,2013-09-24,False,409,Narmadapuram,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP47_Narsinghpur_24.09.13.pdf,Madhya Pradesh,Narsinghpur,2013-09-24,False,418,Narsinghpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP48_Raisen_24.09.13.pdf,Madhya Pradesh,Raisen,2013-09-24,False,421,Raisen,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP49_Vidisha_24.09.13.pdf,Madhya Pradesh,Vidisha,2013-09-24,False,437,Vidisha,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR%206_Ukhrul_20.09.13.pdf,Manipur,Ukhrul,2013-09-20,False,260,Ukhrul,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP40_Shahadol_07.06.2013.pdf,Madhya Pradesh,Shahadol,2013-06-07,False,429,Shahdol,fuzzy 0.93,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP38_Dindori_07.06.2013.pdf,Madhya Pradesh,Dindori,2013-06-07,False,404,Dindori,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP39_Mandla_07.06.2013.pdf,Madhya Pradesh,Mandla,2013-06-07,False,415,Mandla,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP41_Umaria_07.06.2013.pdf,Madhya Pradesh,Umaria,2013-06-07,False,436,Umaria,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP32_Katni_30.05.2013.pdf,Madhya Pradesh,Katni,2013-05-30,False,413,Katni,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP33_Panna_30.05.2013.pdf,Madhya Pradesh,Panna,2013-05-30,False,420,Panna,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP34_Seoni_30.05.2013..pdf,Madhya Pradesh,Seoni,2013-05-30,False,428,Seoni,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP36_Tikamgarh_30.05.2013.pdf,Madhya Pradesh,Tikamgarh,2013-05-30,False,434,Tikamgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP37_Chhatarpur_30.05.2013.pdf,Madhya Pradesh,Chhatarpur,2013-05-30,False,398,Chhatarpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP31_Jabalpur_30.05.2013.pdf,Madhya Pradesh,Jabalpur,2013-05-30,False,411,Jabalpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP27_Betul_20.05.2013.pdf,Madhya Pradesh,Betul,2013-05-20,False,394,Betul,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP25_Anuppur_20.05.2013.pdf,Madhya Pradesh,Anuppur,2013-05-20,False,390,Anuppur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP26_Balaghat_20.05.2013.pdf,Madhya Pradesh,Balaghat,2013-05-20,False,392,Balaghat,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP30_Satna_20.05.2013.pdf,Madhya Pradesh,Satna,2013-05-20,False,426,Satna,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP29_Sagar_20.05.2013.pdf,Madhya Pradesh,Sagar,2013-05-20,False,425,Sagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP28_Rewa_20.05.2013.pdf,Madhya Pradesh,Rewa,2013-05-20,False,424,Rewa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD1-Almora-31.03.2013.pdf,Uttarakhand,Almora,2013-03-31,False,45,Almora,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH9-Jashpur-%2031.3.2013.pdf,Chhattisgarh,Jashpur,2013-03-31,False,380,Jashpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD19-Dumka-31.03.2013.pdf,Jharkhand,Dumka,2013-03-31,False,326,Dumka,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD20-Latehar-31.03.2013.pdf,Jharkhand,Latehar,2013-03-31,False,335,Latehar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD18-Giridh-31.03.2013.pdf,Jharkhand,Giridh,2013-03-31,False,329,Giridih,fuzzy 0.92,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD17-Dhanbad-31.03.2013.pdf,Jharkhand,Dhanbad,2013-03-31,False,325,Dhanbad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH10-Koriya-%2031.3.2013.pdf,Chhattisgarh,korea,2013-03-31,False,384,Korea,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD3-Udham%20Singh%20Nagar-31.03.2013.pdf,Uttarakhand,Udham Singh Nagar,2013-03-31,False,56,Udam Singh Nagar,fuzzy 0.97,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD2-Haridwar-31.3.2013.pdf,Uttarakhand,Haridwar,2013-03-31,False,50,Haridwar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH11-Surguja-31.3.2013.pdf,Chhattisgarh,Surguja,2013-03-31,False,389,Surguja,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP7-Mandi-31.12.2012.pdf,Himachal Pradesh,Mandi,2012-12-31,False,22,Mandi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP5-Kullu-31.12.2012.pdf,Himachal Pradesh,Kullu,2012-12-31,False,20,Kullu,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP4-Kangra-31.12.2012.pdf,Himachal Pradesh,Kangra,2012-12-31,False,18,Kangra,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP24-Indore-31.12.2012.pdf,Madhya Pradesh,Indore,2012-12-31,False,410,Indore,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP6-Lahaul%20&%20Spiti-31.12.2012.pdf,Himachal Pradesh,Lahaul & Spiti,2012-12-31,False,21,Lahul And Spiti,fuzzy 0.97,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP8-Sirmaur-31.12.2012.pdf,Himachal Pradesh,Sirmaur,2012-12-31,False,24,Sirmaur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP2-Bilaspur-31.12.2012.pdf,Himachal Pradesh,Bilaspur,2012-12-31,False,15,Bilaspur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP3-Hamirpur-31.12.2012.pdf,Himachal Pradesh,Hamirpur,2012-12-31,False,17,Hamirpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH7-Durg-30.11.2012.pdf,Chhattisgarh,Durg,2012-11-30,False,378,Durg,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH8-Janjgir-%2030.11.2012.pdf,Chhattisgarh,janjgir champa,2012-11-30,False,379,Janjgir-Champa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP26-Gautam%20Budh%20Nagar%2030.11.12.pdf,Uttar Pradesh,Gautam Budh Nagar,2012-11-30,False,144,Gautam Buddha Nagar,fuzzy 0.94,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD9-Koderma-30.11.12.pdf,Jharkhand,Koderma,2012-11-30,False,334,Koderma,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD8-Jamtara-30.11.12.pdf,Jharkhand,Jamtara,2012-11-30,False,333,Jamtara,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD7-Hazaribagh-30.11.12.pdf,Jharkhand,Hazaribagh,2012-11-30,False,332,Hazaribagh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD4-Deoghar-30.11.12.pdf,Jharkhand,Deoghar,2012-11-30,False,324,Deoghar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD15-Simdega-30.11.12.pdf,Jharkhand,Simdega,2012-11-30,False,342,Simdega,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD14-Saraikela-30.11.12.pdf,Jharkhand,saraikela kharsawan,2012-11-30,False,341,Saraikela Kharsawan,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD13-Sahibganj-30.11.12.pdf,Jharkhand,Sahibganj,2012-11-30,False,340,Sahebganj,fuzzy 0.89,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD12-Ranchi-30.11.12.pdf,Jharkhand,Ranchi,2012-11-30,False,339,Ranchi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD11-Pakur-30.11.12.pdf,Jharkhand,Pakur,2012-11-30,False,337,Pakur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD10-Lohardaga-30.11.12.pdf,Jharkhand,Lohardaga,2012-11-30,False,336,Lohardaga,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD6-Godda-30.11.12.pdf,Jharkhand,Godda,2012-11-30,False,330,Godda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD5-East%20Singhbhum-30.11.12.pdf,Jharkhand,east singhbum,2012-11-30,False,327,East Singhbum,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD16-West%20Singhbhum-30.11.12.pdf,Jharkhand,West Singhbhum,2012-11-30,False,343,West Singhbhum,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAJ32-Pratapgarh-30.10.12.pdf,Rajasthan,Pratapgarh,2012-10-30,False,629,Pratapgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAJ33-Sirohi-30.10.12.pdf,Rajasthan,Sirohi,2012-10-30,False,115,Sirohi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM2-North%20Sikkim-30.10.12.pdf,Sikkim,mangan,2012-10-30,False,226,Mangan,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM3-South%20Sikkim%20-30.10.12.pdf,Sikkim,namchi,2012-10-30,False,227,Namchi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM4-West%20Sikkim-30.10.12.pdf,Sikkim,gyalshing,2012-10-30,False,228,Gyalshing,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM1-East%20Sikkim-30.10.12.pdf,Sikkim,gangtok,2012-10-30,False,225,Gangtok,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM11-Cachar-30.10.12.pdf,Assam,Cachar,2012-10-30,False,282,Cachar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM20-Jorhat-30.10.12.pdf,Assam,Jorhat,2012-10-30,False,290,Jorhat,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP22-Ghaziabad-30.10.12.pdf,Uttar Pradesh,Ghaziabad,2012-10-30,False,145,Ghaziabad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP23-Moradabad-30.10.12.pdf,Uttar Pradesh,Moradabad,2012-10-30,False,171,Moradabad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM19-Darrang-30.10.12.pdf,Assam,Darrang,2012-10-30,False,283,Darrang,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM18-Barpeta-30.10.12.pdf,Assam,Barpeta,2012-10-30,False,280,Barpeta,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP24-Meerut-30.10.12.pdf,Uttar Pradesh,Meerut,2012-10-30,False,169,Meerut,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP25-Jyotiba%20Phule%20Nagar%20-30.10.12.pdf,Uttar Pradesh,Jyotiba Phule Nagar,2012-10-30,False,154,Amroha,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP17-Sant%20Ravidas%20Nagar-27.09.2012.pdf,Uttar Pradesh,Sant Ravidas Nagar,2012-09-27,False,179,Bhadohi,alias,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP19-Mirzapur-27.09.2012.pdf,Uttar Pradesh,Mirzapur,2012-09-27,False,170,Mirzapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP20-Sonbhadra-27.09.2012.pdf,Uttar Pradesh,Sonbhadra,2012-09-27,False,184,Sonbhadra,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP21-Varanasi-27.09.2012.pdf,Uttar Pradesh,Varanasi,2012-09-27,False,187,Varanasi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP18-Chandauli-27.09.2012.pdf,Uttar Pradesh,Chandauli,2012-09-27,False,135,Chandauli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP15-Kushinagar-27.09.2012.pdf,Uttar Pradesh,Kushinagar,2012-09-27,False,160,Kushi Nagar,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP16-Maharajganj-27.09.2012.pdf,Uttar Pradesh,Maharajganj,2012-09-27,False,164,Maharajganj,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP14-Jaunpur-27.09.2012.pdf,Uttar Pradesh,Jaunpur,2012-09-27,False,152,Jaunpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP11-Deoria-28.08.12.pdf,Uttar Pradesh,Deoria,2012-08-28,False,137,Deoria,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP13-Gorakhpur-28.08.12.pdf,Uttar Pradesh,Gorakhpur,2012-08-28,False,148,Gorakhpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAJ31-Pali-28.08.12.pdf,Rajasthan,Pali,2012-08-28,False,111,Pali,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD2-Chatra-28.08.12.pdf,Jharkhand,Chatra,2012-08-28,False,323,Chatra,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP12-Ghazipur-28.08.12.pdf,Uttar Pradesh,Ghazipur,2012-08-28,False,146,Ghazipur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK11-Shopian-10.08.12.pdf,Jammu & Kashmir,Shopian,2012-08-10,False,625,Shopian,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK5-Ganderbal-10.08.12.pdf,Jammu & Kashmir,Ganderbal,2012-08-10,False,626,Ganderbal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK6-Kargil-10.08.12.pdf,Jammu & Kashmir,Kargil,2012-08-10,False,6,Kargil,exact (successor state),True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK7-Kulgam-10.08.12.pdf,Jammu & Kashmir,Kulgam,2012-08-10,False,622,Kulgam,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK8-Kupwara-10.08.12.pdf,Jammu & Kashmir,Kupwara,2012-08-10,False,8,Kupwara,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK9-Leh-10.08.12.pdf,Jammu & Kashmir,leh ladakh,2012-08-10,False,9,Leh Ladakh,exact (successor state),True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK2-Bandipora-10.08.12.pdf,Jammu & Kashmir,Bandipora,2012-08-10,False,623,Bandipora,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP1-Una-10.08.12.pdf,Himachal Pradesh,Una,2012-08-10,False,26,Una,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH2-%20BIJAPUR-10.08.12.pdf,Chhattisgarh,BIJAPUR,2012-08-10,False,636,Bijapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK12-Srinagar-10.08.12.pdf,Jammu & Kashmir,Srinagar,2012-08-10,False,13,Srinagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK10-Pulwama-10.08.12.pdf,Jammu & Kashmir,Pulwama,2012-08-10,False,11,Pulwama,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD1-Garhwa-10.08.12.pdf,Jharkhand,Garhwa,2012-08-10,False,328,Garhwa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH3-KABIRDHAM-10.08.12.pdf,Chhattisgarh,KABIRDHAM,2012-08-10,False,382,Kabirdham,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK1-Anantnag-10.08.12.pdf,Jammu & Kashmir,Anantnag,2012-08-10,False,1,Anantnag,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH4-Raigarh-10.08.12-.pdf,Chhattisgarh,Raigarh,2012-08-10,False,386,Raigarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH5-Raipur-10.08.12-.pdf,Chhattisgarh,Raipur,2012-08-10,False,387,Raipur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK3-Baramulla-10.08.12.pdf,Jammu & Kashmir,Baramulla,2012-08-10,False,3,Baramulla,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH6-RAJNANDAON-10.08.12-.pdf,Chhattisgarh,RAJNANDAON,2012-08-10,False,388,Rajnandgaon,fuzzy 0.95,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK4-Budgam-10.08.12.pdf,Jammu & Kashmir,Budgam,2012-08-10,False,2,Budgam,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP10-Badaun-26.7.2012.pdf,Uttar Pradesh,budaun,2012-07-26,False,133,Budaun,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP8-Bareilly-26.7.2012.pdf,Uttar Pradesh,Bareilly,2012-07-26,False,130,Bareilly,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP7-Bijnor-26.7.2012.pdf,Uttar Pradesh,Bijnor,2012-07-26,False,132,Bijnor,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP6-Bulandshahar-26.7.2012.pdf,Uttar Pradesh,Bulandshahar,2012-07-26,False,134,Bulandshahr,fuzzy 0.96,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP1-Shahjhanpur-26.7.2012.pdf,Uttar Pradesh,Shahjhanpur,2012-07-26,False,180,Shahjahanpur,fuzzy 0.96,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP4-Rampur-26.7.2012.pdf,Uttar Pradesh,Rampur,2012-07-26,False,176,Rampur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP2-Pilibhit-26.7.2012.pdf,Uttar Pradesh,Pilibhit,2012-07-26,False,173,Pilibhit,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM12-%20DHUBRI-26.7.2012.pdf,Assam,DHUBRI,2012-07-26,False,285,Dhubri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP5-Muzaffarnagar-26.7.2012.pdf,Uttar Pradesh,Muzaffarnagar,2012-07-26,False,172,Muzaffarnagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM17-SIVASAGAR-26.7.2012.pdf,Assam,SIVASAGAR,2012-07-26,False,300,Sivasagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP9-Bagpat-26.7.2012.pdf,Uttar Pradesh,Bagpat,2012-07-26,False,124,Baghpat,fuzzy 0.92,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM16-NAGAON-26.7.2012.pdf,Assam,NAGAON,2012-07-26,False,297,Nagaon,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM15-KOKRAJHAR-26.7.2012.pdf,Assam,KOKRAJHAR,2012-07-26,False,294,Kokrajhar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM14-HAILAKANDI-26.7.2012.pdf,Assam,HAILAKANDI,2012-07-26,False,289,Hailakandi,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP3-Shahranpur-26.7.2012.pdf,Uttar Pradesh,Shahranpur,2012-07-26,False,177,Saharanpur,fuzzy 0.90,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM13-GOLAGHAT-26.7.2012.pdf,Assam,GOLAGHAT,2012-07-26,False,288,Golaghat,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ27-DHOLPUR-26.7.2012.pdf",Rajasthan,DHOLPUR,2012-07-26,False,98,Dholpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ30-ALWAR-26.7.2012.pdf",Rajasthan,ALWAR,2012-07-26,False,87,Alwar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ29-BHARATPUR-26.7.2012.pdf",Rajasthan,BHARATPUR,2012-07-26,False,91,Bharatpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ28-SAWAI%20MADHOPUR-26.7.2012.pdf",Rajasthan,SAWAI MADHOPUR,2012-07-26,False,113,Sawai Madhopur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ26-KARAULI-26.7.2012.pdf",Rajasthan,KARAULI,2012-07-26,False,108,Karauli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ25-HANUMANGARH-26.7.2012.pdf",Rajasthan,HANUMANGARH,2012-07-26,False,101,Hanumangarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/Rajasthan23-Banswara-5.7.2012.pdf",Rajasthan,Banswara,2012-07-05,False,88,Banswara,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP7-Gwalior-26.6.2012.pdf,Madhya Pradesh,Gwalior,2012-06-26,False,407,Gwalior,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP9-Khandawa-26.6.2012.pdf,Madhya Pradesh,east nimar,2012-06-26,False,405,East Nimar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP5-Dewas-26.6.2012.pdf,Madhya Pradesh,Dewas,2012-06-26,False,402,Dewas,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP6-Guna-26.6.2012.pdf,Madhya Pradesh,Guna,2012-06-26,False,406,Guna,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP8-Jhabua-26.6.2012.pdf,Madhya Pradesh,Jhabua,2012-06-26,False,412,Jhabua,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP4-Datia-26.6.2012.pdf,Madhya Pradesh,Datia,2012-06-26,False,401,Datia,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP11-Mandsour-26.6.2012.pdf,Madhya Pradesh,Mandsour,2012-06-26,False,416,Mandsaur,fuzzy 0.88,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP21-Bhind-26.6.2012.pdf,Madhya Pradesh,Bhind,2012-06-26,False,395,Bhind,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP23-Ujjain-26.6.2012.pdf,Madhya Pradesh,Ujjain,2012-06-26,False,435,Ujjain,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP17-Shajapur-26.6.2012.pdf,Madhya Pradesh,Shajapur,2012-06-26,False,430,Shajapur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP18-Sheopur-26.6.2012.pdf,Madhya Pradesh,Sheopur,2012-06-26,False,431,Sheopur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP19-Shivpuri-26.6.2012.pdf,Madhya Pradesh,Shivpuri,2012-06-26,False,432,Shivpuri,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP20-Ashoknagar-26.6.2012.pdf,Madhya Pradesh,Ashoknagar,2012-06-26,False,391,Ashoknagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP1-Badwani-26.6.2012.pdf,Madhya Pradesh,barwani,2012-06-26,False,393,Barwani,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP16-Sehore-26.6.2012.pdf,Madhya Pradesh,Sehore,2012-06-26,False,427,Sehore,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP15-Ratlam-26.6.2012.pdf,Madhya Pradesh,Ratlam,2012-06-26,False,423,Ratlam,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP14-Rajgarh-26.6.2012.pdf,Madhya Pradesh,Rajgarh,2012-06-26,False,422,Rajgarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP13-Neemach-26.6.2012.pdf,Madhya Pradesh,neemuch,2012-06-26,False,419,Neemuch,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP12-Morena-26.6.2012.pdf,Madhya Pradesh,Morena,2012-06-26,False,417,Morena,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP3-Burhanpur-26.6.2012.pdf,Madhya Pradesh,Burhanpur,2012-06-26,False,397,Burhanpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP22-Dhar-26.6.2012.pdf,Madhya Pradesh,Dhar,2012-06-26,False,403,Dhar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam1-Dhemaji-5.6.2012.pdf,Assam,Dhemaji,2012-06-05,False,284,Dhemaji,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam10-Dibrugarh-5.6.2012.pdf,Assam,Dibrugarh,2012-06-05,False,286,Dibrugarh,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam3-Karimganj-5.6.2012.pdf,Assam,Karimganj,2012-06-05,False,293,Karimganj,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam4-Tinsukia-5.6.2012.pdf,Assam,Tinsukia,2012-06-05,False,302,Tinsukia,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam6-Nalbari-5.6.2012.pdf,Assam,Nalbari,2012-06-05,False,298,Nalbari,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/Rajasthan24-Dungarpur-5.6.2012.pdf",Rajasthan,Dungarpur,2012-06-05,False,99,Dungarpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam7-Sonitpur-5.6.2012.pdf,Assam,Sonitpur,2012-06-05,False,301,Sonitpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam8-Bongaigaon-5.6.2012.pdf,Assam,Bongaigaon,2012-06-05,False,281,Bongaigaon,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam9-Kamrup-5.6.2012.pdf,Assam,Kamrup,2012-06-05,False,291,Kamrup,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ22-Udaipur-9.3.2012.pdf",Rajasthan,Udaipur,2012-03-09,False,117,Udaipur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ15-Jalore-9.3.2012.pdf",Rajasthan,Jalore,2012-03-09,False,104,Jalore,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ10-Barmer-9.3.2012.pdf",Rajasthan,Barmer,2012-03-09,False,90,Barmer,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ11-Bikaner-9.3.2012.pdf",Rajasthan,Bikaner,2012-03-09,False,93,Bikaner,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ12-Churu-9.3.2012.pdf",Rajasthan,Churu,2012-03-09,False,96,Churu,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ13-Dausa-9.3.2012.pdf",Rajasthan,Dausa,2012-03-09,False,97,Dausa,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ14-Jaiselmer-9.3.2012.pdf",Rajasthan,Jaiselmer,2012-03-09,False,103,Jaisalmer,fuzzy 0.89,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ19-Bundi-9.3.2012.pdf",Rajasthan,Bundi,2012-03-09,False,94,Bundi,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ20-Chittor-9.3.2012.pdf",Rajasthan,chittorgarh,2012-03-09,False,95,Chittorgarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ16-Jodhpur-9.3.2012.pdf",Rajasthan,Jodhpur,2012-03-09,False,107,Jodhpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ18-Bhilwara-9.3.2012.pdf",Rajasthan,Bhilwara,2012-03-09,False,92,Bhilwara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ17-Baran-9.3.2012.pdf",Rajasthan,Baran,2012-03-09,False,89,Baran,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ21-Rajsamand-9.3.2012.pdf",Rajasthan,Rajsamand,2012-03-09,False,112,Rajsamand,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%203-Birbhum-31.12.2011.pdf",West Bengal,Birbhum,2011-12-31,False,307,Birbhum,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2014-Paschim%20Medinapur-31.12.2011.pdf",West Bengal,medinipur west,2011-12-31,False,318,Medinipur West,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%201-Bankura-31.12.2011.pdf",West Bengal,Bankura,2011-12-31,False,305,Bankura,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2011-Murshidabad-31.12.2011.pdf",West Bengal,Murshidabad,2011-12-31,False,319,Murshidabad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2012-Nadia-31.12.2011.pdf",West Bengal,Nadia,2011-12-31,False,320,Nadia,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2028%20-Latur-%2031-12-2011.pdf",Maharashtra,Latur,2011-12-31,False,481,Latur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2029-Nanded-%2031-12-2011.pdf",Maharashtra,Nanded,2011-12-31,False,485,Nanded,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%207-Hooghly-31.12.2011.pdf",West Bengal,Hooghly,2011-12-31,False,312,Hooghly,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2031-Parbhani-%2031-12-2011.pdf",Maharashtra,Parbhani,2011-12-31,False,489,Parbhani,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%202-Bardhaman-31.12.2011.pdf",West Bengal,purba bardhaman,2011-12-31,False,306,Purba Bardhaman,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2013-North%2024%20Parganas-31-12-2011.pdf",West Bengal,24 paraganas north,2011-12-31,False,303,24 Paraganas North,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2033-Jalna-31-12-2011.pdf",Maharashtra,Jalna,2011-12-31,False,479,Jalna,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2030-Osmanabad-%2031-12-2011.pdf",Maharashtra,Osmanabad,2011-12-31,False,488,Osmanabad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal-10-Malda-31.12.2011.pdf",West Bengal,maldah,2011-12-31,False,316,Maldah,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal%205-Dakshin%20Dinajpur-31.12.2011.pdf",West Bengal,dinajpur dakshin,2011-12-31,False,310,Dinajpur Dakshin,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%208-Howrah-31.12.2011.pdf",West Bengal,Howrah,2011-12-31,False,313,Howrah,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal%2018-Uttar%20Dinajpur-31.12.2011.pdf",West Bengal,dinajpur uttar,2011-12-31,False,311,Dinajpur Uttar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal%204-Coochbehar-31.12.2011.pdf",West Bengal,Coochbehar,2011-12-31,False,308,Coochbehar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal%209-Jalpaiguri-31.12.2011.pdf",West Bengal,Jalpaiguri,2011-12-31,False,314,Jalpaiguri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2032-Hingoli-%2031-12-2011.pdf",Maharashtra,Hingoli,2011-12-31,False,477,Hingoli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2017-South%2024%20parganas-31.12.2011.pdf",West Bengal,24 paraganas south,2011-12-31,False,304,24 Paraganas South,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2016-Purulia-31.12.2011.pdf",West Bengal,Purulia,2011-12-31,False,321,Purulia,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal%206-Darjeeling-31.12.2011.pdf",West Bengal,Darjeeling,2011-12-31,False,309,Darjeeling,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2015-Purba%20Medinipur-31.12.2011.pdf",West Bengal,medinipur east,2011-12-31,False,317,Medinipur East,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2027-Beed-3%201-12-2011.pdf",Maharashtra,Beed,2011-12-01,False,470,Beed,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2026-Aurangabad-3%201-12-2011.pdf",Maharashtra,Aurangabad,2011-12-01,False,469,Aurangabad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH25-Sindhudurg%2004.10.2011.pdf",Maharashtra,Sindhudurg,2011-10-04,False,495,Sindhudurg,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH23-Raigarh%2004.10.2011.pdf",Maharashtra,raigad,2011-10-04,False,491,Raigad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH22-Thane%20%2004.10.2011.pdf",Maharashtra,Thane,2011-10-04,False,497,Thane,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA26-Yadgir%20%2004.10.2011.pdf",Karnataka,Yadgir,2011-10-04,False,635,Yadgir,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA25-Bellary%2004.10.2011.pdf",Karnataka,Bellary,2011-10-04,False,528,Ballari,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KA27-Chitradurga%2004.10.2011.pdf",Karnataka,Chitradurga,2011-10-04,False,533,Chitradurga,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KA28-Hassan%20%2004.10.2011.pdf",Karnataka,Hassan,2011-10-04,False,539,Hassan,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH24-Ratnagiri%2004.10.2011.pdf",Maharashtra,Ratnagiri,2011-10-04,False,492,Ratnagiri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2029-%20Khurdha%2004.10.2011.pdf",Odisha,khordha,2011-10-04,False,362,Khordha,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2028-%20Kendrapara%2004.10.2011.pdf",Odisha,Kendrapara,2011-10-04,False,360,Kendrapara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2030-%20Nabaranaga%2004.10.2011.pdf",Odisha,nabarangpur,2011-10-04,False,366,Nabarangpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KA29-Kodagu%20%2004.10.2011.pdf",Karnataka,Kodagu,2011-10-04,False,541,Kodagu,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR19-Jhajjar-30-06-2011.pdf",Haryana,Jhajjar,2011-06-30,False,64,Jhajjar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR12-Panchkula-30-06-2011.pdf",Haryana,Panchkula,2011-06-30,False,70,Panchkula,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR13-%20Panipat-30-06-2011.pdf",Haryana,Panipat,2011-06-30,False,71,Panipat,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR14-Rewari-30-06-2011.pdf",Haryana,Rewari,2011-06-30,False,72,Rewari,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR15-Rohtak-30-06-2011.pdf",Haryana,Rohtak,2011-06-30,False,73,Rohtak,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR16-Sirsa-30-06-2011.pdf",Haryana,Sirsa,2011-06-30,False,74,Sirsa,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR17-Sonipat-30-06-2011.pdf",Haryana,Sonipat,2011-06-30,False,75,Sonipat,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR18-Yamunanagar-30-06-2011.pdf",Haryana,Yamunanagar,2011-06-30,False,76,Yamunanagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR2-Fatehabad-30-06-2011.pdf",Haryana,Fatehabad,2011-06-30,False,61,Fatehabad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR10-Kurukshetra-30-06-2011.pdf",Haryana,Kurukshetra,2011-06-30,False,68,Kurukshetra,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR3-Gurgaon-30-06-11.pdf",Haryana,Gurgaon,2011-06-30,False,62,Gurugram,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR4-Karnal-30-06-2011.pdf",Haryana,Karnal,2011-06-30,False,67,Karnal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR5-Bhiwani-30-06-11.pdf",Haryana,Bhiwani,2011-06-30,False,59,Bhiwani,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR6%20-Ambala-30-06-2011.pdf",Haryana,Ambala,2011-06-30,False,58,Ambala,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR7-Faridabad-%2030-06-2011.pdf",Haryana,Faridabad,2011-06-30,False,60,Faridabad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR8-Jind-30-06-2011.pdf",Haryana,Jind,2011-06-30,False,65,Jind,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR9-Kaithal-30-06-2011.pdf",Haryana,Kaithal,2011-06-30,False,66,Kaithal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR11-Mahendragarh-30-06-2011.pdf",Haryana,Mahendragarh,2011-06-30,False,69,Mahendragarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER8-Idukki-30-06-2011.pdf",kerala,Idukki,2011-06-30,False,556,Idukki,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER9-Kollam-30-06-2011.pdf",kerala,Kollam,2011-06-30,False,559,Kollam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ4-Kota-30-06-2011.pdf",Rajasthan,Kota,2011-06-30,False,109,Kota,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER7-Alapuzha-30-06-2011.pdf",kerala,Alapuzha,2011-06-30,False,554,Alappuzha,fuzzy 0.94,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER6-Palakkad-30-06-2011.pdf",kerala,Palakkad,2011-06-30,False,563,Palakkad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER5-Kottayam-30-06-2011.pdf",kerala,Kottayam,2011-06-30,False,560,Kottayam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER4-Trissur-30-06-2011.pdf",kerala,Trissur,2011-06-30,False,566,Thrissur,fuzzy 0.93,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER3-Kozhikode-30-06-2011.pdf",kerala,Kozhikode,2011-06-30,False,561,Kozhikode,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER2-Kasaragod-30-06-2011.pdf",kerala,Kasaragod,2011-06-30,False,558,Kasaragod,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER14-Trivandrum-30-06-2011.pdf",kerala,thiruvananthapuram,2011-06-30,False,565,Thiruvananthapuram,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER13-Pathanamthitta-30-06-2011.pdf",kerala,Pathanamthitta,2011-06-30,False,564,Pathanamthitta,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ9-Sriganganagar-30-06-2011.pdf",Rajasthan,Sriganganagar,2011-06-30,False,100,Ganganagar,fuzzy 0.87,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ8-Nagaur-30-06-2011.pdf",Rajasthan,Nagaur,2011-06-30,False,110,Nagaur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ7-Sikar-30-06-2011.pdf",Rajasthan,Sikar,2011-06-30,False,114,Sikar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ5-Jhunjhuju-30-06-2011.pdf",Rajasthan,Jhunjhuju,2011-06-30,False,106,Jhunjhunu,fuzzy 0.89,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER12-Ernakulam-30-06-2011.pdf",kerala,Ernakulam,2011-06-30,False,555,Ernakulam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER11-Malappuram-30-06-2011.pdf",kerala,Malappuram,2011-06-30,False,562,Malappuram,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER10-Kannur-30-06-2011.pdf",kerala,Kannur,2011-06-30,False,557,Kannur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER1-Waynad-30-06-2011.pdf",kerala,Waynad,2011-06-30,False,567,Wayanad,fuzzy 0.92,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ6-Jhalawar-30-06-2011.pdf",Rajasthan,Jhalawar,2011-06-30,False,105,Jhalawar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR1-Hisar-30-06-2011.pdf",Haryana,Hisar,2011-06-30,False,63,Hisar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2027-%20Balasore%2031.05.2011.pdf",Odisha,baleshwar,2011-05-31,False,346,Baleshwar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2011-%20Bhadrak%2031.05.2011.pdf",Odisha,Bhadrak,2011-05-31,False,348,Bhadrak,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2013-%20Gajapati%2031.05.2011.pdf",Odisha,Gajapati,2011-05-31,False,353,Gajapati,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2015-%20Boudh%2031.05.2011.pdf",Odisha,Boudh,2011-05-31,False,349,Boudh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2016-%20Malkangiri%2031.05.2011.pdf",Odisha,Malkangiri,2011-05-31,False,364,Malkangiri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2017-%20Dhenkanal%2031.05.2011.pdf",Odisha,Dhenkanal,2011-05-31,False,352,Dhenkanal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2018-%20Jagatsinghpur%2031.05.2011.pdf",Odisha,Jagatsinghpur,2011-05-31,False,355,Jagatsinghapur,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2019-%20Jajpur%2031.05.2011.pdf",Odisha,Jajpur,2011-05-31,False,356,Jajapur,fuzzy 0.92,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%202-Cuttack%2031.05.2011.pdf",Odisha,Cuttack,2011-05-31,False,350,Cuttack,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2020-%20Jharsuguda%2031.05.2011.pdf",Odisha,Jharsuguda,2011-05-31,False,357,Jharsuguda,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2021-%20Kandhamal%2031.05.2011.pdf",Odisha,Kandhamal,2011-05-31,False,359,Kandhamal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2022-%20Koraput%2031.05.2011.pdf",Odisha,Koraput,2011-05-31,False,363,Koraput,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2023-%20Nuapada%2031.05.2011.pdf",Odisha,Nuapada,2011-05-31,False,368,Nuapada,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2024-%20Mayurbhanj%2031.05.2011.pdf",Odisha,Mayurbhanj,2011-05-31,False,365,Mayurbhanj,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2025-%20Keonjhar%2031.05.2011.pdf",Odisha,Keonjhar,2011-05-31,False,361,Kendujhar,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2026-%20Rayagada%2031.05.2011.pdf",Odisha,Rayagada,2011-05-31,False,370,Rayagada,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%203-%20Deogarh%2031.05.2011.pdf",Odisha,Deogarh,2011-05-31,False,351,Deogarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%204-%20Kalahandi%2031.05.2011.pdf",Odisha,Kalahandi,2011-05-31,False,358,Kalahandi,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%205-%20Nayagarh%2031.05.2011.pdf",Odisha,Nayagarh,2011-05-31,False,367,Nayagarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%206-%20Puri%2031.05.2011.pdf",Odisha,Puri,2011-05-31,False,369,Puri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2019-%20SBS%20Nagar%2031.05.2011.pdf",Punjab,shahid bhagat singh nagar,2011-05-31,False,40,Shahid Bhagat Singh Nagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2018-%20Sri%20Muktsar%20Sahib%2031.05.2011.pdf",Punjab,Sri Muktsar Sahib,2011-05-31,False,39,Sri Muktsar Sahib,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2017-%20Kapurthala%2031.05.2011.pdf",Punjab,Kapurthala,2011-05-31,False,35,Kapurthala,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2016-%20Tarn%20Tarn%2031.05.2011.pdf",Punjab,Tarn Tarn,2011-05-31,False,609,Tarn Taran,fuzzy 0.95,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2015-%20Fatehgarh%20Sahib%2031.05.2011.pdf",Punjab,Fatehgarh Sahib,2011-05-31,False,30,Fatehgarh Sahib,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%207-%20Sambalpur%2031.05.2011.pdf",Odisha,Sambalpur,2011-05-31,False,371,Sambalpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%208-%20Sonapur%2031.05.2011.pdf",Odisha,sonepur,2011-05-31,False,372,Sonepur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%209-%20Sundargarh%2031.05.2011.pdf",Odisha,Sundargarh,2011-05-31,False,373,Sundargarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2014-%20Ganjam%2031.05.2011.pdf",Odisha,Ganjam,2011-05-31,False,354,Ganjam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2012-%20Bolangir%2031.05.2011.pdf",Odisha,Bolangir,2011-05-31,False,345,Balangir,fuzzy 0.88,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KAR22-%20Haveri%2031.05.2011.pdf",Karnataka,Haveri,2011-05-31,False,540,Haveri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KAR21-%20Belgaum%2031.05.2011.pdf",Karnataka,Belgaum,2011-05-31,False,527,Belagavi,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2019-Surat%2031.05.2011.pdf",Gujarat,Surat,2011-05-31,False,459,Surat,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%2022-Amreli%2031.05.2011.pdf",Gujarat,Amreli,2011-05-31,False,439,Amreli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2018-Navsari%2031.05.2011.pdf",Gujarat,Navsari,2011-05-31,False,453,Navsari,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2017-Narmada%2031.05.2011.pdf",Gujarat,Narmada,2011-05-31,False,452,Narmada,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR%2020-%20Tumkur%2031.05.2011.pdf",Karnataka,Tumkur,2011-05-31,False,548,Tumakuru,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR19-%20Ramanagara%2031.05.2011.pdf",Karnataka,Ramanagara,2011-05-31,False,631,Ramanagara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR24-%20Mysore%2031.05.2011.pdf",Karnataka,Mysore,2011-05-31,False,545,Mysuru,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2021-Valsad%2031.05.2011.pdf",Gujarat,Valsad,2011-05-31,False,462,Valsad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2020-Tapi%2031.05.2011.pdf",Gujarat,Tapi,2011-05-31,False,641,Tapi,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KAR23-%20Uttara%20Kannada%2031.05.2011.pdf",Karnataka,Uttara Kannada,2011-05-31,False,550,Uttara Kannada,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2016-%20Dangs%2031.05.2011.pdf",Gujarat,Dangs,2011-05-31,False,444,Dang,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2015-Bharuch%2031.05.2011.pdf",Gujarat,Bharuch,2011-05-31,False,442,Bharuch,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%2023-Rajkot%2031.05.2011.pdf",Gujarat,Rajkot,2011-05-31,False,457,Rajkot,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%201-Angul%2031.05.2011.pdf",Odisha,Angul,2011-05-31,False,344,Anugul,fuzzy 0.91,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2010-%20Bargarh%2031.05.2011.pdf",Odisha,Bargarh,2011-05-31,False,347,Bargarh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%206-Porbandar%2030.04.2011.pdf",Gujarat,Porbandar,2011-04-30,False,456,Porbandar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2010-Mansa%2030.04.2011.pdf",Punjab,Mansa,2011-04-30,False,37,Mansa,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%209-Patan%2030.04.2011.pdf",Gujarat,Patan,2011-04-30,False,455,Patan,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%2010-Sabarkantha%2030.04.2011.pdf",Gujarat,Sabarkantha,2011-04-30,False,458,Sabar Kantha,fuzzy 0.96,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%208-Kutch%2030.04.2011.pdf",Gujarat,kachchh,2011-04-30,False,449,Kachchh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%204-Bhavnagar%2030.04.2011.pdf",Gujarat,Bhavnagar,2011-04-30,False,443,Bhavnagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2014-Vadodara%2030.04.2011.pdf",Gujarat,Vadodara,2011-04-30,False,461,Vadodara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2013-Panchmahals%2030.04.2011.pdf",Gujarat,Panchmahals,2011-04-30,False,454,Panch Mahals,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2012-Dahod%2030.04.2011.pdf",Gujarat,dohad,2011-04-30,False,445,Dohad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2011-Anand%2030.04.2011.pdf",Gujarat,Anand,2011-04-30,False,440,Anand,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%201-Amritsar%2030.04.2011.pdf",Punjab,Amritsar,2011-04-30,False,27,Amritsar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%205-Jamnagar%2030.04.2011.pdf",Gujarat,Jamnagar,2011-04-30,False,447,Jamnagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2011-Patiala%2030.04.2011.pdf",Punjab,Patiala,2011-04-30,False,41,Patiala,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%205-Ludhiana%2030.04.2011.pdf",Punjab,Ludhiana,2011-04-30,False,36,Ludhiana,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2012-Ropar%2030.04.2011.pdf",Punjab,Ropar,2011-04-30,False,42,Rupnagar,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%208-Moga%2030.04.2011.pdf",Punjab,Moga,2011-04-30,False,38,Moga,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%207-Gurdaspur%2030.04.2011.pdf",Punjab,Gurdaspur,2011-04-30,False,32,Gurdaspur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%206-Barnala%2030.04.2011.pdf",Punjab,Barnala,2011-04-30,False,605,Barnala,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%209-Jalandhar%2030.04.2011.pdf",Punjab,Jalandhar,2011-04-30,False,34,Jalandhar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%204-Hoshiarpur%2030.04.2011.pdf",Punjab,Hoshiarpur,2011-04-30,False,33,Hoshiarpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%203-Faridkot%2030.04.2011.pdf",Punjab,Faridkot,2011-04-30,False,29,Faridkot,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%202-Bathinda%2030.04.2011.pdf",Punjab,Bathinda,2011-04-30,False,28,Bathinda,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2014-Ferozpur%2030.04.2011.pdf",Punjab,Ferozpur,2011-04-30,False,31,Ferozepur,fuzzy 0.94,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2013-Sangrur%2030.04.2011.pdf",Punjab,Sangrur,2011-04-30,False,43,Sangrur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN21-MADURAI%20%2031.3.2011.pdf",Tamil Nadu,MADURAI,2011-03-31,False,578,Madurai,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR17-SHIMOGA%2031.03.2011.pdf",Karnataka,SHIMOGA,2011-03-31,False,547,Shivamogga,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN24-NILGIRIS%2031.3.2011.pdf",Tamil Nadu,NILGIRIS,2011-03-31,False,587,The Nilgiris,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN23-NAMAKKAL%2031.03.2011.pdf",Tamil Nadu,NAMAKKAL,2011-03-31,False,580,Namakkal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN22-NAGAPATTINAM%2031.3.2011.pdf",Tamil Nadu,NAGAPATTINAM,2011-03-31,False,579,Nagapattinam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR15-KOLAR%2031.03.2011.pdf",Karnataka,KOLAR,2011-03-31,False,542,Kolar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR16-MANDYA%2031.03.2011.pdf",Karnataka,MANDYA,2011-03-31,False,544,Mandya,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR12-CHIKMAGALUR%2031.03.2011.pdf",Karnataka,CHIKMAGALUR,2011-03-31,False,532,Chikkamagaluru,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR14-DAVANAGERE%2031.03.2011.pdf",Karnataka,DAVANAGERE,2011-03-31,False,535,Davangere,fuzzy 0.95,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR13-DAKSHINA%20KANNADA%2031.03.2011.pdf",Karnataka,DAKSHINA KANNADA,2011-03-31,False,534,Dakshina Kannada,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN29-SIVAGANGAI%2031.03.2011.pdf",Tamil Nadu,SIVAGANGAI,2011-03-31,False,585,Sivaganga,fuzzy 0.95,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR18-CHAMARAJANAGAR%2031.03.2011.pdf",Karnataka,CHAMARAJANAGAR,2011-03-31,False,531,Chamarajanagara,fuzzy 0.97,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH4-JALGAON%2031.03.2011.pdf",Maharashtra,JALGAON,2011-03-31,False,478,Jalgaon,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH9-SANGLI%2031.03.2011.pdf",Maharashtra,SANGLI,2011-03-31,False,493,Sangli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH8-%20PUNE%2031.03.2011.pdf",Maharashtra,PUNE,2011-03-31,False,490,Pune,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH7-NASIK%2031.03.2011.pdf",Maharashtra,NASIK,2011-03-31,False,487,Nashik,fuzzy 0.91,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf",Maharashtra,NANDURBAR,2011-03-31,False,486,Nandurbar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH5-%20KOLHAPUR%2031.03.2011.pdf",Maharashtra,KOLHAPUR,2011-03-31,False,480,Kolhapur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN30-VILUPPURAM%2031.03.2011.pdf",Tamil Nadu,VILUPPURAM,2011-03-31,False,596,Villupuram,fuzzy 0.90,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH3-DHULE%2031.03.2011.pdf",Maharashtra,DHULE,2011-03-31,False,474,Dhule,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH2-AHMEDNAGAR%2031.03.2011.pdf",Maharashtra,AHMEDNAGAR,2011-03-31,False,466,Ahmednagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH10-SATARA%2031.03.2011.pdf",Maharashtra,SATARA,2011-03-31,False,494,Satara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN28-ARIYALUR%2031.03.2011.pdf",Tamil Nadu,ARIYALUR,2011-03-31,False,610,Ariyalur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN25-PERAMBALUR%2031.3.2011.pdf",Tamil Nadu,PERAMBALUR,2011-03-31,False,581,Perambalur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN26-RAMANATHAPURAM%2031.3.2011.pdf",Tamil Nadu,RAMANATHAPURAM,2011-03-31,False,583,Ramanathapuram,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN27-Salem%2031.03.2011.pdf",Tamil Nadu,Salem,2011-03-31,False,584,Salem,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR11-CHICKBALLAPUR%2031.03.2011.pdf",Karnataka,chikkaballapura,2011-03-31,False,630,Chikkaballapura,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN31-VIRUDHUNAGAR%2031.03.2011.pdf",Tamil Nadu,VIRUDHUNAGAR,2011-03-31,False,597,Virudhunagar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN18-%20COIMBATORE%2031.03.2011.pdf",Tamil Nadu,COIMBATORE,2011-03-31,False,569,Coimbatore,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN19-DHARMAPURI%2031.03.2011.pdf",Tamil Nadu,DHARMAPURI,2011-03-31,False,571,Dharmapuri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN16-Thiruvannamalai%203.2.2011.pdf",Tamil Nadu,Thiruvannamalai,2011-02-03,False,593,Tiruvannamalai,fuzzy 0.97,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN1-Kancheepuram%203.2.2011.pdf",Tamil Nadu,Kancheepuram,2011-02-03,False,574,Kanchipuram,fuzzy 0.87,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN14-Thiruvarur%203.2.2011.pdf",Tamil Nadu,Thiruvarur,2011-02-03,False,590,Thiruvarur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN13-Thoothukudi3.2.2011.pdf",Tamil Nadu,tuticorin,2011-02-03,False,594,Tuticorin,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN12-Thirunelveli%203.2.2011.pdf",Tamil Nadu,Thirunelveli,2011-02-03,False,592,Tirunelveli,fuzzy 0.96,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN11-Pudukkottai%203.2.2011.pdf",Tamil Nadu,Pudukkottai,2011-02-03,False,582,Pudukkottai,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN10-Tiruchirappalli%203.2.2011.pdf",Tamil Nadu,Tiruchirappalli,2011-02-03,False,591,Tiruchirappalli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH1-Solapur%203.2.2011.pdf",Maharashtra,Solapur,2011-02-03,False,496,Solapur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ1-Banaskantha%203.2.2011.pdf",Gujarat,Banaskantha,2011-02-03,False,441,Banas Kantha,fuzzy 0.96,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA8-Gulbarga%203.2.2011.pdf",Karnataka,Gulbarga,2011-02-03,False,538,Kalaburagi,alias,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ3-Ajmer%203.2.2011.pdf",Rajasthan,Ajmer,2011-02-03,False,86,Ajmer,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA10-Raichur%203.2.2011.pdf",Karnataka,Raichur,2011-02-03,False,546,Raichur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ2-Tonk%203.2.2011.pdf",Rajasthan,Tonk,2011-02-03,False,116,Tonk,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ1-Jaipur%203.2.2011.pdf",Rajasthan,Jaipur,2011-02-03,False,102,Jaipur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA9-Gadag%203.2.2011.pdf",Karnataka,Gadag,2011-02-03,False,537,Gadag,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA7-Dharwad%203.2.2011.pdf",Karnataka,Dharwad,2011-02-03,False,536,Dharwad,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN15-.Tiruppur%203.2.2011.pdf",Tamil Nadu,.Tiruppur,2011-02-03,False,634,Tiruppur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA6-Bijapur%203.2.2011.pdf",Karnataka,vijayapura,2011-02-03,False,530,Vijayapura,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN17-Krishnagiri%203.2.2011.pdf",Tamil Nadu,Krishnagiri,2011-02-03,False,577,Krishnagiri,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN5-Erode%203.2.2011.pdf",Tamil Nadu,Erode,2011-02-03,False,573,Erode,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ3-Junagadh%203.2.2011.pdf",Gujarat,Junagadh,2011-02-03,False,448,Junagadh,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ2-Mehsana%203.2.2011.pdf",Gujarat,mahesana,2011-02-03,False,451,Mahesana,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN3-Vellore%203-2-2011.pdf",Tamil Nadu,Vellore,2011-02-03,False,595,Vellore,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN9-Thanjavur%203.2.2011.pdf",Tamil Nadu,Thanjavur,2011-02-03,False,586,Thanjavur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN8-Theni%203.2.2011.pdf",Tamil Nadu,Theni,2011-02-03,False,588,Theni,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN2-Thiruvallur%203.2.2011.pdf",Tamil Nadu,Thiruvallur,2011-02-03,False,589,Thiruvallur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN7-Dindigul%203.2.2011.pdf",Tamil Nadu,Dindigul,2011-02-03,False,572,Dindigul,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN6-Karur%203.2.2011.pdf",Tamil Nadu,Karur,2011-02-03,False,576,Karur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN4-Cuddalore%201-2-2011.pdf",Tamil Nadu,Cuddalore,2011-02-01,False,570,Cuddalore,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP11-Nellore%2031.1.2011.pdf",Andhra Pradesh,spsr nellore,2011-01-31,False,515,Spsr Nellore,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR2-Udupi%2031.1.2011.pdf",Karnataka,Udupi,2011-01-31,False,549,Udupi,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP15-Karimnagar%2031.1.2011.pdf",Andhra Pradesh,Karimnagar,2011-01-31,False,508,Karimnagar,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP14-Anantapur%2031.1.2011.pdf",Andhra Pradesh,Anantapur,2011-01-31,False,502,Anantapur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP13-Srikakulam%2031.1.2011.pdf",Andhra Pradesh,Srikakulam,2011-01-31,False,519,Srikakulam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP12-%20West%20Godawari%2031.1.2011.pdf",Andhra Pradesh,West Godawari,2011-01-31,False,523,West Godavari,fuzzy 0.92,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR3-Bengaluru_Rural%2031.1.2011.pdf",Karnataka,Bengaluru Rural,2011-01-31,False,526,Bengaluru Rural,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP1-Guntur%2031.1.11.pdf",Andhra Pradesh,Guntur,2011-01-31,False,506,Guntur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA1-Bagalkot%2031.1.2011.pdf",Karnataka,Bagalkot,2011-01-31,False,524,Bagalkote,fuzzy 0.94,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA4-Bidar%2031.1.2011.pdf",Karnataka,Bidar,2011-01-31,False,529,Bidar,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP10-Nalgonda%2031.1.2011.pdf",Andhra Pradesh,Nalgonda,2011-01-31,False,514,Nalgonda,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP16-Khammam%2031.1.2011.pdf",Andhra Pradesh,Khammam,2011-01-31,False,509,Khammam,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP17%20Prakasam%2031.1.2011.pdf",Andhra Pradesh,Prakasam,2011-01-31,False,517,Prakasam,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP18-RangaReddy%2031.1.2011.pdf",Andhra Pradesh,RangaReddy,2011-01-31,False,518,Ranga Reddy,alias (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP19-Visakhapatnam%2031.1.2011.pdf",Andhra Pradesh,Visakhapatnam,2011-01-31,False,520,Visakhapatanam,fuzzy 0.96,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP2-Chittoor%2031.1.2011.pdf",Andhra Pradesh,Chittoor,2011-01-31,False,503,Chittoor,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP20-WARANGAL%2031.1.2011.pdf",Andhra Pradesh,WARANGAL,2011-01-31,False,522,Warangal,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP21-Nizamabad%2031.1.2011.pdf",Andhra Pradesh,Nizamabad,2011-01-31,False,516,Nizamabad,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP3-East%20Godavari%2031.1.11.pdf",Andhra Pradesh,East Godavari,2011-01-31,False,505,East Godavari,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP4-Adilabad%2031.1.2011.pdf",Andhra Pradesh,Adilabad,2011-01-31,False,501,Adilabad,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP6-Krishna%2031.1.11.pdf",Andhra Pradesh,Krishna,2011-01-31,False,510,Krishna,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP7-%20Kurnool%2031.1.2011.pdf",Andhra Pradesh,Kurnool,2011-01-31,False,511,Kurnool,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP8-Mahabubnagar%2031.1.2011.pdf",Andhra Pradesh,Mahabubnagar,2011-01-31,False,512,Mahabubnagar,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP9-Medak%2031.1.2011.pdf",Andhra Pradesh,Medak,2011-01-31,False,513,Medak,exact (successor state),True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA5-Koppal%2031.1.2011.pdf",Karnataka,Koppal,2011-01-31,False,543,Koppal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR15-Dibang%20Valley.pdf,Arunachal Pradesh,Dibang Valley,,False,230,Dibang Valley,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR16-Kurung%20Kumey.pdf,Arunachal Pradesh,Kurung Kumey,,False,233,Kurung Kumey,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP5-Kadapa%2031%20jan.pdf",Andhra Pradesh,y s r,,False,504,Y.S.R.,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR17-Longding.pdf,Arunachal Pradesh,Longding,,False,666,Longding,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR18_Namsai.pdf,Arunachal Pradesh,Namsai,,False,678,Namsai,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam2-Lakhimpur-5.6..pdf,Assam,Lakhimpur,,False,295,Lakhimpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam5-Karbi%20Anglong-5.6.pdf,Assam,Karbi Anglong,,False,292,Karbi Anglong,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Goa/1North%20Goa.pdf,Goa,North Goa,,False,551,North Goa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Goa/2South%20Goa.pdf,Goa,South Goa,,False,552,South Goa,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/Arvalli.pdf,Gujarat,Arvalli,,False,672,Arvalli,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/Botad.pdf,Gujarat,Botad,,False,676,Botad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/Chhota%20Udepur.pdf,Gujarat,Chhota Udepur,,False,668,Chhotaudepur,fuzzy 0.96,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2023-Kheda%20%2004.105.2011.pdf",Gujarat,Kheda,,False,450,Kheda,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Unakoti.pdf,Tripura,Unakoti,,False,655,Unakoti,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/Mahisagar.pdf,Gujarat,Mahisagar,,False,669,Mahisagar,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Siaha.pdf,Mizoram,saiha,,False,267,Saiha,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Aizawl.pdf,Mizoram,Aizawl,,False,261,Aizawl,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Champhai.pdf,Mizoram,Champhai,,False,262,Champhai,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Lawngtlai.pdf,Mizoram,Lawngtlai,,False,264,Lawngtlai,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ1-Kolasib.pdf,Mizoram,Kolasib,,False,263,Kolasib,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ2-Serchhip.pdf,Mizoram,Serchhip,,False,268,Serchhip,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ3-Mamit.pdf,Mizoram,Mamit,,False,266,Mamit,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ4-Lunglei.pdf,Mizoram,Lunglei,,False,265,Lunglei,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL10-Mokokchung.pdf,Nagaland,Mokokchung,,False,246,Mokokchung,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%2022-Ahmedabad%20%2004.105.2011.pdf",Gujarat,ahmadabad,,False,438,Ahmadabad,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL11-Phek.pdf,Nagaland,Phek,,False,248,Phek,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL9-Kohima.pdf,Nagaland,Kohima,,False,245,Kohima,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Dhalai.pdf,Tripura,Dhalai,,False,269,Dhalai,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Gomati.pdf,Tripura,Gomati,,False,654,Gomati,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Khowai.pdf,Tripura,Khowai,,False,652,Khowai,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_North%20Tripura.pdf,Tripura,North Tripura,,False,270,North Tripura,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Sepahijala.pdf,Tripura,Sepahijala,,False,653,Sepahijala,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/Manipur_Bishnupur.pdf,Manipur,Bishnupur,,False,252,Bishnupur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR_9_SENAPATI.pdf,Manipur,SENAPATI,,False,257,Senapati,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR_8_Churachandpur.pdf,Manipur,Churachandpur,,False,254,Churachandpur,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR_4-Thoubal.pdf,Manipur,Thoubal,,False,259,Thoubal,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Akola.pdf",Maharashtra,Akola,,False,467,Akola,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Amravati.pdf",Maharashtra,Amravati,,False,468,Amravati,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Bhandara.pdf",Maharashtra,Bhandara,,False,471,Bhandara,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Buldhana.pdf",Maharashtra,Buldhana,,False,472,Buldhana,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Chandrapur.pdf",Maharashtra,Chandrapur,,False,473,Chandrapur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Gadchiroli.pdf",Maharashtra,Gadchiroli,,False,475,Gadchiroli,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Gondia.pdf",Maharashtra,Gondia,,False,476,Gondia,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Nagpur.pdf",Maharashtra,Nagpur,,False,484,Nagpur,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Wardha.pdf",Maharashtra,Wardha,,False,498,Wardha,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Washim.pdf",Maharashtra,Washim,,False,499,Washim,exact,True
+"https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Yavatmal.pdf",Maharashtra,Yavatmal,,False,500,Yavatmal,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR%201_Chandel.pdf,Manipur,Chandel,,False,253,Chandel,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_South%20Tripura.pdf,Tripura,South Tripura,,False,271,South Tripura,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR%203_Imphal-West.pdf,Manipur,Imphal West,,False,256,Imphal West,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR-5_Tamenglong.pdf,Manipur,Tamenglong,,False,258,Tamenglong,exact,True
+https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR%202_Imphal-east.pdf,Manipur,Imphal east,,False,255,Imphal East,exact,True

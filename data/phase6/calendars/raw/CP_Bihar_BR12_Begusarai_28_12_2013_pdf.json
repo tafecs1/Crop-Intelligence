@@ -1,0 +1,28 @@
+{
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR12_Begusarai%20_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Begusarai",
+ "district_lgd": "191",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-13",
+ "pdf_pages": 34,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June - 1st week of July",
+   "sowing_start_month": 6,
+   "sowing_end_month": 7,
+   "sowing_start_week": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+   "rejected_because": "sowing_start_week=10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  }
+ ],
+ "tokens": 2135
+}

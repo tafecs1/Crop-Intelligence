@@ -1,0 +1,30 @@
+{
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR15_Buxar_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Buxar",
+ "district_lgd": "194",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-13",
+ "pdf_pages": 30,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of August- 2nd week of August",
+   "sowing_start_month": 8,
+   "sowing_end_month": 8,
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "sowing_start_week": 15,
+   "rejected_because": "sowing_start_week=15"
+  }
+ ],
+ "tokens": 1825
+}

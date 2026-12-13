@@ -1,0 +1,28 @@
+{
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR25_Munger_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Munger",
+ "district_lgd": "207",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-13",
+ "pdf_pages": 33,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 3rd week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 28,
+   "rejected_because": "sowing_start_week=28"
+  }
+ ],
+ "tokens": 6462
+}

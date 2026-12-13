@@ -1,0 +1,28 @@
+{
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR26_Muzaffarpur_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Muzaffarpur",
+ "district_lgd": "208",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-13",
+ "pdf_pages": 29,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June",
+   "sowing_start_month": 6,
+   "sowing_end_month": 6,
+   "sowing_start_week": 26,
+   "rejected_because": "sowing_start_week=26"
+  }
+ ],
+ "tokens": 15255
+}
