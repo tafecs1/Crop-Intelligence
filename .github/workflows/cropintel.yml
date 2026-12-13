@@ -9,9 +9,13 @@ on:
         required: true
         default: 'check'
         type: choice
-        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland, sources-probe]
+        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland, sources-probe, calendars]
       month:
         description: 'Month for extract (YYYY-MM, blank = latest finished month)'
+        required: false
+        default: ''
+      limit:
+        description: 'calendars: plans to read this run (blank = 150)'
         required: false
         default: ''
 
@@ -43,6 +47,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       PYTHONUNBUFFERED: '1'
       MONTH: ${{ github.event.inputs.month }}
+      LIMIT: ${{ github.event.inputs.limit }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
