@@ -271,8 +271,29 @@ def sources_probe():
         print('   ❌', r)
 
 
+def calendars():
+    """Phase 6 step 2: district crop calendars from the ICAR-CRIDA contingency plans (Gemini reads the sowing-window table).
+    Each run does up to LIMIT new plans (default 150) and stops early at the Gemini daily quota; re-run until all are done."""
+    import pandas as pd, requests
+    from . import calendars as K
+    lim = int(os.environ.get('LIMIT', '').strip() or 150)
+    m = pd.read_csv(config.MASTER_CSV, dtype=str)
+    cal, rep = K.run(requests.get, requests.post, os.environ.get('GEMINI_API_KEY', '').strip(),
+                     os.path.join(config.DATA_DIR, 'phase6'), m, limit=lim)
+    print('📚 plans:', {k: rep[k] for k in ('plans_listed', 'plans_matched_to_lgd', 'plans_used', 'match_types', 'unmatched')})
+    print('🤖 model:', rep['model'], '| this run:', rep['extract'])
+    print('🗓️ district calendar:', rep['calendar'])
+    if len(cal):
+        own = cal[cal.distance_km == 0]
+        print('🌾 rows by crop (own plans):')
+        print(own.groupby(['crop', 'season']).size().unstack(fill_value=0).to_string())
+    left = rep['extract']['to_do'] - rep['extract']['done_now']
+    print(f'➡️ plans still to read: {left}' + (' – run "calendars" again' if left > 0 else ' – all plans read ✅'))
+
+
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
-         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland, 'sources-probe': sources_probe}
+         'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland, 'sources-probe': sources_probe,
+         'calendars': calendars}
 
 
 def main(argv=None):
