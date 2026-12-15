@@ -153,10 +153,12 @@ def subset_pdf(pdf_bytes, pages):
     return buf.getvalue()
 
 
-def gemini_json(post, key, model, text, prompt, schema, timeout=300, pdf_part=None):
-    parts = [{'inline_data': {'mime_type': 'application/pdf', 'data': base64.b64encode(pdf_part).decode()}}] if pdf_part else []
+def gemini_json(post, key, model, text, prompt, schema, timeout=300, pdf_part=None, max_tokens=8192):
+    pdfs = pdf_part if isinstance(pdf_part, (list, tuple)) else ([pdf_part] if pdf_part else [])
+    parts = [{'inline_data': {'mime_type': 'application/pdf', 'data': base64.b64encode(p).decode()}} for p in pdfs]
     base = {'contents': [{'parts': parts + [{'text': prompt + '\n\nDOCUMENT TEXT (same pages):\n' + text}]}],
-            'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json', 'responseSchema': schema}}
+            'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json', 'responseSchema': schema,
+                                 'maxOutputTokens': max_tokens}}
     attempts = [dict(base, generationConfig=dict(base['generationConfig'], thinkingConfig={'thinkingBudget': 0})), base, base]
     last = ''
     for body in attempts:
@@ -167,7 +169,7 @@ def gemini_json(post, key, model, text, prompt, schema, timeout=300, pdf_part=No
             continue
         if r.status_code == 200:
             break
-        last = f'Gemini HTTP {r.status_code}: {r.text[:300]}'
+        last = f'Gemini HTTP {r.status_code}: {r.text[:1500]}'
         if r.status_code not in (400, 429, 500, 503):
             raise RuntimeError(last)
         time.sleep(5)

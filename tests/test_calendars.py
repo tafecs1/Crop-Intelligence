@@ -72,31 +72,38 @@ def test_nearest_plan_prefers_same_state():
     assert near['701'][0] == '700' and 50 < near['701'][1] < 120
 
 
-def _raw(tmp, url, lgd, rows, status='ok'):
+def _raw(tmp, url, lgd, rows, status='ok', district='x'):
     os.makedirs(tmp / K.RAW_DIR, exist_ok=True)
     (tmp / K.RAW_DIR / (K.slug(url) + '.json')).write_text(json.dumps(
-        {'url': url, 'state': 'x', 'district': 'x', 'district_lgd': lgd, 'status': status, 'plan_date': None, 'rows': rows}))
+        {'v': K.CACHE_VERSION, 'url': url, 'state': 'x', 'district': district, 'district_lgd': lgd, 'status': status,
+         'plan_date': '2014-03-12', 'rows': rows}))
 
 
-def test_build_fills_missing_districts_from_nearest_plan(tmp_path):
-    row = {'crop': 'Paddy', 'season': 'Kharif', 'sowing_window_text': '3rd week of June', 'sowing_start_month': 6,
-           'sowing_end_month': 7, 'page': 5}
-    _raw(tmp_path, BASE + 'a.pdf', '700', [row])
-    _raw(tmp_path, BASE + 'b.pdf', '230', [dict(row, crop='Greengram', season='Kharif', sowing_window_text='March',
-                                                 sowing_start_month=3, sowing_end_month=4)])
+def test_parse_window_words_to_months_and_weeks():
+    P = K.parse_window
+    assert P('4th week of June - 2nd week of July') == (6, 4, 7, 2)
+    assert P('Mid July- early Sept') == (7, 2, 9, 1)
+    assert P('15th June to 10th July') == (6, 3, 7, 2)
+    assert P('June-July') == (6, 1, 7, 4)
+    assert P('Second fortnight of June') == (6, 3, 6, 4)
+    assert P('Last week of Oct') == (10, 4, 10, 4)
+    assert P('Kharif') is None
+
+
+def test_build_uses_own_plans_only_and_parses_text(tmp_path):
+    row = {'crop': 'Paddy', 'season': 'Kharif', 'sowing_window_text': '3rd week of June - 2nd week of July', 'page': 5}
+    _raw(tmp_path, BASE + 'a.pdf', '700', [row], district='Purba Bardhaman')
+    _raw(tmp_path, BASE + 'b.pdf', '230', [dict(row, crop='Greengram', sowing_window_text='March - April')])
     cal, rep = K.build(str(tmp_path), MASTER)
-    assert rep['lgd_districts_own_plan'] == 2 and rep['lgd_districts_nearest_plan'] == 6 and rep['season_relabelled'] == 1
-    pb = cal[cal.district_lgd == '701'].iloc[0]
-    assert pb.crop == 'Rice' and pb.calendar_from_lgd == '700' and pb.evidence.startswith('Inferred – nearest district plan')
-    assert (tmp_path / 'district_calendar.csv').exists()
+    assert rep['lgd_districts_own_plan'] == 2 and rep['season_relabelled'] == 1
+    r = cal[cal.district_lgd == '700'].iloc[0]
+    assert (r.crop, r.sowing_start_month, r.sowing_start_week, r.sowing_end_month, r.sowing_end_week) == ('Rice', 6, 3, 7, 2)
+    assert set(cal.district_lgd) == {'700', '230'}                       # no far-away filling here any more
 
 
-def test_extract_resumes_and_stops_at_daily_quota(tmp_path):
+def test_extract_batches_plans_and_stops_at_daily_quota(tmp_path):
     key = 'SECRET-9'
     pdf = make_pdf(['profile', 'Sowing window for 5 major field crops Rice 3rd week of June'])
-    out = {'state': 'Bihar', 'district': 'Vaishali', 'crops': [
-        {'crop': 'Rice', 'season': 'Kharif', 'sowing_window_text': '3rd week of June', 'sowing_start_month': 6,
-         'sowing_end_month': 7}]}
     calls = {'n': 0}
 
     def get(url, **k):
@@ -104,22 +111,33 @@ def test_extract_resumes_and_stops_at_daily_quota(tmp_path):
 
     def post(url, **k):
         calls['n'] += 1
-        if calls['n'] > 2:
+        assert len(k['json']['contents'][0]['parts']) == 4                   # 3 PDFs + text in one request
+        if calls['n'] > 1:
             return R(status=429, content=f'RESOURCE_EXHAUSTED GenerateRequestsPerDayPerProjectPerModel key={key}'.encode())
-        return R(j={'candidates': [{'content': {'parts': [{'text': json.dumps(out)}]}}], 'usageMetadata': {'totalTokenCount': 5}})
+        out = {'plans': [{'k': i, 'crops': [{'crop': 'Rice', 'season': 'Kharif', 'sowing_window_text': '3rd week of June - July'}]}
+                         for i in (1, 2, 3)]}
+        return R(j={'candidates': [{'content': {'parts': [{'text': json.dumps(out)}]}}], 'usageMetadata': {'totalTokenCount': 9}})
 
-    plans = pd.DataFrame({'url': [BASE + f'CP/Bihar/p{i}.pdf' for i in range(4)], 'state': 'Bihar', 'district': 'Vaishali',
+    plans = pd.DataFrame({'url': [BASE + f'CP/Bihar/p{i}.pdf' for i in range(6)], 'state': 'Bihar', 'district': 'Vaishali',
                           'district_lgd': '230', 'plan_date': None})
     import cropintel.probe as P
     P.time.sleep = lambda s: None
     rep = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None)
-    assert rep['done_now'] == 2 and 'quota' in rep['stopped']
-    assert len(os.listdir(tmp_path / K.RAW_DIR)) == 2
-    assert key not in ''.join((tmp_path / K.RAW_DIR / f).read_text() for f in os.listdir(tmp_path / K.RAW_DIR))
+    assert rep['done_now'] == 3 and rep['requests'] == 1 and 'quota' in rep['stopped']
+    files = os.listdir(tmp_path / K.RAW_DIR)
+    assert len(files) == 3 and key not in ''.join((tmp_path / K.RAW_DIR / f).read_text() for f in files)
+    rec = json.loads((tmp_path / K.RAW_DIR / files[0]).read_text())
+    assert rec['rows'][0]['window'] == [6, 3, 7, 4]
     calls['n'] = 0
     rep2 = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None)
-    assert rep2['already_done'] == 2 and rep2['done_now'] == 2
+    assert rep2['already_done'] == 3 and rep2['done_now'] == 3
+
+
+def test_v1_cache_is_read_again(tmp_path):
+    os.makedirs(tmp_path / K.RAW_DIR)
+    (tmp_path / K.RAW_DIR / 'old.json').write_text(json.dumps({'url': 'u', 'rows': []}))
+    assert K._done(str(tmp_path / K.RAW_DIR)) == set()
 
 
 def test_calendars_step_registered():
-    assert 'calendars' in main.STEPS
+    assert {'calendars', 'ideal', 'auto'} <= set(main.STEPS)

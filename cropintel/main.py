@@ -271,29 +271,67 @@ def sources_probe():
         print('   ❌', r)
 
 
-def calendars():
-    """Phase 6 step 2: district crop calendars from the ICAR-CRIDA contingency plans (Gemini reads the sowing-window table).
-    Each run does up to LIMIT new plans (default 150) and stops early at the Gemini daily quota; re-run until all are done."""
+def _ist_today():
+    if config.RUN_DATE:
+        return dt.date.fromisoformat(config.RUN_DATE)
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
+
+
+def _read_calendars(lim):
+    """Gemini reads up to `lim` more contingency plans (skipped when all are read) and the own-plan calendar is rebuilt."""
     import pandas as pd, requests
     from . import calendars as K
-    lim = int(os.environ.get('LIMIT', '').strip() or 150)
     m = pd.read_csv(config.MASTER_CSV, dtype=str)
     cal, rep = K.run(requests.get, requests.post, os.environ.get('GEMINI_API_KEY', '').strip(),
                      os.path.join(config.DATA_DIR, 'phase6'), m, limit=lim)
-    print('📚 plans:', {k: rep[k] for k in ('plans_listed', 'plans_matched_to_lgd', 'plans_used', 'match_types', 'unmatched')})
+    print('📚 plans:', {k: rep[k] for k in ('plans_listed', 'plans_matched_to_lgd', 'plans_used', 'match_types')})
     print('🤖 model:', rep['model'], '| this run:', rep['extract'])
-    print('🗓️ district calendar:', rep['calendar'])
-    if len(cal):
-        own = cal[cal.distance_km == 0]
-        print('🌾 rows by crop (own plans):')
-        print(own.groupby(['crop', 'season']).size().unstack(fill_value=0).to_string())
+    print('🗓️ own-plan calendar:', rep['calendar'])
     left = rep['extract']['to_do'] - rep['extract']['done_now']
-    print(f'➡️ plans still to read: {left}' + (' – run "calendars" again' if left > 0 else ' – all plans read ✅'))
+    print(f'➡️ plans still to read: {left}' + (' – the daily automatic run continues' if left > 0 else ' – all plans read ✅'))
+    return cal, m
+
+
+def calendars():
+    """Phase 6 step 2: read the next batch of ICAR-CRIDA contingency plans (LIMIT, default 150)."""
+    _read_calendars(int(os.environ.get('LIMIT', '').strip() or 150))
+
+
+def ideal(cal=None, m=None):
+    """Ideal_Crop_Window tab: every district × crop × season, never blank (own plan → nearest → state → India → reference)."""
+    import pandas as pd
+    from . import calendars as K, window as W, sheet
+    m = m if m is not None else pd.read_csv(config.MASTER_CSV, dtype=str)
+    if cal is None:
+        cal, _ = K.build(os.path.join(config.DATA_DIR, 'phase6'), m)
+    mix = pd.read_csv(os.path.join(config.DATA_DIR, 'govstats', 'crop_mix_district.csv'), dtype={'district_lgd': str})
+    obs_f = os.path.join(config.DATA_DIR, 'phase6', 'observed_sowing_district.csv')
+    obs = pd.read_csv(obs_f) if os.path.exists(obs_f) else None          # satellite sowing dates – optional
+    today = _ist_today()
+    run_id = f"RUN-{today:%Y%m%d}-{os.environ.get('GITHUB_RUN_ID', 'local')}"
+    df, rep = W.build(mix, cal, m, today, run_id, obs)
+    print('🪟 Ideal_Crop_Window:', rep)
+    if rep['blank_cells']:
+        raise SystemExit(f"⛔ {rep['blank_cells']} blank cells – not written")
+    _, sh = connect.sheets(connect.sheet_id(config.SHEET_ID_RAW))
+    n = sheet.write_tab(sh, 'Ideal_Crop_Window', df, freeze_cols=6)
+    print(f'✅ Ideal_Crop_Window written: {len(df):,} rows × {len(df.columns)} columns ({n:,} cells)')
+
+
+def auto():
+    """Daily automatic run (no Earth Engine needed): read more plans if any are left, rebuild and write Ideal_Crop_Window.
+    A Gemini problem never stops the tab from being refreshed from what is already read."""
+    cal = m = None
+    try:
+        cal, m = _read_calendars(int(os.environ.get('LIMIT', '').strip() or 150))
+    except BaseException as e:                         # quota / network / key – keep going with the cached plans
+        print(f'⚠️ calendar reading skipped this run: {type(e).__name__}: {str(e)[:200]}')
+    ideal(cal, m)
 
 
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
          'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland, 'sources-probe': sources_probe,
-         'calendars': calendars}
+         'calendars': calendars, 'ideal': ideal, 'auto': auto}
 
 
 def main(argv=None):
