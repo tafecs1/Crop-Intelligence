@@ -1,0 +1,85 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR23_Madhepura_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Madhepura",
+ "district_lgd": "205",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-15",
+ "pdf_pages": 42,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June - 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ]
+  },
+  {
+   "crop": "Jute",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of March - 3rd week of April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    3,
+    3,
+    4,
+    3
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November - 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 1st week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    12,
+    1
+   ]
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of April - 4th week of April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    4,
+    4
+   ]
+  }
+ ],
+ "rejected": [],
+ "tokens": 4417
+}

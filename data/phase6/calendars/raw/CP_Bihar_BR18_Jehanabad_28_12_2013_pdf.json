@@ -1,28 +1,137 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR18_Jehanabad%20_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Jehanabad",
  "district_lgd": "199",
  "plan_date": "2013-12-28",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-15",
  "pdf_pages": 39,
  "pages_sent": [
   6,
   7
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "4th week of June – 2nd week of July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
-   "sowing_start_week": 48,
-   "rejected_because": "sowing_start_week=48"
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ]
+  },
+  {
+   "crop": "Greengram",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of March - 1st week of April",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    2,
+    4,
+    1
+   ]
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 31st July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ]
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May – 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week November – 3rd week November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ]
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 1st week of March",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    3,
+    1
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ]
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rdd week of October – 2ndweek of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ]
   }
  ],
- "tokens": 4784
+ "rejected": [],
+ "tokens": 2367
 }

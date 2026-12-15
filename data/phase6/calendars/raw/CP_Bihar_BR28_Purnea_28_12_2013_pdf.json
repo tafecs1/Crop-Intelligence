@@ -1,0 +1,189 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR28_Purnea_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "purnia",
+ "district_lgd": "214",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-15",
+ "pdf_pages": 21,
+ "pages_sent": [
+  4,
+  5
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st -2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    11,
+    2,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Boro-Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "October- December",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    12,
+    4
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "October November",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November- 1st week of January",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    11,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "crop": "Boro-Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October.- 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    2,
+    12,
+    2
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "November-December",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "October.- November",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ]
+  }
+ ],
+ "rejected": [],
+ "tokens": 4417
+}

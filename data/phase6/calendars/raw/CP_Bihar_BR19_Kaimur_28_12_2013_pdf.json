@@ -1,28 +1,137 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR19_Kaimur%20_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Kaimur",
  "district_lgd": "200",
  "plan_date": "2013-12-28",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-15",
  "pdf_pages": 24,
  "pages_sent": [
   6,
   7
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "4th week of June – 2nd week of July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
-   "sowing_start_week": 401,
-   "rejected_because": "sowing_start_week=401"
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ]
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May – 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    3
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ]
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ]
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 3rd week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    3
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November- 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ]
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October-2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October - 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ]
   }
  ],
- "tokens": 4706
+ "rejected": [],
+ "tokens": 2367
 }

@@ -1,11 +1,12 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR13_Bhagalpur_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Bhagalpur",
  "district_lgd": "192",
  "plan_date": "2013-12-28",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-15",
  "pdf_pages": 26,
  "pages_sent": [
   4,
@@ -17,67 +18,146 @@
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "June to July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
    "farming_situation": "Rainfed",
-   "page": 4
+   "page": 4,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ]
   },
   {
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "June to July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
    "farming_situation": "Irrigated",
-   "page": 4
-  },
-  {
-   "crop": "Maize",
-   "season": "Kharif",
-   "sowing_window_text": "June to July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
-   "farming_situation": "Rainfed",
-   "page": 4
+   "page": 4,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ]
   },
   {
    "crop": "Maize",
    "season": "Kharif",
    "sowing_window_text": "May to June",
-   "sowing_start_month": 5,
-   "sowing_end_month": 6,
    "farming_situation": "Irrigated",
-   "page": 4
-  }
- ],
- "rejected": [
-  {
-   "crop": "Wheat",
-   "season": "Rabi",
-   "sowing_window_text": "3rd week October – 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "sowing_start_week": 37,
-   "rejected_because": "sowing_start_week=37"
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ]
   },
   {
    "crop": "Wheat",
    "season": "Rabi",
    "sowing_window_text": "3rd week October – 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "sowing_start_week": 38,
-   "rejected_because": "sowing_start_week=38"
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week Oct. – 2nd week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "October to November",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ]
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "August - September",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ]
   },
   {
    "crop": "Wheat",
    "season": "Rabi",
-   "sowing_window_text": "3rd week October – 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "sowing_start_week": 39,
-   "rejected_because": "sowing_start_week=39"
+   "sowing_window_text": "2nd week of November – 1st week of January",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    11,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "October - November",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ]
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    2,
+    12,
+    2
+   ]
   }
  ],
- "tokens": 5539
+ "rejected": [],
+ "tokens": 2972
 }

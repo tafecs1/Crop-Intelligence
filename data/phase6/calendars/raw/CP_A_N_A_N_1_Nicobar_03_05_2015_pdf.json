@@ -1,12 +1,14 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/A&N/A&N%201-Nicobar-03.05.2015.pdf",
  "state": "Andaman & Nicobar",
  "district": "Nicobar",
  "district_lgd": "603",
  "plan_date": "2015-05-03",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-15",
  "pdf_pages": 21,
  "pages_sent": [],
- "status": "no sowing-window table found"
+ "status": "no sowing-window table found",
+ "rows": []
 }

@@ -1,11 +1,12 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR17_Gaya%20_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Gaya",
  "district_lgd": "196",
  "plan_date": "2013-12-28",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-15",
  "pdf_pages": 31,
  "pages_sent": [
   6,
@@ -17,69 +18,81 @@
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "4th week of May – 4th week of June",
-   "sowing_start_month": 5,
-   "sowing_end_month": 6,
-   "farming_situation": "Kharif-Irrigated",
+   "farming_situation": "Irrigated",
    "page": 6,
-   "sowing_end_week": 4,
-   "sowing_start_week": 4
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ]
   },
   {
    "crop": "Maize",
    "season": "Kharif",
    "sowing_window_text": "4th week of May – 4th week of June",
-   "sowing_start_month": 5,
-   "sowing_end_month": 6,
-   "farming_situation": "Kharif-Irrigated",
+   "farming_situation": "Irrigated",
    "page": 6,
-   "sowing_end_week": 4,
-   "sowing_start_week": 4
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ]
   },
   {
    "crop": "Lentil",
    "season": "Rabi",
    "sowing_window_text": "2nd week of October - 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "farming_situation": "Rabi- Rainfed",
+   "farming_situation": "Rainfed",
    "page": 6,
-   "sowing_end_week": 2,
-   "sowing_start_week": 2
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ]
   },
   {
    "crop": "Wheat",
    "season": "Rabi",
    "sowing_window_text": "2nd week of November - 2nd week of December",
-   "sowing_start_month": 11,
-   "sowing_end_month": 12,
-   "farming_situation": "Rabi-Irrigated",
+   "farming_situation": "Irrigated",
    "page": 6,
-   "sowing_end_week": 2,
-   "sowing_start_week": 2
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ]
   },
   {
    "crop": "Lentil",
    "season": "Rabi",
    "sowing_window_text": "2nd week of October – 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "farming_situation": "Rabi-Irrigated",
+   "farming_situation": "Irrigated",
    "page": 6,
-   "sowing_end_week": 2,
-   "sowing_start_week": 2
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ]
   },
   {
    "crop": "Potato",
    "season": "Rabi",
    "sowing_window_text": "4th week of October - 2nd week of November",
-   "sowing_start_month": 10,
-   "sowing_end_month": 11,
-   "farming_situation": "Rabi-Irrigated",
+   "farming_situation": "Irrigated",
    "page": 6,
-   "sowing_end_week": 2,
-   "sowing_start_week": 4
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ]
   }
  ],
  "rejected": [],
- "tokens": 4219
+ "tokens": 2448
 }

@@ -1,0 +1,150 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR16_East%20Champaran_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "purbi champaran",
+ "district_lgd": "213",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-15",
+ "pdf_pages": 35,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July - 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ]
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July - 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May-2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "July - August",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ]
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ]
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "October- November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 3rd week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ]
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February- 3rd week of April",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    4,
+    3
+   ]
+  }
+ ],
+ "rejected": [],
+ "tokens": 2448
+}
