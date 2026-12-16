@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM25-Morigaon-09.02.2017.pdf",
+ "state": "Assam",
+ "district": "Morigaon",
+ "district_lgd": "296",
+ "plan_date": "2017-02-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 54,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "Sep-Oct",
+   "farming_situation": "Autumn paddy",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Paddy",
+   "season": "Summer",
+   "sowing_window_text": "March- April",
+   "farming_situation": "Summer paddy (Boro rice)",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "Mid Aug-Mid Sept",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    8,
+    2,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Rapeseed",
+   "season": "Rabi",
+   "sowing_window_text": "15th Oct-15th Nov",
+   "farming_situation": "Autumn paddy",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4:Jute",
+   "season": "Kharif",
+   "sowing_window_text": "March- April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5:Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "March- April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2030
+}

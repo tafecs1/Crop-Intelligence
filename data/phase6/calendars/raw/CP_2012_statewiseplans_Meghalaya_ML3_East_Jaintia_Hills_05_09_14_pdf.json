@@ -1,0 +1,413 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML3-East%20Jaintia%20Hills-05.09.14.pdf",
+ "state": "Meghalaya",
+ "district": "East Jaintia Hills",
+ "district_lgd": "657",
+ "plan_date": "2014-09-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 69,
+ "pages_sent": [
+  9,
+  10,
+  11
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Low altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Low altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Low altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Low altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Low altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Low altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Low altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "November-December",
+   "farming_situation": "Low altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Low altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Mid altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "Mid altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Mid altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Mid altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Mid altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "July -august",
+   "farming_situation": "Mid altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Mid altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "November",
+   "farming_situation": "Mid altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Mid altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "May",
+   "farming_situation": "High altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "High altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "High altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed and Mustard",
+   "season": "Kharif",
+   "sowing_window_text": "March- July",
+   "farming_situation": "High altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "High altitude areas - Kharif- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "May-June",
+   "farming_situation": "High altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "July - November",
+   "farming_situation": "High altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "High altitude areas - Rabi- Rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "November",
+   "farming_situation": "High altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "March",
+   "farming_situation": "High altitude areas - Spring-rainfed",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2954
+}

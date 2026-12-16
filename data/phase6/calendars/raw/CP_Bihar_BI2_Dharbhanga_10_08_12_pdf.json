@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BI2-Dharbhanga-10.08.12-.pdf",
+ "state": "Bihar",
+ "district": "Dharbhanga",
+ "district_lgd": "195",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 38,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2446
+}

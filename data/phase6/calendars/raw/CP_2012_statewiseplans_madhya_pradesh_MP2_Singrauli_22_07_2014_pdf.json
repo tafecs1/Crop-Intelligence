@@ -1,0 +1,272 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP2_Singrauli_22.07.2014.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Singrauli",
+ "district_lgd": "638",
+ "plan_date": "2014-07-22",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 28,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 3rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November - 3rd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October- 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October -4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October -4th week of October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3076
+}

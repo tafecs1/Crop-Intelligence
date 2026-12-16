@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL2-Wokha-20.11.2014.pdf",
+ "state": "Nagaland",
+ "district": "Wokha",
+ "district_lgd": "250",
+ "plan_date": "2014-11-20",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 27,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "March – April",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "March - June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "March - April",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Kharif",
+   "sowing_window_text": "March - April",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "February",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    2,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "September - October",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Rabi",
+   "sowing_window_text": "September - October",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2954
+}

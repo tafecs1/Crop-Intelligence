@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL3-Zunheboto-20.11.2014.pdf",
+ "state": "Nagaland",
+ "district": "Zunheboto",
+ "district_lgd": "251",
+ "plan_date": "2014-11-20",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 25,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "TR/WRC Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "May-Jul",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April-Aug",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "May-Jul",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/ Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Dec",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2111
+}

@@ -1,28 +1,132 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR10_Arwal_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Arwal",
  "district_lgd": "611",
  "plan_date": "2013-12-28",
- "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
  "pdf_pages": 29,
  "pages_sent": [
   6,
   7
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "4th week of June - 2nd week of July",
-   "sowing_start_month": 6,
-   "sowing_end_month": 7,
-   "sowing_start_week": 48,
-   "rejected_because": "sowing_start_week=48"
+   "farming_situation": "rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May- 4th week of June",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May - 4th week of June",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October – 3rd week of November",
+   "farming_situation": "rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 4th week of November (timely sowing) 2nd week of December- - 4th week of December (late sowing)",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 3rd week of November",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October – 4th week of October (timely sowing); 1st week of December- 4th week of December (late sowing)",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Oct. – 2nd week of Nov.",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
   }
  ],
- "tokens": 4501
+ "rejected": [],
+ "tokens": 2543
 }

@@ -1,0 +1,216 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP46-Hardoi-26.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Hardoi",
+ "district_lgd": "150",
+ "plan_date": "2014-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 18,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to last week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "First week of July to 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "Fourth week of July to 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "Second week of July to last week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to last week of July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Second week of Oct to Third week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct first week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Sep to first week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    2,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Nov to last week of Dec",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct first week of Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Sep to first week of Oct",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    9,
+    2,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3076
+}

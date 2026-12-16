@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR37_Sitamarhi%20_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Sitamarhi",
+ "district_lgd": "221",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 36,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1 -2nd week of July",
+   "farming_situation": "Kharif- Rainfed 1. Up land",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd-3rd week of June",
+   "farming_situation": "Kharif- Rainfed 2. Mid Land",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May- 1st week of June",
+   "farming_situation": "Kharif- Rainfed 3. Lowland",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May – 4th week of June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 2nd week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 2nd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 2nd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 2nd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2473
+}

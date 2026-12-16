@@ -1,0 +1,113 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/HAR21-Palwal-10.05.2016.pdf",
+ "state": "Haryana",
+ "district": "Palwal",
+ "district_lgd": "619",
+ "plan_date": "2016-05-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 31,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "15th May- 30th June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st July-15th July",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October end- November end",
+   "farming_situation": "rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October end- 15 November",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September end",
+   "farming_situation": "rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September end- 20 October",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "Onset of rain",
+   "farming_situation": "rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2030
+}

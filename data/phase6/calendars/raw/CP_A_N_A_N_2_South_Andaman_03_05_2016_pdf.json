@@ -1,28 +1,62 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/A&N/A&N%202-South%20Andaman-03.05.2016.pdf",
  "state": "Andaman & Nicobar",
  "district": "South Andaman",
  "district_lgd": "602",
  "plan_date": "2016-05-03",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-16",
  "pdf_pages": 23,
  "pages_sent": [
   6,
   7
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
-   "crop": "Paddy",
+   "crop": "Crop 1: Paddy",
    "season": "Kharif",
    "sowing_window_text": "Mid July- early Sept",
-   "sowing_start_month": 7,
-   "sowing_end_month": 9,
-   "sowing_start_week": 344,
-   "rejected_because": "sowing_start_week=344"
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Nov-Dec",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "Dec-Jan",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
   }
  ],
- "tokens": 3584
+ "rejected": [],
+ "tokens": 2636
 }

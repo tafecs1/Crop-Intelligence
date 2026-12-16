@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD9-Pithoragarh%2010.07.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Pithoragarh",
+ "district_lgd": "53",
+ "plan_date": "2014-07-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 22,
+ "pages_sent": [
+  4,
+  5
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "April-June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    4,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "October.-November",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "October.-November",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-July",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2641
+}

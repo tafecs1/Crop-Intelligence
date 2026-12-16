@@ -1,30 +1,104 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR15_Buxar_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Buxar",
  "district_lgd": "194",
  "plan_date": "2013-12-28",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-16",
  "pdf_pages": 30,
  "pages_sent": [
   8,
   9
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
    "crop": "Pearl millet",
    "season": "Kharif",
    "sowing_window_text": "1st week of August- 2nd week of August",
-   "sowing_start_month": 8,
-   "sowing_end_month": 8,
    "farming_situation": "Rainfed",
    "page": 8,
-   "sowing_start_week": 15,
-   "rejected_because": "sowing_start_week=15"
+   "window": [
+    8,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon Pea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July-2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May- 1st week of June",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    4,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea/lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October- 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
   }
  ],
- "tokens": 1825
+ "rejected": [],
+ "tokens": 2636
 }

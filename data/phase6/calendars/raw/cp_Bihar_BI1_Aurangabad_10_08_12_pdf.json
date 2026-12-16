@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/cp/Bihar/BI1-%20Aurangabad-10.08.12-.pdf",
+ "state": "Bihar",
+ "district": "Aurangabad",
+ "district_lgd": "189",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 47,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of July (Depends on Rain)",
+   "farming_situation": "Kharif rainfed",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of July",
+   "farming_situation": "Kharif irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 1st week of January",
+   "farming_situation": "Rabi irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 3rd week of November",
+   "farming_situation": "Rabi irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 4th week of November",
+   "farming_situation": "Rabi irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 3rd week of November",
+   "farming_situation": "Rabi irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2473
+}

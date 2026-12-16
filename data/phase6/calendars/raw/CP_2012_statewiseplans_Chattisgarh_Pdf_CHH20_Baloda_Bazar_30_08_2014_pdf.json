@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH20-Baloda%20Bazar-30.08.2014.pdf",
+ "state": "Chhattisgarh",
+ "district": "Baloda Bazar",
+ "district_lgd": "644",
+ "plan_date": "2014-08-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 32,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd week to July 1st week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 2:upland crops i.e. maize, sesamum, Urd, mung",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd week to July 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd week to July 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 3: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "4th week October to 2nd week November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 4: Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week October to 2nd week November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 5: oilseed",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week October to 2nd week November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 3: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week November to 2nd week December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 4: Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "1st week November to 4th week November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 5: oilseed",
+   "season": "Rabi",
+   "sowing_window_text": "1st week November to 2nd week December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2597
+}

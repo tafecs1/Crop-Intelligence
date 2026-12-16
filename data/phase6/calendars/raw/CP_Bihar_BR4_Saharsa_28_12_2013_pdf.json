@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR4_Saharsa_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Saharsa",
+ "district_lgd": "216",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 44,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of May to 2nd week of June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 4th week of June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 2nd week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 2nd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2471
+}

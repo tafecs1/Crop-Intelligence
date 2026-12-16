@@ -1,0 +1,188 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR27_Patna_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Patna",
+ "district_lgd": "212",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 38,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May - 2nd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May - 1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 1st week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 1st week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 1st week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 1st week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November - 1st week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "10th October – 20th October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September - 1st week of October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September - 1st week of October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2636
+}

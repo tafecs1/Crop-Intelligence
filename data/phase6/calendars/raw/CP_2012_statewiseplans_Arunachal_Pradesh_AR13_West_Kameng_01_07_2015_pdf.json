@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR13-West%20Kameng-01.07.2015.pdf",
+ "state": "Arunachal Pradesh",
+ "district": "West Kameng",
+ "district_lgd": "242",
+ "plan_date": "2015-07-01",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 55,
+ "pages_sent": [
+  10,
+  11
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June-October",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 10,
+   "window": [
+    6,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2:Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-August",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 10,
+   "window": [
+    5,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2:Maize",
+   "season": "Rabi",
+   "sowing_window_text": "August-November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 10,
+   "window": [
+    8,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October-February",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 10,
+   "window": [
+    10,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4:Pulses (Cow pea, rajmah, Pea)",
+   "season": "Kharif",
+   "sowing_window_text": "April-September",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 10,
+   "window": [
+    4,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5:Oilseed (Mustard)",
+   "season": "Kharif",
+   "sowing_window_text": "May-August",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 10,
+   "window": [
+    5,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2236
+}

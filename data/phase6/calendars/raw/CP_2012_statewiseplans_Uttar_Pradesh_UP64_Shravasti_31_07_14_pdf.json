@@ -1,0 +1,202 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP64-Shravasti-31.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Shravasti",
+ "district_lgd": "181",
+ "plan_date": "2014-07-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 19,
+ "pages_sent": [
+  4,
+  5
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "First week of July to 3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urd",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to First week of August",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "First week of July to 3rd  week of July",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon Pea",
+   "season": "Kharif",
+   "sowing_window_text": "First week of July to Last week of August",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "First week of July to First  week of August",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "First week of June to First week of July",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of Feb  to last  week of March",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    2,
+    2,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Last week of Oct to 2nd  week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "First week of Oct  to Last   week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "First week of Oct  to Last   week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Musterd",
+   "season": "Rabi",
+   "sowing_window_text": "First week of Oct  to 3rd  week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov to 2th  week of Dec",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    11,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "First week of Oct  to last  week of Oct",
+   "farming_situation": "Irrigated",
+   "page": 4,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2836
+}

@@ -1,0 +1,230 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Bihar/BR36_Vaishali_28.12.2013.pdf",
+ "state": "Bihar",
+ "district": "Vaishali",
+ "district_lgd": "224",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 33,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July - 2nd week of July",
+   "farming_situation": "Irrigated. 1. Upland",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June - 3rd week of June",
+   "farming_situation": "Irrigated. 2.Mid Land",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May - 2nd week of June",
+   "farming_situation": "Irrigated. 3.Lowland",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 3rd week of November",
+   "farming_situation": "Rainfed. 1.Unirrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 3rd week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of March-2nd week of April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October - 3rd week of November",
+   "farming_situation": "Rainfed. 1.Unirrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November - 2nd week of December",
+   "farming_situation": "Rainfed. Timely sown",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of December to 4th week of December",
+   "farming_situation": "Rainfed. Late sown",
+   "page": 8,
+   "window": [
+    12,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of January to 2nd week of January",
+   "farming_situation": "Rainfed. Very late sown",
+   "page": 8,
+   "window": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November - 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rai & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October - 4th week of October",
+   "farming_situation": "Rainfed. 1.Unirrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rai & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct.– 4th week of Oct.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2565
+}

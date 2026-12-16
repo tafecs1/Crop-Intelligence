@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD4-Chamoli-10.07.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Chamoli",
+ "district_lgd": "47",
+ "plan_date": "2014-07-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 53,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Fourth week of May to fourth week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "Second week of February to April",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ramdana",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horse gram",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Fourth week of May to fourth week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Rabi",
+   "sowing_window_text": "October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2531
+}

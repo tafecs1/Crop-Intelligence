@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD5-Champawat-10.07.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Champawat",
+ "district_lgd": "48",
+ "plan_date": "2014-07-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 38,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "i) 2nd fortnight of March to 1st fortnight of April (spring rice) ii) 2nd fortnight of May to 1st fortnight of June (Jethi Dhan)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    3,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Fingermillet",
+   "season": "Kharif",
+   "sowing_window_text": "i) 2nd fortnight of May to 1st fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "i) 2nd fortnight of May to 2nd fortnight of June (Jethi Dhan)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barnyard millet",
+   "season": "Kharif",
+   "sowing_window_text": "i) 2nd fortnight of March to 1st fortnight of April (spring rice)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    3,
+    3,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Nursery sowing 1st fortnight of May Transplanting 2nd fortnight of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "i) 1st fortnight of October to 2nd fortnight of November ii) 2nd fortnight of October to 1st fortnight of Dec.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1 ) 1st fortnight of November to 2nd Dec. of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2531
+}

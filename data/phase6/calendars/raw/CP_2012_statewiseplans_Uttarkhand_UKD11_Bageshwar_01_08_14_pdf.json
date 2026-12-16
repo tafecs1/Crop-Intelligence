@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD11-Bageshwar-01.08.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Bageshwar",
+ "district_lgd": "46",
+ "plan_date": "2014-08-01",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 38,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "20 May – 10 June",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "20 March- 10 April (Chetti) 20 May – 20 June (Jethi)",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    3,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "10 May- 20 May (Nursery) 15June – 30 June (Transplanting)",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15 October to 20 November",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "20 October to 25 November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "15 to 30 October",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "20 October to 10 November",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2534
+}

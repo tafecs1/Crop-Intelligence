@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP51-Mathura-26.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Mathura",
+ "district_lgd": "167",
+ "plan_date": "2014-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 22,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to last week of July",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Til",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to last week of July",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June 2nd week of August",
+   "farming_situation": "Kharif - Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urd",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to First week of August",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June to 2nd week of july",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Moong",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to First week of August",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2523
+}

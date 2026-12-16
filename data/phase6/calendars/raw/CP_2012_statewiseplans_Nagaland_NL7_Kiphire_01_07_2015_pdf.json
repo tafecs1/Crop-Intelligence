@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL7-Kiphire-01.07.2015.pdf",
+ "state": "Nagaland",
+ "district": "Kiphire",
+ "district_lgd": "614",
+ "plan_date": "2015-07-01",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 28,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Pre -Kharif –Rained",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Pre -Kharif –Rained",
+   "page": 9,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Kharif- Rain fed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kholar",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Kharif- Rain fed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "May-June",
+   "farming_situation": "Kharif- Rain fed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kholar",
+   "season": "Rabi",
+   "sowing_window_text": "Sept-Oct",
+   "farming_situation": "Rabi- Rain fed",
+   "page": 9,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/ Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Nov",
+   "farming_situation": "Rabi- Rain fed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2140
+}

@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MH34-Palghar-07.05.2016.pdf",
+ "state": "Maharashtra",
+ "district": "Palghar",
+ "district_lgd": "665",
+ "plan_date": "2016-05-07",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 49,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "10th June to 10th July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millets",
+   "season": "Kharif",
+   "sowing_window_text": "2nd fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Prosomillet",
+   "season": "Kharif",
+   "sowing_window_text": "2nd fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "2nd fortnight of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Prosomillet",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2370
+}

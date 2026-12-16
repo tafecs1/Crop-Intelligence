@@ -1,0 +1,180 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH21-Balrampur-30.08.2014.pdf",
+ "state": "Chhattisgarh",
+ "district": "Balrampur",
+ "district_lgd": "649",
+ "plan_date": "2014-08-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 18,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rapeseed-mustard",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "lathyrus",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rapeseed-mustard",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "lathyrus",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2597
+}

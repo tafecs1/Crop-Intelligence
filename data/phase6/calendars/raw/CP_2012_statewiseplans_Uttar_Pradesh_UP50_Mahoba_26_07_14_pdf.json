@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP50-Mahoba-26.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Mahoba",
+ "district_lgd": "165",
+ "plan_date": "2014-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 23,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to last week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Til",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to last week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urd",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to First week of August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Moong",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July to First week of August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June 2nd week of August",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Last week of Oct to last week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "first week of Oct last week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram/Pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Sep to first week of Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    2,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "first week of Nov last week of Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2464
+}

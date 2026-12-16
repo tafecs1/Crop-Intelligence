@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP44-Basti-26.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Basti",
+ "district_lgd": "131",
+ "plan_date": "2014-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 17,
+ "pages_sent": [
+  3,
+  4
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to last week of June",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon Pea",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June 2nd week of August",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June 2nd week of August",
+   "farming_situation": "Kharif –Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to last week of July",
+   "farming_situation": "Kharif - Irrigated",
+   "page": 3,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Kharif - Irrigated",
+   "page": 3,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2523
+}

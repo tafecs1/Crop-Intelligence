@@ -1,28 +1,188 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/Bihar/BR22_Lakhisaria_28.12.2013.pdf",
  "state": "Bihar",
  "district": "Lakhisaria",
  "district_lgd": "204",
  "plan_date": "2013-12-28",
- "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
  "pdf_pages": 26,
  "pages_sent": [
   6,
   7
  ],
  "status": "ok",
- "rows": [],
- "rejected": [
+ "rows": [
   {
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "2nd week of June - 3rd week of June",
-   "sowing_start_month": 6,
-   "sowing_end_month": 6,
-   "sowing_start_week": 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002,
-   "rejected_because": "sowing_start_week=20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002"
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November – 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November – 2nd week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May - 2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June – 1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October – 1st week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October – 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea /Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October – 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea /Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Oct. – 3rd week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October – 4th week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November – 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
   }
  ],
- "tokens": 2634
+ "rejected": [],
+ "tokens": 2565
 }

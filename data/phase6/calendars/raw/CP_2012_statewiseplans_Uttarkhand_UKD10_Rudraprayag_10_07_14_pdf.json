@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD10-Rudraprayag-10.07.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Rudraprayag",
+ "district_lgd": "54",
+ "plan_date": "2014-07-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 39,
+ "pages_sent": [
+  4,
+  5
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "1:Paddy DSR",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of March to 4th week of April",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2:Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Horse gram",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4:Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5:Toria",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2641
+}

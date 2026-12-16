@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD13-Uttarkashi-01.08.14.pdf",
+ "state": "Uttarakhand",
+ "district": "Uttarkashi",
+ "district_lgd": "57",
+ "plan_date": "2014-08-01",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 46,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "15 April-15 May",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    4,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "End of June-End of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15 October-15 November",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Last October – Last November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "15 April-15 May",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    4,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barnyard millet",
+   "season": "Kharif",
+   "sowing_window_text": "15 April-15 May",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    4,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "End of May – 15 June",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2534
+}

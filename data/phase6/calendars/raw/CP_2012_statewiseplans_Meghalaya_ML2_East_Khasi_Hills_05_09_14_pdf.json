@@ -1,0 +1,286 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Meghalaya/ML2-East%20Khasi%20Hills-05.09.14.pdf",
+ "state": "Meghalaya",
+ "district": "East Khasi Hills",
+ "district_lgd": "274",
+ "plan_date": "2014-09-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 42,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice (Lowland)",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif: 1st week to last week of June",
+   "farming_situation": "Low altitude (Kharif rainfed)",
+   "page": 8,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice (Lowland)",
+   "season": "Rabi",
+   "sowing_window_text": "Rabi: 1st Week of November to 1st week of December",
+   "farming_situation": "Low altitude (Kharif rainfed)",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice (Upland)",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif : 1st week of July-last week of July",
+   "farming_situation": "Low altitude (Kharif rainfed)",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif :2nd week of April – 2rd week of May",
+   "farming_situation": "Low altitude (Kharif rainfed)",
+   "page": 8,
+   "window": [
+    4,
+    2,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of September to last week of October",
+   "farming_situation": "Low altitude (Rabi irrigated)",
+   "page": 8,
+   "window": [
+    9,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rabi pulses",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November – last week of November",
+   "farming_situation": "Low altitude (Rabi irrigated)",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Winter Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "2st week of October to 1st week of November for Cabbage, raddish, carrot, pea, french bean, tomato, mustard, brinjal.",
+   "farming_situation": "Low altitude (Rabi irrigated)",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Vegetables",
+   "season": "Summer",
+   "sowing_window_text": "1st week of April to last week of May Sponge gourd, ridge gourd, bindhi, pumpkin",
+   "farming_situation": "Low altitude (Summer rainfed)",
+   "page": 8,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice (Lowland)",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif: 1st week of May to 1st week of June",
+   "farming_situation": "Mid altitude (Kharif rainfed)",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of March to 2nd week of April",
+   "farming_situation": "Mid altitude (Kharif rainfed)",
+   "page": 9,
+   "window": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Winter Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to last week of May for tomato, chilli, Egg plant",
+   "farming_situation": "Mid altitude (Kharif rainfed)",
+   "page": 9,
+   "window": [
+    5,
+    4,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Winter Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to last week of January for tomato",
+   "farming_situation": "Mid altitude (Rabi irrigated)",
+   "page": 9,
+   "window": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Vegetables",
+   "season": "Summer",
+   "sowing_window_text": "1st to last week of April",
+   "farming_situation": "Mid altitude(Summer rainfed)",
+   "page": 9,
+   "window": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice (Lowland)",
+   "season": "Kharif",
+   "sowing_window_text": "1st to last week of May",
+   "farming_situation": "High altitude ( Kharif Rainfed)",
+   "page": 9,
+   "window": [
+    5,
+    4,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif :2nd week of March to 2nd week of April Also, 1st week of August to last week of August",
+   "farming_situation": "High altitude ( Kharif Rainfed)",
+   "page": 9,
+   "window": [
+    3,
+    2,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Winter Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of Aug to 1st week of September",
+   "farming_situation": "High altitude ( Kharif Rainfed)",
+   "page": 9,
+   "window": [
+    8,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "1st to last week of May for Cauliflower 1st to last week of August for Potato",
+   "farming_situation": "High altitude ( Kharif Rainfed)",
+   "page": 9,
+   "window": [
+    5,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Winter Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of Nov., to Last week of December",
+   "farming_situation": "High altitude (Rabi irrigated)",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Vegetables",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of Feb. to last week of March for cabbage. 2nd week of Feb to 2nd week of March for potato",
+   "farming_situation": "High altitude (Summer Rainfed)",
+   "page": 9,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2615
+}

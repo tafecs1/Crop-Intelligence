@@ -1,0 +1,174 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP/Chattisgarh/CHH1-BASTAR-10.08.12.pdf",
+ "state": "Chhattisgarh",
+ "district": "BASTAR",
+ "district_lgd": "374",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 41,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 1st week of July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June to 1st week of July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of September to 2nd week of September",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horsegram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of September to 2nd week of September",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 3rd week of June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November to 3rd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lathyrus",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 4th week of October",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed-mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 3rd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of December to 3rd week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 3rd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2473
+}

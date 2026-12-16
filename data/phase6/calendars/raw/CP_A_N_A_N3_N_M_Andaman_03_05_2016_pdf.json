@@ -1,11 +1,12 @@
 {
+ "v": 2,
  "url": "https://www.icar-crida.res.in/CP/A&N/A&N3-N%20&%20M%20Andaman-03.05.2016.pdf",
  "state": "Andaman & Nicobar",
  "district": "north and middle andaman",
  "district_lgd": "632",
  "plan_date": "2016-05-03",
  "model": "gemini-3.8-flash",
- "extracted_on": "2026-12-13",
+ "extracted_on": "2026-12-16",
  "pdf_pages": 23,
  "pages_sent": [
   6,
@@ -17,48 +18,73 @@
    "crop": "Rice",
    "season": "Kharif",
    "sowing_window_text": "July- August",
-   "sowing_start_month": 7,
-   "sowing_end_month": 8,
-   "farming_situation": "Kharif- Rainfed",
-   "page": 6
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
   },
   {
    "crop": "Sugarcane",
    "season": "Kharif",
    "sowing_window_text": "June-",
-   "sowing_start_month": 6,
-   "sowing_end_month": 6,
-   "farming_situation": "Kharif- Rainfed",
-   "page": 6
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
   },
   {
    "crop": "Greengram",
    "season": "Rabi",
    "sowing_window_text": "December-January",
-   "sowing_start_month": 12,
-   "sowing_end_month": 1,
-   "farming_situation": "Rabi- Rainfed",
-   "page": 6
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
   },
   {
    "crop": "Blackgram",
    "season": "Rabi",
    "sowing_window_text": "December-January",
-   "sowing_start_month": 12,
-   "sowing_end_month": 1,
-   "farming_situation": "Rabi- Rainfed",
-   "page": 6
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
   },
   {
    "crop": "Maize",
    "season": "Rabi",
    "sowing_window_text": "December- January",
-   "sowing_start_month": 12,
-   "sowing_end_month": 1,
-   "farming_situation": "Rabi- Rainfed",
-   "page": 6
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
   }
  ],
  "rejected": [],
- "tokens": 2590
+ "tokens": 2636
 }

@@ -1,0 +1,17 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH16-Mahasamund%20draft%20plan-10.07.14.pdf",
+ "state": "Chhattisgarh",
+ "district": "Mahasamund",
+ "district_lgd": "385",
+ "plan_date": "2014-07-10",
+ "model": [
+  "gemini-3.8-flash",
+  "gemini-3.5-flash-lite"
+ ],
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 25,
+ "pages_sent": [],
+ "status": "no sowing-window table found",
+ "rows": []
+}
