@@ -114,10 +114,11 @@ def pdf_links(html_bytes):
     return sorted(set(re.findall(r'href=["\']([^"\']+\.pdf)["\']', html, flags=re.I)))
 
 
-def pick_model(models):
-    """Newest generally available Flash model that supports generateContent (no lite / image / tts / preview variants)."""
+def pick_model(models, lite=False):
+    """Newest generally available Flash (or Flash-Lite) model that supports generateContent (no image / tts / preview)."""
     names = [m['name'].split('/')[-1] for m in models if 'generateContent' in m.get('supportedGenerationMethods', [])]
-    ok = [n for n in names if 'flash' in n and not re.search(r'lite|image|tts|audio|live|preview|exp|thinking', n)]
+    ok = [n for n in names if 'flash' in n and (('lite' in n) == lite)
+          and not re.search(r'image|tts|audio|live|preview|exp|thinking', n)]
     def ver(n):
         m = re.search(r'(\d+(?:\.\d+)?)', n)
         return float(m.group(1)) if m else 0
@@ -172,7 +173,9 @@ def gemini_json(post, key, model, text, prompt, schema, timeout=300, pdf_part=No
         last = f'Gemini HTTP {r.status_code}: {r.text[:1500]}'
         if r.status_code not in (400, 429, 500, 503):
             raise RuntimeError(last)
-        time.sleep(5)
+        if r.status_code == 429:                                # quota: let the caller decide (wait or switch model)
+            raise RuntimeError(last)
+        time.sleep(20 if r.status_code == 503 else 5)
     else:
         raise RuntimeError(last or 'Gemini call failed')
     j = r.json()

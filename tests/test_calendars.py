@@ -88,6 +88,9 @@ def test_parse_window_words_to_months_and_weeks():
     assert P('Second fortnight of June') == (6, 3, 6, 4)
     assert P('Last week of Oct') == (10, 4, 10, 4)
     assert P('Kharif') is None
+    assert P('1 -2nd week of July') == (7, 1, 7, 2) and P('2nd-3rd week of June') == (6, 2, 6, 3)
+    assert P('3rdd week of October – 2ndweek of November') == (10, 3, 11, 2)
+    assert P('October - 2nd week of November') == (10, 1, 11, 2)
 
 
 def test_build_uses_own_plans_only_and_parses_text(tmp_path):
@@ -122,14 +125,14 @@ def test_extract_batches_plans_and_stops_at_daily_quota(tmp_path):
                           'district_lgd': '230', 'plan_date': None})
     import cropintel.probe as P
     P.time.sleep = lambda s: None
-    rep = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None)
+    rep = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None, batch=3)
     assert rep['done_now'] == 3 and rep['requests'] == 1 and 'quota' in rep['stopped']
     files = os.listdir(tmp_path / K.RAW_DIR)
     assert len(files) == 3 and key not in ''.join((tmp_path / K.RAW_DIR / f).read_text() for f in files)
     rec = json.loads((tmp_path / K.RAW_DIR / files[0]).read_text())
     assert rec['rows'][0]['window'] == [6, 3, 7, 4]
     calls['n'] = 0
-    rep2 = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None)
+    rep2 = K.extract(get, post, key, 'gemini-x', plans, str(tmp_path), limit=10, pause=0, log=lambda *a: None, batch=3)
     assert rep2['already_done'] == 3 and rep2['done_now'] == 3
 
 
@@ -141,3 +144,30 @@ def test_v1_cache_is_read_again(tmp_path):
 
 def test_calendars_step_registered():
     assert {'calendars', 'ideal', 'auto'} <= set(main.STEPS)
+
+
+def test_switches_to_lite_model_when_flash_quota_is_used_up(tmp_path):
+    pdf = make_pdf(['profile', 'Sowing window for 5 major field crops Rice 3rd week of June to 2nd week of July'])
+    used = []
+
+    def post(url, **k):
+        used.append(url.split('/models/')[1].split(':')[0])
+        if 'lite' not in url:
+            return R(status=429, content=b'RESOURCE_EXHAUSTED GenerateRequestsPerDayPerProjectPerModel-FreeTier')
+        out = {'plans': [{'k': 1, 'crops': [{'crop': 'Rice', 'season': 'Kharif',
+                                              'sowing_window_text': '3rd week of June to 2nd week of July'}]}]}
+        return R(j={'candidates': [{'content': {'parts': [{'text': json.dumps(out)}]}}], 'usageMetadata': {}})
+
+    plans = pd.DataFrame({'url': [BASE + 'CP/Bihar/a.pdf'], 'state': 'Bihar', 'district': 'Vaishali', 'district_lgd': '230',
+                          'plan_date': None})
+    rep = K.extract(lambda u, **k: R(content=pdf), post, 'k', ['flash-9', 'flash-9-lite'], plans, str(tmp_path), pause=0,
+                    log=lambda *a: None)
+    assert used == ['flash-9', 'flash-9-lite'] and rep['by_model'] == {'flash-9-lite': 1}
+    assert rep['rows_verified_in_pdf_text'] == 1                     # the copied words exist in the PDF text
+
+
+def test_in_text_check():
+    page = 'Sowing window Rice (Kharif) 4th week of June - 2nd week of July Wheat 2nd week of Nov'
+    assert K.in_text('4th week of June - 2nd week of July', page)
+    assert not K.in_text('1st week of August', page)
+    assert K.crop_name('Pulses')[0] == 'Other Pulses'

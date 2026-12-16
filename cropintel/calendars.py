@@ -15,8 +15,8 @@ from . import crops as C, probe as P
 
 RAW_DIR = 'calendars/raw'
 CACHE_VERSION = 2          # v1 asked Gemini for week numbers (it returned garbage) – v1 files are read again
-BATCH = 3                  # plans per Gemini request (free tier: ~15-20 requests a day)
-logging.getLogger('pypdf').setLevel(logging.ERROR)   # silences the 'Advanced encoding' warnings
+BATCH = 4                  # plans per Gemini request (free tier: ~15-20 requests a day per model)
+logging.getLogger('pypdf').setLevel(logging.CRITICAL)   # silences the harmless 'Advanced encoding' messages
 
 # folder names on the CRIDA site → state names the LGD matcher understands
 FOLDER_STATE = {'maharastra': 'Maharashtra', 'rajastan': 'Rajasthan', 'tamilnadu': 'Tamil Nadu', 'orissa': 'Odisha',
@@ -67,12 +67,12 @@ CROP_MAP = {'paddy': 'Rice', 'rice': 'Rice', 'wheat': 'Wheat', 'maize': 'Maize',
             'field pea': 'Other Pulses', 'pea': 'Other Pulses', 'lathyrus': 'Other Pulses', 'moth bean': 'Other Pulses',
             'groundnut': 'Groundnut', 'soybean': 'Soybean', 'soyabean': 'Soybean', 'sesame': 'Sesamum', 'sesamum': 'Sesamum', 'til': 'Sesamum',
             'mustard': 'Rapeseed & Mustard', 'rai and mustard': 'Rapeseed & Mustard', 'rapeseed and mustard': 'Rapeseed & Mustard',
-            'rapeseed': 'Rapeseed & Mustard', 'toria': 'Rapeseed & Mustard', 'sunflower': 'Sunflower', 'safflower': 'Safflower',
+            'rapeseed': 'Rapeseed & Mustard', 'toria': 'Rapeseed & Mustard', 'pulses': 'Other Pulses', 'sunflower': 'Sunflower', 'safflower': 'Safflower',
             'linseed': 'Linseed', 'castor': 'Castorseed', 'niger': 'Nigerseed', 'cotton': 'Cotton', 'sugarcane': 'Sugarcane',
             'jute': 'Jute', 'mesta': 'Mesta', 'tobacco': 'Tobacco', 'potato': 'Potato', 'onion': 'Onion',
             'sannhemp': 'Sannhemp', 'sunhemp': 'Sannhemp', 'sun hemp': 'Sannhemp', 'niger seed': 'Nigerseed', 'castor bean': 'Castorseed',
             'sorghum': 'Jowar', 'cholam': 'Jowar', 'cumbu': 'Bajra', 'korra': 'Small Millets', 'samai': 'Small Millets',
-            'cowpea': 'Other Pulses', 'rajmash': 'Other Pulses', 'french bean': 'Other Pulses', 'toria': 'Rapeseed & Mustard', 'guar': 'Guarseed', 'clusterbean': 'Guarseed', 'cluster bean': 'Guarseed'}
+            'cowpea': 'Other Pulses', 'rajmash': 'Other Pulses', 'french bean': 'Other Pulses', 'toria': 'Rapeseed & Mustard', 'pulses': 'Other Pulses', 'guar': 'Guarseed', 'clusterbean': 'Guarseed', 'cluster bean': 'Guarseed'}
 
 # sowing-start months that fit each season (Indian crop calendar, broad)
 SEASON_MONTHS = {'Kharif': {4, 5, 6, 7, 8, 9}, 'Rabi': {9, 10, 11, 12, 1, 2}, 'Summer': {1, 2, 3, 4, 5}}
@@ -114,6 +114,7 @@ def parse_window(text):
     numbers. Handles '4th week of June - 2nd week of July', 'Mid July- early Sept', 'June 15 - July 15', '15th June to 10th
     July', 'June-July', 'Last week of Oct', 'Oct 2nd FN', 'second fortnight of June', 'up to 15th July'."""
     t = ' ' + str(text).lower().replace('–', '-').replace('—', '-').replace('fortnight', 'fn')
+    t = re.sub(r'(\d)\s*(st|nd|rd|th)[a-z]*\s*(?=week|wk|fn)', r'\1\2 ', t)          # '3rdd week', '2ndweek'
     hits = []                                     # (month, first week, last week)
     for m in re.finditer(_MON + r'\b', t):
         key = m.group(1)
@@ -122,14 +123,18 @@ def parse_window(text):
             continue
         before, after = t[max(0, m.start() - 24):m.start()], t[m.end():m.end() + 16]
         rng = None
+        two = re.search(r'(?<![0-9])([1-4])(?:st|nd|rd|th)?\s*(?:-|to|&|and)\s*([1-5])(?:st|nd|rd|th)?\s*(?:week|wk)s?[\s\-]*(?:of|in)?'
+                        r'[\s\-]*$', before)                                       # '2nd-3rd week of June', '1 -2nd week of July'
         fnb = re.search(r'(?<![0-9])(1st|2nd|first|second|i|ii)[\s\-]*fn[\s\-]*(?:of|in)?[\s\-]*$', before)
         fna = re.match(r'[\s,\-]*(1st|2nd|first|second|i|ii)[\s\-]*fn', after)
         q = re.search(r'(?<![0-9a-z])(1st|2nd|3rd|4th|5th|first|second|third|fourth|fifth|last|mid|middle|early|beginning|begin|start|'
                       r'end|late)[\s\-]*(?:week|wk|half)?[\s\-]*(?:of|in)?[\s\-]*$', before)
         dd = re.search(r'(?<![0-9])(\d{1,2})(?:st|nd|rd|th)?[\s\-]*(?:of)?[\s\-]*$', before)
         da = re.match(r'[\s,\-]*(\d{1,2})(?:st|nd|rd|th)?\b', after)
-        qa = re.match(r'[\s,\-]*(1st|2nd|3rd|4th|last|first|second|third|fourth)[\s\-]*(?:week|wk)', after)
-        if fnb or fna:
+        qa = re.match(r'[\s,\-]*(1st|2nd|3rd|4th|last|first|second|third|fourth)[\s\-]*(?:week|wk)(?![\s\-]*(?:of|in)\b)', after)
+        if two:
+            rng = (int(two.group(1)), min(4, int(two.group(2))))
+        elif fnb or fna:
             g = (fnb or fna).group(1)
             rng = (1, 2) if g in ('1st', 'first', 'i') else (3, 4)
         elif q:
@@ -259,7 +264,9 @@ def extract(get, post, key, model, plans, out_dir, limit=150, pause=4.0, log=pri
     os.makedirs(raw, exist_ok=True)
     done = _done(raw)
     todo = [p for p in plans.itertuples() if slug(p.url) not in done]
-    rep = {'already_done': len(done), 'to_do': len(todo), 'done_now': 0, 'no_table': 0, 'failed': 0, 'requests': 0, 'stopped': ''}
+    rep = {'already_done': len(done), 'to_do': len(todo), 'done_now': 0, 'no_table': 0, 'failed': 0, 'requests': 0, 'stopped': '',
+           'by_model': {}, 'rows_verified_in_pdf_text': 0, 'rows_not_found_in_text': 0}
+    models = list(model) if isinstance(model, (list, tuple)) else [model]
     queue = todo[:limit]
     i = 0
     while i < len(queue):
@@ -290,31 +297,62 @@ def extract(get, post, key, model, plans, out_dir, limit=150, pause=4.0, log=pri
                 log(f'   failed     {p.state} / {p.district}: {_clean(e, key)[:80]} (retried next run)')
         if not items:
             continue
-        try:
-            got, usage = _call(post, key, model, items, log, pause)
-            rep['requests'] += 1
-        except Exception as e:
-            msg = _clean(e, key)
-            if is_quota(msg):
-                rep['stopped'] = f'Gemini daily quota reached after {rep["done_now"]} plans – the next run continues'
+        got = None
+        while models:
+            m = models[0]
+            try:
+                got, usage = _call(post, key, m, items, log, pause)
+                rep['requests'] += 1
+                rep['by_model'][m] = rep['by_model'].get(m, 0) + len(items)
+                break
+            except Exception as e:
+                msg = _clean(e, key)
+                if is_quota(msg) or re.search(r'HTTP 503|Timeout|overloaded|UNAVAILABLE', msg):
+                    why = 'daily quota reached' if is_quota(msg) else 'busy / timed out'
+                    if is_quota(msg) or len(models) > 1:
+                        models.pop(0)
+                    log(f'   ↪️ {m}: {why}' + (f' – switching to {models[0]}' if models else ''))
+                    if not is_quota(msg) and not models:
+                        break
+                    continue
+                log(f'   failed     batch of {len(items)}: {msg[:120]} (retried next run)')
+                break
+        if got is None:
+            if not models:
+                rep['stopped'] = f'Gemini daily quota reached on all models after {rep["done_now"]} plans – the next run continues'
                 log('⏸️', rep['stopped'])
                 break
             rep['failed'] += len(items)
-            log(f'   failed     batch of {len(items)}: {msg[:120]} (retried next run)')
             continue
-        for (k, *_), (p, rec) in zip(items, group):
+        for (k, _, ptext, _), (p, rec) in zip(items, group):
             rows, bad = [], []
             for c in got.get(k, []):
                 w = parse_window(c.get('sowing_window_text', ''))
-                (rows if w and str(c.get('crop', '')).strip() else bad).append(
-                    {**c, 'window': list(w)} if w else {**c, 'rejected_because': 'no month in sowing_window_text'})
-            rec.update(status='ok' if rows else 'no rows in table', rows=rows, rejected=bad,
+                if w and str(c.get('crop', '')).strip():
+                    ok = in_text(c.get('sowing_window_text', ''), ptext) and in_text(c['crop'], ptext)
+                    rep['rows_verified_in_pdf_text' if ok else 'rows_not_found_in_text'] += 1
+                    rows.append({**c, 'window': list(w), 'verified_in_text': ok})
+                else:
+                    bad.append({**c, 'rejected_because': 'no month in sowing_window_text'})
+            rec.update(model=m, status='ok' if rows else 'no rows in table', rows=rows, rejected=bad,
                        tokens=round(usage.get('totalTokenCount', 0) / len(items)))
             _save(raw, p.url, rec)
             rep['done_now'] += 1
             log(f'   ok         {p.state} / {p.district} ({len(rows)} rows)')
         time.sleep(pause)
     return rep
+
+
+def _tokens(t):
+    return re.findall(r'[a-z]{3,}|\d+', str(t).lower())
+
+
+def in_text(value, page_text):
+    """True when every word / number of the AI-copied value appears in the PDF's own text layer (exact-copy check).
+    Scanned pages have no text layer – those rows are kept but marked unverified."""
+    have = set(_tokens(page_text))
+    need = [w for w in _tokens(value) if w not in ('and', 'the', 'week', 'wk')]
+    return bool(need) and all(w in have or w[:3] in {h[:3] for h in have if len(h) >= 3} for w in need)
 
 
 def _clean(e, key):
@@ -398,19 +436,24 @@ def build(out_dir, master):
                      {'rows': len(rec.get('rows', []))})
         items = rec.get('rows', []) + ([] if rec.get('v') == CACHE_VERSION else rec.get('rejected', []))   # v1: salvage the text
         for r in items:
-            w = r.get('window') or parse_window(r.get('sowing_window_text', ''))
+            w = parse_window(r.get('sowing_window_text', '')) or r.get('window')   # re-parsed each build: parser fixes apply to cached plans
             if not w or not str(r.get('crop', '')).strip():
                 continue
             sm, sw, em, ew = w
             crop, known = crop_name(r['crop'])
             season, note = ('Whole Year', '') if crop == 'Sugarcane' else check_season(r.get('season'), sm)
+            span = ((em - sm) % 12) * 30 + (ew - sw) * 7
+            if span > 100 and crop != 'Sugarcane':
+                note = '; '.join(x for x in (note, f'long sowing window in plan (~{span} days)') if x)
             rows.append({'district_lgd': str(rec['district_lgd']), 'crop': crop, 'crop_in_plan': r['crop'], 'crop_known': known,
                          'season': season, 'season_in_plan': r.get('season'),
                          'farming_situation': (r.get('farming_situation') or '').strip(),
                          'sowing_start_month': sm, 'sowing_start_week': sw, 'sowing_end_month': em, 'sowing_end_week': ew,
                          'sowing_window_text': r['sowing_window_text'], 'pdf_page': r.get('page'),
                          'plan_date': rec.get('plan_date'), 'plan_district': rec.get('district'), 'source_url': rec['url'],
-                         'flags': note, 'evidence': 'Official plan (AI-read, dates parsed in code)'})
+                         'flags': note if r.get('verified_in_text', True) else '; '.join(
+                             x for x in (note, 'window words not found in PDF text layer (scanned page?) – read from page image') if x),
+                         'evidence': 'Official plan (AI-read, dates parsed in code)'})
     cal = pd.DataFrame(rows).drop_duplicates() if rows else pd.DataFrame(rows)
     plans = pd.DataFrame(plans)
     if len(cal):
@@ -450,10 +493,11 @@ def run(get, post, key, out_dir, master, limit=150, log=print):
     else:
         if not key:
             raise SystemExit('⛔ Secret GEMINI_API_KEY is empty')
-        model = P.pick_model(P.gemini_models(get, key))
+        ms = P.gemini_models(get, key)
+        model = [x for x in (P.pick_model(ms), P.pick_model(ms, lite=True)) if x]
         if not model:
             raise SystemExit('⛔ No Gemini Flash model available for this key')
-        rep['model'] = model
+        rep['model'] = ' → '.join(model)
         rep['extract'] = extract(get, post, key, model, chosen, out_dir, limit=limit, log=log)
     cal, rep['calendar'] = build(out_dir, master)
     return cal, rep
