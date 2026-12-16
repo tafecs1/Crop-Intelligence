@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM3-South%20Sikkim%20-30.10.12.pdf",
+ "state": "Sikkim",
+ "district": "namchi",
+ "district_lgd": "227",
+ "plan_date": "2012-10-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 35,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of February to 1st week of April",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    2,
+    3,
+    4,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "July to August",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 3rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of September to 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "September to October ( dry field)",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "November to December",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 2nd week of December ( Paddy field)",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2141
+}

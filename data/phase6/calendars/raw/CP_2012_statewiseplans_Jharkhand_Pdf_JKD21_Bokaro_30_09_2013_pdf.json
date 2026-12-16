@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD21_Bokaro_30.09.2013.pdf",
+ "state": "Jharkhand",
+ "district": "Bokaro",
+ "district_lgd": "322",
+ "plan_date": "2013-09-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 35,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horsegram",
+   "season": "Kharif",
+   "sowing_window_text": "August",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June - 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "November-December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "November to December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2273
+}

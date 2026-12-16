@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP35_Shiddarthnagar_%2028.12.13.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Shiddarthnagar",
+ "district_lgd": "182",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 29,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June-2nd week of August",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 3rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October-2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "1Oct-25Oct",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15Nov-31Dec.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2490
+}

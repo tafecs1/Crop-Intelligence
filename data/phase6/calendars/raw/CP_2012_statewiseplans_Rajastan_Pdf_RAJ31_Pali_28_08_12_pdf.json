@@ -1,0 +1,300 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAJ31-Pali-28.08.12.pdf",
+ "state": "Rajasthan",
+ "district": "Pali",
+ "district_lgd": "111",
+ "plan_date": "2012-08-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 22,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct. (Mustard)",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Oct. (Mustard)",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram & Moth bean",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram & Moth bean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram & Moth bean",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Sept.(Taramira)",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    9,
+    2,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram & Moth bean",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Oct.(Taramira)",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cluster bean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cluster bean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cluster bean",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. (Wheat)",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cluster bean",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Dec. (Wheat)",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. (Isabgol)",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Nov. Isabgol)",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    11,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. (Cumin)",
+   "farming_situation": "Rainfed (Start)",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Nov. (Cumin)",
+   "farming_situation": "Irrigated (End)",
+   "page": 7,
+   "window": [
+    11,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2622
+}

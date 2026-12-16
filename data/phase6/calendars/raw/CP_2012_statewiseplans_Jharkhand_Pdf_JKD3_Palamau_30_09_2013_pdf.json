@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Jharkhand%20(Pdf)/JKD3_Palamau_30.09.2013.pdf",
+ "state": "Jharkhand",
+ "district": "Palamau",
+ "district_lgd": "338",
+ "plan_date": "2013-09-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 31,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2273
+}

@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP31_Faizabad_28.12.13.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Faizabad",
+ "district_lgd": "140",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 28,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June-2nd week of August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of  October- 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-3rd week of  October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of  October- 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November-4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2186
+}

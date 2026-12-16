@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP4-Kangra-31.12.2012.pdf",
+ "state": "Himachal Pradesh",
+ "district": "Kangra",
+ "district_lgd": "18",
+ "plan_date": "2012-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 30,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May – 3rd week of June",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May – 3rd week of June",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May- 2nd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 4th week of December",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sarson",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 2nd week of October",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 2nd week of November",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November to 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2422
+}

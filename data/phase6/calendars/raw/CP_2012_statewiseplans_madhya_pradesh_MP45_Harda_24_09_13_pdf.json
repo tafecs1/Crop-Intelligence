@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP45_Harda_24.09.13.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Harda",
+ "district_lgd": "408",
+ "plan_date": "2013-09-24",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 27,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 2nd week of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 2nd week of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June – 2nd week of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-2nd week of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July- 2nd week of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 4th week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May – 2nd week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July-4th week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October – 4th week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - 4th week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2633
+}

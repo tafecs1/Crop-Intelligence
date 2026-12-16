@@ -5,13 +5,17 @@
  "district": "Poonch",
  "district_lgd": "10",
  "plan_date": "2013-12-28",
- "model": [
-  "gemini-3.8-flash",
-  "gemini-3.5-flash-lite"
- ],
+ "model": "gemini-3.5-flash-lite",
  "extracted_on": "2026-12-16",
+ "image_read_tried": true,
  "pdf_pages": 5,
- "pages_sent": [],
- "status": "no sowing-window table found",
- "rows": []
+ "pages_sent": [
+  3,
+  4,
+  5
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 2910
 }

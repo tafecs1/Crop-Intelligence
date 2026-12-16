@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM1-East%20Sikkim-30.10.12.pdf",
+ "state": "Sikkim",
+ "district": "gangtok",
+ "district_lgd": "225",
+ "plan_date": "2012-10-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 27,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of February to 4th week of April",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June to 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Fingermillet",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October to November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October to November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2141
+}

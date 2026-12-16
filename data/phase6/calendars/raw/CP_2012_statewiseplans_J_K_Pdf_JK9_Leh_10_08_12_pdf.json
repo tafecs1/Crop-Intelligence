@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK9-Leh-10.08.12.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "leh ladakh",
+ "district_lgd": "9",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 18,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Barley",
+   "season": "Kharif",
+   "sowing_window_text": "May to June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "April to May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "April to May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oil Seeds",
+   "season": "Kharif",
+   "sowing_window_text": "April to May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Millets",
+   "season": "Kharif",
+   "sowing_window_text": "August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oil Seeds",
+   "season": "Rabi",
+   "sowing_window_text": "August (IInd Crop)",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    8,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2415
+}

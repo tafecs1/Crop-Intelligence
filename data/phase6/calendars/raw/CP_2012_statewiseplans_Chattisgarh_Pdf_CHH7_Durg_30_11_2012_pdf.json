@@ -1,0 +1,216 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH7-Durg-30.11.2012.pdf",
+ "state": "Chhattisgarh",
+ "district": "Durg",
+ "district_lgd": "378",
+ "plan_date": "2012-11-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 28,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lathyrus",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November to 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November to 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2470
+}

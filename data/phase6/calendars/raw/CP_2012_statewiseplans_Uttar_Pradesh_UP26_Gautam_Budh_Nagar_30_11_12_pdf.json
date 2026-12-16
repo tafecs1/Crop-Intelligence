@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP26-Gautam%20Budh%20Nagar%2030.11.12.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Gautam Budh Nagar",
+ "district_lgd": "144",
+ "plan_date": "2012-11-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 29,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat & Barley",
+   "season": "Rabi",
+   "sowing_window_text": "October to November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat & Barley",
+   "season": "Rabi",
+   "sowing_window_text": "November to December",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "October",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2470
+}

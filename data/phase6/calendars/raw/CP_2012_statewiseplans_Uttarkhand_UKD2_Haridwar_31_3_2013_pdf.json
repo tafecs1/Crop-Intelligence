@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttarkhand/UKD2-Haridwar-31.3.2013.pdf",
+ "state": "Uttarakhand",
+ "district": "Haridwar",
+ "district_lgd": "50",
+ "plan_date": "2013-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 16,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November to 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    2,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "October to November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 1973
+}

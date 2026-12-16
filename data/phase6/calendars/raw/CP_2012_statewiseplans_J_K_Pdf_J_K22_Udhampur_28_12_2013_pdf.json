@@ -1,0 +1,20 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K22_Udhampur_28.12.2013.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Udhampur",
+ "district_lgd": "14",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "image_read_tried": true,
+ "pdf_pages": 4,
+ "pages_sent": [
+  3,
+  4
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 1623
+}

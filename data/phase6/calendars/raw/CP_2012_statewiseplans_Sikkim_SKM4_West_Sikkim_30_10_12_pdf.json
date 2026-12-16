@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Sikkim/SKM4-West%20Sikkim-30.10.12.pdf",
+ "state": "Sikkim",
+ "district": "gyalshing",
+ "district_lgd": "228",
+ "plan_date": "2012-10-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 27,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "July to August",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 1st week of August",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "September to October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September to October ( dry field)",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "November to December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 2nd week of December ( Paddy field)",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February to 1st week of April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    2,
+    2,
+    4,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2141
+}

@@ -1,0 +1,328 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP41-Jhansi%20draft%20plan-10.07.14.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Jhansi",
+ "district_lgd": "153",
+ "plan_date": "2014-07-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 11,
+ "pages_sent": [
+  3,
+  4
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Til",
+   "season": "Kharif",
+   "sowing_window_text": "July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black Gram",
+   "season": "Kharif",
+   "sowing_window_text": "April, June- July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    4,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon Pea",
+   "season": "Kharif",
+   "sowing_window_text": "July",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Til",
+   "season": "Kharif",
+   "sowing_window_text": "July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black Gram",
+   "season": "Kharif",
+   "sowing_window_text": "April, June- July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    4,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon Pea",
+   "season": "Kharif",
+   "sowing_window_text": "July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gour",
+   "season": "Kharif",
+   "sowing_window_text": "July",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "October- November",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "October- November",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustrued",
+   "season": "Rabi",
+   "sowing_window_text": "September",
+   "farming_situation": "Rainfed",
+   "page": 3,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "December",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    12,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "October- November",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "October- November",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustrued",
+   "season": "Rabi",
+   "sowing_window_text": "September",
+   "farming_situation": "Irrigated",
+   "page": 3,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3220
+}

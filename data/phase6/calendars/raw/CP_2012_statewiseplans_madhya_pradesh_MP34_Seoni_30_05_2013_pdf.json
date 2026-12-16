@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP34_Seoni_30.05.2013..pdf",
+ "state": "Madhya Pradesh",
+ "district": "Seoni",
+ "district_lgd": "428",
+ "plan_date": "2013-05-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 26,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June- 2nd week of August",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June- 4th week of June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June- 2nd week of August",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May- 2nd week of June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 1st week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October.- 2nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November- 1st week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November.- 4th week of November.",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2924
+}

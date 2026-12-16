@@ -1,0 +1,230 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Himachal%20Pradesh%20(Pdf)/HP9_Chamba_05.10.13.pdf",
+ "state": "Himachal Pradesh",
+ "district": "Chamba",
+ "district_lgd": "16",
+ "plan_date": "2013-10-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 29,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June–2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June -2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October - 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd Week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November - 3rd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Rajmash/ Black gram)",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June -2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseed Crops (Gobhi Sarson, Raya)",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November - 3rd week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    4,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    4,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of January - 4th Week of January",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    1,
+    2,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of January- 4th Week of January",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    1,
+    2,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables (Pea,Tomato, Cabbage, capsicum, Cauliflower)",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of March - 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables (Pea,Tomato, Cabbage, capsicum, Cauliflower)",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of March - 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables (Pea,Tomato, Cabbage, capsicum, Cauliflower)",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables (Pea,Tomato, Cabbage, capsicum, Cauliflower)",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October - November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2590
+}

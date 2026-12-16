@@ -1,0 +1,84 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K14_Jammu_28.12.2013.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Jammu",
+ "district_lgd": "5",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 16,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif - Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif-Irrigated",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif - Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Greengram / Mash",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif - Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif - Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif-Irrigated",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Rabi- Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Kharif",
+   "sowing_window_text": "Kharif - Rainfed",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2342
+}

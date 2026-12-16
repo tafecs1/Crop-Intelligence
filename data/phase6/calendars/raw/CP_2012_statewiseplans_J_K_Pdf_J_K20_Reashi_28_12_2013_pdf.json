@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K20_Reashi_28.12.2013.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Reashi",
+ "district_lgd": "627",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 11,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rajmash",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rabi oilseed",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 1623
+}

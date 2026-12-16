@@ -1,0 +1,19 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/J&K21_Samba_28.12.2013.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Samba",
+ "district_lgd": "624",
+ "plan_date": "2013-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 12,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 2490
+}

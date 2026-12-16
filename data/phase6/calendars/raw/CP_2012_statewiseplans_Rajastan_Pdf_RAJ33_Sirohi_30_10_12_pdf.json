@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAJ33-Sirohi-30.10.12.pdf",
+ "state": "Rajasthan",
+ "district": "Sirohi",
+ "district_lgd": "115",
+ "plan_date": "2012-10-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 25,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 3rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of July – 2nd week of September",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    4,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of July – 2nd week of September",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    4,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October –2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November – 3rd week of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of September – 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    4,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October – 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October – 2nd week of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October– 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2374
+}

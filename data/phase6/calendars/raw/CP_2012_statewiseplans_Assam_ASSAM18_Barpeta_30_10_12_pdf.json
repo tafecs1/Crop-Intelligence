@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM18-Barpeta-30.10.12.pdf",
+ "state": "Assam",
+ "district": "Barpeta",
+ "district_lgd": "280",
+ "plan_date": "2012-10-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 20,
+ "pages_sent": [
+  4,
+  5
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rain fed",
+   "page": 4,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of August to",
+   "farming_situation": "Rain fed",
+   "page": 4,
+   "window": [
+    8,
+    3,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of August",
+   "farming_situation": "Rain fed",
+   "page": 4,
+   "window": [
+    8,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jute",
+   "season": "Kharif",
+   "sowing_window_text": "March to April",
+   "farming_situation": "Rain fed",
+   "page": 4,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of September",
+   "farming_situation": "Rain fed",
+   "page": 5,
+   "window": [
+    9,
+    3,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of October to 3rd week of November",
+   "farming_situation": "Rain fed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Rabi",
+   "sowing_window_text": "November to December",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2494
+}

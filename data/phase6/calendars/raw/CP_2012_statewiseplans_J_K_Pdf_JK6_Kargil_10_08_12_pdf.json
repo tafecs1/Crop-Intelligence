@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK6-Kargil-10.08.12.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Kargil",
+ "district_lgd": "6",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-16",
+ "pdf_pages": 20,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Barley",
+   "season": "Kharif",
+   "sowing_window_text": "May- June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oil Seed",
+   "season": "Kharif",
+   "sowing_window_text": "April-May",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Alfafa",
+   "season": "Kharif",
+   "sowing_window_text": "April",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oil Seed",
+   "season": "Rabi",
+   "sowing_window_text": "August (2nd Crop)",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2119
+}
