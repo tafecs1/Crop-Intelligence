@@ -59,11 +59,18 @@ def test_raigarh_alias_only_in_maharashtra():
 
 
 def test_check_season_and_crop_names():
-    assert K.check_season('Kharif', 3)[0] == 'Summer'
+    assert K.check_season('Kharif', 3, 'Moong')[0] == 'Summer'        # summer pulse sown in March
+    assert K.check_season('Kharif', 3, 'Jute') == ('Kharif', '')      # jute / NE crops sown in March are Kharif
     assert K.check_season('Kharif', 6) == ('Kharif', '')
+    assert K.check_season('Rabi', 6, 'Maize')[0] == 'Kharif'          # clear contradiction
+    assert K.check_season('Rabi', 8, 'Rapeseed & Mustard') == ('Rabi', '')
     assert K.crop_name('Rai & Mustard')[0] == 'Rapeseed & Mustard'
     assert K.crop_name('Paddy (Upland)') == ('Rice', True)
     assert K.crop_name('Dragon fruit') == ('Dragon Fruit', False)
+    assert K.crop_names('Chickpea & Lentil') == ['Gram', 'Lentil']
+    assert K.crop_names('5: Pulses (soybean/arahar, black gram') == ['Soybean', 'Tur', 'Urad']
+    assert K.crop_names('Crop 5: Oilseed (Mustard)') == ['Rapeseed & Mustard']
+    assert K.crop_names('grren gram') == ['Moong'] and K.crop_names('Arahar') == ['Tur'] and K.crop_names('Ginger') == []
 
 
 def test_nearest_plan_prefers_same_state():

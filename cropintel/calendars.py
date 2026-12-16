@@ -74,8 +74,18 @@ CROP_MAP = {'paddy': 'Rice', 'rice': 'Rice', 'wheat': 'Wheat', 'maize': 'Maize',
             'sorghum': 'Jowar', 'cholam': 'Jowar', 'cumbu': 'Bajra', 'korra': 'Small Millets', 'samai': 'Small Millets',
             'cowpea': 'Other Pulses', 'rajmash': 'Other Pulses', 'french bean': 'Other Pulses', 'toria': 'Rapeseed & Mustard', 'pulses': 'Other Pulses', 'guar': 'Guarseed', 'clusterbean': 'Guarseed', 'cluster bean': 'Guarseed'}
 
-# sowing-start months that fit each season (Indian crop calendar, broad)
-SEASON_MONTHS = {'Kharif': {4, 5, 6, 7, 8, 9}, 'Rabi': {9, 10, 11, 12, 1, 2}, 'Summer': {1, 2, 3, 4, 5}}
+CROP_MAP.update({
+    'arahar': 'Tur', 'grren gram': 'Moong', 'mash': 'Urad', 'sorgum': 'Jowar', 'ground nut': 'Groundnut', 'sugar cane': 'Sugarcane',
+    'raya': 'Rapeseed & Mustard', 'sarson': 'Rapeseed & Mustard', 'mustrued': 'Rapeseed & Mustard', 'musterd': 'Rapeseed & Mustard',
+    'rapeseeds': 'Rapeseed & Mustard', 'taramira': 'Rapeseed & Mustard', 'gour': 'Guarseed', 'gaur': 'Guarseed',
+    'finger millets': 'Ragi', 'fingermillet': 'Ragi', 'mandua': 'Ragi', 'barnyard millet': 'Small Millets',
+    'prosomillet': 'Small Millets', 'proso millet': 'Small Millets', 'little millet': 'Small Millets', 'millet': 'Small Millets',
+    'millets': 'Small Millets', 'jhangora': 'Small Millets', 'kangni': 'Small Millets', 'kholar': 'Other Pulses',
+    'rajmah': 'Other Pulses', 'moth': 'Other Pulses', 'kulthi': 'Other Pulses', 'mung': 'Moong', 'urid': 'Urad',
+    'foxtail': 'Small Millets'})
+# sowing-start months that fit each season label (broad; plans from the North-East start Kharif in Feb-Mar)
+SEASON_MONTHS = {'Kharif': {2, 3, 4, 5, 6, 7, 8, 9, 10}, 'Rabi': {8, 9, 10, 11, 12, 1, 2, 3}, 'Summer': {11, 12, 1, 2, 3, 4, 5}}
+SUMMER_CROPS = {'Moong', 'Urad', 'Groundnut', 'Sesamum', 'Sunflower'}          # Jan-Mar sowing = DES 'Summer' season
 
 PROMPT = (
     'Below are pages from {n} ICAR-CRIDA District Agriculture Contingency Plans (India), each marked "=== PLAN k: district ===", '
@@ -236,8 +246,10 @@ def _done(raw):
     for f in os.listdir(raw):
         if f.endswith('.json'):
             try:
-                if json.load(open(os.path.join(raw, f))).get('v') == CACHE_VERSION:
-                    out.add(f[:-5])
+                rec = json.load(open(os.path.join(raw, f)))
+                if rec.get('v') == CACHE_VERSION and not (rec.get('status', '').startswith('no sowing-window table')
+                                                          and not rec.get('image_read_tried')):
+                    out.add(f[:-5])                    # 'no table' plans get one more try, reading the page images
             except Exception:
                 pass
     return out
@@ -283,21 +295,25 @@ def extract(get, post, key, model, plans, out_dir, limit=150, pause=4.0, log=pri
                 text, pages, n_pages = P.sowing_pages(r.content)
                 if not text:
                     text, pages, n_pages = P.sowing_pages(r.content, pattern=r'sowing\s*(time|period|date)', extra=1)
-                rec.update({'pdf_pages': n_pages, 'pages_sent': pages[:4]})
+                if not text and n_pages >= 3:          # scanned plan / other heading: section 1.12 sits on pages 3-8 – send images
+                    pages = list(range(3, min(n_pages, 8) + 1))
+                    text = ''.join(f'\n--- PDF page {n} ---\n(no text layer – read the page image)' for n in pages)
+                    rec['image_read_tried'] = True
+                rec.update({'pdf_pages': n_pages, 'pages_sent': pages[:6]})
                 if not text:
-                    rec.update(status='no sowing-window table found', rows=[])
+                    rec.update(status='no sowing-window table found', rows=[], image_read_tried=True)
                     _save(raw, p.url, rec)
                     rep['no_table'] += 1
                     log(f'   no table   {p.state} / {p.district}')
                     continue
                 group.append((p, rec))
-                items.append((len(items) + 1, p.district, text, P.subset_pdf(r.content, pages[:4])))
+                items.append((len(items) + 1, p.district, text, P.subset_pdf(r.content, pages[:6] if rec.get('image_read_tried') else pages[:4])))
             except Exception as e:
                 rep['failed'] += 1
                 log(f'   failed     {p.state} / {p.district}: {_clean(e, key)[:80]} (retried next run)')
         if not items:
             continue
-        got = None
+        got, busy = None, 0
         while models:
             m = models[0]
             try:
@@ -311,9 +327,14 @@ def extract(get, post, key, model, plans, out_dir, limit=150, pause=4.0, log=pri
                     why = 'daily quota reached' if is_quota(msg) else 'busy / timed out'
                     if is_quota(msg) or len(models) > 1:
                         models.pop(0)
-                    log(f'   ↪️ {m}: {why}' + (f' – switching to {models[0]}' if models else ''))
-                    if not is_quota(msg) and not models:
-                        break
+                        log(f'   ↪️ {m}: {why}' + (f' – switching to {models[0]}' if models else ''))
+                    else:
+                        busy += 1
+                        if busy > 2:                     # last model still busy after 2 retries: leave the batch for the next run
+                            log(f'   ↪️ {m}: {why} – batch left for the next run')
+                            break
+                        log(f'   ↪️ {m}: {why} – retrying in 60 s')
+                        time.sleep(60 if pause else 0)
                     continue
                 log(f'   failed     batch of {len(items)}: {msg[:120]} (retried next run)')
                 break
@@ -366,29 +387,49 @@ def _save(raw, url, rec):
 
 
 # ---------------- build the district calendar ----------------
-def crop_name(raw):
-    k = C.norm(raw).replace(' and ', ' and ')
-    k = re.sub(r'\b(kharif|rabi|summer|rainfed|irrigated|hybrid|local|hyv|upland|lowland|medium land)\b', ' ', k)
-    k = re.sub(r'\s+', ' ', k).strip()
+def _key(raw):
+    k = re.sub(r'^\s*(crop\s*)?\d+\s*[:.)-]\s*', '', str(raw), flags=re.I)              # 'Crop 5: Ginger', '4: Millet'
+    k = C.norm(re.sub(r'[()\[\]]', ' ', k))                                              # keep words inside brackets
+    k = re.sub(r'\b(kharif|rabi|summer|spring|rainfed|irrigated|hybrid|local|hyv|upland|lowland|medium land|crops?|i e|f)\b', ' ', k)
+    return re.sub(r'\s+', ' ', k).strip()
+
+
+def crop_names(raw):
+    """Plan crop name → list of DES crops it names, in order ('Chickpea/Lentil' → Gram, Lentil; 'Maize/Jowar/Bajra' → three).
+    Empty list when it names no DES field crop (horticulture, a generic 'oilseeds')."""
+    k = _key(raw)
     if k in CROP_MAP:
-        return CROP_MAP[k], True
+        return [CROP_MAP[k]]
+    found, taken = [], [False] * len(k)
     for w, v in sorted(CROP_MAP.items(), key=lambda kv: -len(kv[0])):
-        if re.search(rf'\b{re.escape(w)}\b', k):
-            return v, True
-    return str(raw).strip().title(), False
+        for m in re.finditer(rf'\b{re.escape(w)}\b', k):
+            if not any(taken[m.start():m.end()]):
+                taken[m.start():m.end()] = [True] * (m.end() - m.start())
+                found.append((m.start(), v, w))
+    specific = [x for x in found if x[2] not in ('pulses', 'millet', 'millets')]
+    out = []                                          # 'Pulses (soybean/arahar, black gram)' → the named crops only
+    for _, v, _ in sorted(specific or found):
+        if v not in out:
+            out.append(v)
+    return out
 
 
-def check_season(season, start_month):
-    """Season stated in the plan vs. the sowing months. A clear mismatch (e.g. greengram sown in March listed under Kharif) is
-    relabelled from the months and flagged; the plan's own label is kept in season_in_plan."""
-    if season in SEASON_MONTHS and start_month in SEASON_MONTHS[season]:
-        return season, ''
+def crop_name(raw):
+    names = crop_names(raw)
+    return (names[0], True) if names else (str(raw).strip().title(), False)
+
+
+def check_season(season, start_month, crop=''):
+    """Keeps the plan's own season label unless the sowing months clearly contradict it (e.g. 'Rabi' sown in June), or a classic
+    summer pulse / oilseed listed as 'Kharif' is sown Jan-Mar (DES reports those under 'Summer'). Changes are flagged."""
     if season == 'Whole Year':
         return season, ''
-    fits = [s for s, ms in SEASON_MONTHS.items() if start_month in ms]
-    if len(fits) == 1:
-        return fits[0], f'season relabelled {season} → {fits[0]} from the sowing months'
-    return season, f'sowing month {start_month} unusual for {season}'
+    if crop in SUMMER_CROPS and season == 'Kharif' and start_month in (1, 2, 3):
+        return 'Summer', f'season relabelled Kharif → Summer (sown month {start_month})'
+    if season in SEASON_MONTHS and start_month in SEASON_MONTHS[season]:
+        return season, ''
+    to = 'Kharif' if start_month in (4, 5, 6, 7, 8, 9) else 'Rabi' if start_month in (10, 11, 12) else 'Summer'
+    return to, f'season relabelled {season} → {to} from the sowing months'
 
 
 def centroids(master):
@@ -440,20 +481,25 @@ def build(out_dir, master):
             if not w or not str(r.get('crop', '')).strip():
                 continue
             sm, sw, em, ew = w
-            crop, known = crop_name(r['crop'])
-            season, note = ('Whole Year', '') if crop == 'Sugarcane' else check_season(r.get('season'), sm)
-            span = ((em - sm) % 12) * 30 + (ew - sw) * 7
-            if span > 100 and crop != 'Sugarcane':
-                note = '; '.join(x for x in (note, f'long sowing window in plan (~{span} days)') if x)
-            rows.append({'district_lgd': str(rec['district_lgd']), 'crop': crop, 'crop_in_plan': r['crop'], 'crop_known': known,
-                         'season': season, 'season_in_plan': r.get('season'),
-                         'farming_situation': (r.get('farming_situation') or '').strip(),
-                         'sowing_start_month': sm, 'sowing_start_week': sw, 'sowing_end_month': em, 'sowing_end_week': ew,
-                         'sowing_window_text': r['sowing_window_text'], 'pdf_page': r.get('page'),
-                         'plan_date': rec.get('plan_date'), 'plan_district': rec.get('district'), 'source_url': rec['url'],
-                         'flags': note if r.get('verified_in_text', True) else '; '.join(
-                             x for x in (note, 'window words not found in PDF text layer (scanned page?) – read from page image') if x),
-                         'evidence': 'Official plan (AI-read, dates parsed in code)'})
+            names = crop_names(r['crop'])
+            for crop, known in ([(c, True) for c in names] or [(str(r['crop']).strip().title(), False)]):
+                season, note = ('Whole Year', '') if crop == 'Sugarcane' else check_season(r.get('season'), sm, crop)
+                span = ((em - sm) % 12) * 30 + (ew - sw) * 7
+                notes = [note]
+                if span > 100 and crop != 'Sugarcane':
+                    notes.append(f'long sowing window in plan (~{span} days)')
+                if len(names) > 1:
+                    notes.append(f"plan gives one window for {' / '.join(names)}")
+                if not r.get('verified_in_text', True):
+                    notes.append('window words not found in PDF text layer (scanned page?) – read from page image')
+                rows.append({'district_lgd': str(rec['district_lgd']), 'crop': crop, 'crop_in_plan': r['crop'], 'crop_known': known,
+                             'season': season, 'season_in_plan': r.get('season'),
+                             'farming_situation': (r.get('farming_situation') or '').strip(),
+                             'sowing_start_month': sm, 'sowing_start_week': sw, 'sowing_end_month': em, 'sowing_end_week': ew,
+                             'sowing_window_text': r['sowing_window_text'], 'pdf_page': r.get('page'),
+                             'plan_date': rec.get('plan_date'), 'plan_district': rec.get('district'), 'source_url': rec['url'],
+                             'flags': '; '.join(x for x in notes if x),
+                             'evidence': 'Official plan (AI-read, dates parsed in code)'})
     cal = pd.DataFrame(rows).drop_duplicates() if rows else pd.DataFrame(rows)
     plans = pd.DataFrame(plans)
     if len(cal):
