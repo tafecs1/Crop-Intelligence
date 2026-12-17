@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN17-Krishnagiri%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Krishnagiri",
+ "district_lgd": "577",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 24,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "Jul- Aug",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Little millet",
+   "season": "Kharif",
+   "sowing_window_text": "Jul- Aug",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "Jul- Aug",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "Jun – Jul (Early samba) Aug - Sep (Samba)",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horse gram",
+   "season": "Rabi",
+   "sowing_window_text": "Sep- Oct",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov - Dec",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Rabi",
+   "sowing_window_text": "Nov - Dec",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2380
+}

@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%205-%20Nayagarh%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Nayagarh",
+ "district_lgd": "367",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 49,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Padddy",
+   "season": "Kharif",
+   "sowing_window_text": "June – July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June – July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Padddy",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Nov",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Nov",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Padddy",
+   "season": "Rabi",
+   "sowing_window_text": "January",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    1,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "January-Feb",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2653
+}

@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%206-Barnala%2030.04.2011.pdf",
+ "state": "Punjab",
+ "district": "Barnala",
+ "district_lgd": "605",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "April to Mid of May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "15th May to 30th May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to End of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed-mustard",
+   "season": "Rabi",
+   "sowing_window_text": "10th October to Mid of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chillies",
+   "season": "Kharif",
+   "sowing_window_text": "Transplanting Feb to March",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cauliflower",
+   "season": "Kharif",
+   "sowing_window_text": "Transplanting Mid-August to Mid-September",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    2,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Last week of September to Mid-October",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    9,
+    4,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Peas",
+   "season": "Rabi",
+   "sowing_window_text": "Mid-October to Mid-November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2495
+}

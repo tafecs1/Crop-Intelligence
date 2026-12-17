@@ -1,0 +1,150 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP13-Srikakulam%2031.1.2011.pdf",
+ "state": "Andhra Pradesh",
+ "district": "Srikakulam",
+ "district_lgd": "519",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 51,
+ "pages_sent": [
+  7,
+  8,
+  23,
+  24,
+  26,
+  27
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "May 2nd week to July 2nd Week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mesta",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to June 4th week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to June 4th week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to June 4th week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd Week to July 4th Week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st Week to July 4th Week",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "November 1st to Dec2nd week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 4th Week to Dec 4th Week",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 4th week to January 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    4,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 7033
+}

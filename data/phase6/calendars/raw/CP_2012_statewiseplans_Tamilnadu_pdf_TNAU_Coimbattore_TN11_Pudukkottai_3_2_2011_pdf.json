@@ -1,0 +1,230 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN11-Pudukkottai%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Pudukkottai",
+ "district_lgd": "582",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 4th week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4th week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 4th week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of February – 4th week of March",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of December to 4th week of April",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of August – 4th week of September",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4th week of August",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of August. - 4th week of October",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 4th week of week of November.",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of February.- 4th week of March",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 4th week of April",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December- 4th week of January",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4th week of January",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December- 4th week of January",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 4th week of September",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3360
+}

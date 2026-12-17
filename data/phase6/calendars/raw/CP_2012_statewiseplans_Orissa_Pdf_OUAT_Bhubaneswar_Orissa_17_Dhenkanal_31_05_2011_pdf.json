@@ -1,0 +1,230 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2017-%20Dhenkanal%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Dhenkanal",
+ "district_lgd": "352",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 50,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July- 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September- 4th week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December- 4th week of January",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October- 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October- 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October- 4th week of October",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November- 4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2520
+}

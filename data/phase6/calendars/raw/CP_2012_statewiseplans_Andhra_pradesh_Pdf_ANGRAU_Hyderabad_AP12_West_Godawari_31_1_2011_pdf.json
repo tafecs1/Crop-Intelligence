@@ -1,0 +1,206 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP12-%20West%20Godawari%2031.1.2011.pdf",
+ "state": "Andhra Pradesh",
+ "district": "West Godawari",
+ "district_lgd": "523",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 46,
+ "pages_sent": [
+  7,
+  8,
+  28,
+  29,
+  32,
+  33
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "October 2nd fortnight – November 1st fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Rabi",
+   "sowing_window_text": "September 1st fortnight – October 1st fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "October 2nd fortnight – November 1st fortnight",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "November 2nd fortnight – December 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Rabi",
+   "sowing_window_text": "October 2nd fortnight – November 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "November 2nd fortnight – December 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "November 2nd fortnight – December 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "December 2nd fortnight – January 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    3,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 7033
+}

@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ3-Ajmer%203.2.2011.pdf",
+ "state": "Rajasthan",
+ "district": "Ajmer",
+ "district_lgd": "86",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 4th week of November",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2314
+}

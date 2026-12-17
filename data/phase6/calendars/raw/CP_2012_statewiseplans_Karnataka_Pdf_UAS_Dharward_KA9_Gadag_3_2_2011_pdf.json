@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA9-Gadag%203.2.2011.pdf",
+ "state": "Karnataka",
+ "district": "Gadag",
+ "district_lgd": "537",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "15 th May to 30 th June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of June to 4 th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of July to 4 th week of August",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "1 st week of September to 4 th week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1 st week of October to 4 th week of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1 st week of November to 4 th week of December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Summer",
+   "sowing_window_text": "1 st week of December to 4 th week of January",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2468
+}

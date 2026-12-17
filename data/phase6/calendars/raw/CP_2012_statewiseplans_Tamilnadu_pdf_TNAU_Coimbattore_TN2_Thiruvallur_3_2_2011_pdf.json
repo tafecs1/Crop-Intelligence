@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN2-Thiruvallur%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Thiruvallur",
+ "district_lgd": "589",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 35,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April-July August-November Dec -January",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "June-July July 1st FN to Aug 1st week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulse",
+   "season": "Kharif",
+   "sowing_window_text": "June - July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April 1st FN - May 1st FN",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    4,
+    1,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 1st week – Dec. 30th",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    12,
+    1,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Rabi",
+   "sowing_window_text": "Dec-January",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulse",
+   "season": "Rabi",
+   "sowing_window_text": "Jan - Feb",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2892
+}

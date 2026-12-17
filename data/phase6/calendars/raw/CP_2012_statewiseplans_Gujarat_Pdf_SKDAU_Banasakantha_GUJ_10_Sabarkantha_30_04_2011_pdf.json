@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%2010-Sabarkantha%2030.04.2011.pdf",
+ "state": "Gujarat",
+ "district": "Sabarkantha",
+ "district_lgd": "458",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 72,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 1st week of July.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June -3rd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "21st June -15th july",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 1st week of July.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-3rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of July - 3rd week of Aug.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    3,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week to 4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2425
+}

@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ3-Junagadh%203.2.2011.pdf",
+ "state": "Gujarat",
+ "district": "Junagadh",
+ "district_lgd": "448",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 32,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd wk to July 1st wk",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd wk to July 1st wk",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "May 4th wk to June 2nd wk",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov.2nd wk to Nov.4th wk ‘",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra (Pearl Millet)",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd wk to July 2nd wk",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd wk to July 2nd wk",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct.3rd wk to Nov.4th wk",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2438
+}

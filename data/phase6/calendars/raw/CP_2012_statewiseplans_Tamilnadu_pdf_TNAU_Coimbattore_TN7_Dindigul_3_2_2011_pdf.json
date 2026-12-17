@@ -1,0 +1,232 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN7-Dindigul%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Dindigul",
+ "district_lgd": "572",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 28,
+ "pages_sent": [
+  7,
+  8,
+  12,
+  13
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Millets",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Sep 1st week",
+   "farming_situation": "Rainfed",
+   "page": 1,
+   "window": [
+    7,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Sep 1st week",
+   "farming_situation": "Rainfed",
+   "page": 1,
+   "window": [
+    7,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Kharif",
+   "sowing_window_text": "June 3rd week to July 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 1,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week (Kharif) to August1st week (late Kharif)",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Millets",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to Aug 1st week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    6,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to Aug 1st week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    6,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Kharif",
+   "sowing_window_text": "June 3rd week to July 3rd week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "Aug 1st week to Sep 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    8,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "September 3rd week to October 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 1,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Millets",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 1st week to Jan 1st week",
+   "farming_situation": "Rainfed",
+   "page": 1,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "September 2nd week to October 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Millets",
+   "season": "Rabi",
+   "sowing_window_text": "September 3rd week to October 3rd week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 2nd week to Jan 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    12,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Rabi",
+   "sowing_window_text": "December 1st week to Jan 1st week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "November 3rd week to December 4th week",
+   "farming_situation": "Irrigated",
+   "page": 1,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2892
+}

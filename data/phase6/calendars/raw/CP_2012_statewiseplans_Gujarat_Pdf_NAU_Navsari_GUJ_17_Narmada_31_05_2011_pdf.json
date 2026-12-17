@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2017-Narmada%2031.05.2011.pdf",
+ "state": "Gujarat",
+ "district": "Narmada",
+ "district_lgd": "452",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May to 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-4th week of November.",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-4th week of November.",
+   "farming_situation": "Rain fed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October-4th week of November.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2319
+}

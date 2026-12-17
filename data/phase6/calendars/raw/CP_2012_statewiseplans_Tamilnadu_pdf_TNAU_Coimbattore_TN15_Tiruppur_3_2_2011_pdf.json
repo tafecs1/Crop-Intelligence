@@ -1,0 +1,202 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN15-.Tiruppur%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": ".Tiruppur",
+ "district_lgd": "634",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 22,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "July 1 st  week to Aug 1 st  week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "July 1 st  week to Aug 1 st  week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "Up to July 1 st  week (grain) Up to Mid Sep (fodder)",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June 3 rd  week to July 2 nd  week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May 2 nd  week- June 3 rd  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "July 2 nd  week-Aug 2 nd  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 2 nd  week to July 3rd  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 2 nd  week to Nov 1 st  week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 3 rd  week-Nov 2 nd  week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 2 nd  week – Dec 4 th  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 1 st  week- Dec 4 th  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Aug 3 rd  week to Sep 2nd  week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    3,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Jan",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2380
+}

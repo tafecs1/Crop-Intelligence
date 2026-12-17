@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR12-CHIKMAGALUR%2031.03.2011.pdf",
+ "state": "Karnataka",
+ "district": "CHIKMAGALUR",
+ "district_lgd": "532",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to July 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to August 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "April 1st week to June 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week to August 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horsegram",
+   "season": "Kharif",
+   "sowing_window_text": "July 4th week to August 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Rabi",
+   "sowing_window_text": "August 2nd week to September 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2534
+}

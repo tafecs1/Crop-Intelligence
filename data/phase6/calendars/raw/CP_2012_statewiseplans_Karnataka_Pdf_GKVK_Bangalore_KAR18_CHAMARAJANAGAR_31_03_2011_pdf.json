@@ -1,0 +1,202 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR18-CHAMARAJANAGAR%2031.03.2011.pdf",
+ "state": "Karnataka",
+ "district": "CHAMARAJANAGAR",
+ "district_lgd": "531",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "1st Week May- 2nd week May",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "4th week July-1st week August",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    4,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "1st Week April—2nd Week June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd Week May- 1st Week July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "1st Week August-1st Week September",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "August 1st Week – September 2nd Week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "1st Week September-1st Week October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "September-October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Summer",
+   "sowing_window_text": "2nd Week January-2rd Week February",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    2,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Summer",
+   "sowing_window_text": "1st Week January-1st Week February",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Summer",
+   "sowing_window_text": "1st January-1st Week February",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "1st Week January-2nd February",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3248
+}

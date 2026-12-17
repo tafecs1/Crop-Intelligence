@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH3-DHULE%2031.03.2011.pdf",
+ "state": "Maharashtra",
+ "district": "DHULE",
+ "district_lgd": "474",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearlmillet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May- 1st week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rabi Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of September.- 2nd week of October.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    3,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chick pea",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October- 2nd week of November.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2518
+}

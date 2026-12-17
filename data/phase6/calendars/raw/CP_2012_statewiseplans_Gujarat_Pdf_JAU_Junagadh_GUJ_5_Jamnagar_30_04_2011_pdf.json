@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%205-Jamnagar%2030.04.2011.pdf",
+ "state": "Gujarat",
+ "district": "Jamnagar",
+ "district_lgd": "447",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 33,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June 4th week to July 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "June 4th week to July 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra (Pearl Millet)",
+   "season": "Kharif",
+   "sowing_window_text": "June 4th week to July 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week to August2nd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June1st week to June 3rd week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "May 4th week to June 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week to August 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "November 2nd week to November 4th week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2250
+}

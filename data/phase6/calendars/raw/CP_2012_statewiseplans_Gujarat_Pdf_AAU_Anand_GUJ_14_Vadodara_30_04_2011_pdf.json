@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2014-Vadodara%2030.04.2011.pdf",
+ "state": "Gujarat",
+ "district": "Vadodara",
+ "district_lgd": "461",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 52,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st week May – 2nd week July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week July - 4th week July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 2nd week July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week Nov- 2nd week Dec",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2547
+}

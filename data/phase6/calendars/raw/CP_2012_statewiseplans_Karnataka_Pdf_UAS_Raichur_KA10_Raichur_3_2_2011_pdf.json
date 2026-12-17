@@ -1,0 +1,231 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA10-Raichur%203.2.2011.pdf",
+ "state": "Karnataka",
+ "district": "Raichur",
+ "district_lgd": "546",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 45,
+ "pages_sent": [
+  7,
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4 th week of August",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4 th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4 th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4 th week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "September to October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "September 15 th to October 15 th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bengalgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 4 th week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4 th week of January (Summer)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bengalgram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4 th week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4 th week of January (Summer)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4 th week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 4 th week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    7,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of May to 3 rd week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4 th week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "December end to January middle",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2468
+}

@@ -1,0 +1,150 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP11-Nellore%2031.1.2011.pdf",
+ "state": "Andhra Pradesh",
+ "district": "spsr nellore",
+ "district_lgd": "515",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 46,
+ "pages_sent": [
+  7,
+  8,
+  26,
+  27,
+  29,
+  30
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Early Kharif",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "August - September",
+   "farming_situation": "Kharif",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "October - November",
+   "farming_situation": "Rabi",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "October",
+   "farming_situation": "Rabi",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "May - June",
+   "farming_situation": "Kharif",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "December – January 1st FN",
+   "farming_situation": "Rabi",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "December - February",
+   "farming_situation": "Rabi",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Kharif",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "November – December",
+   "farming_situation": "Rabi",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 4438
+}

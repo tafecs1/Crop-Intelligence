@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN16-Thiruvannamalai%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Thiruvannamalai",
+ "district_lgd": "593",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 38,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "May- June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "July-August",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "September - October",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Rabi",
+   "sowing_window_text": "November - December",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "December – January",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "January –February",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2608
+}

@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%206-%20Puri%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Puri",
+ "district_lgd": "369",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 50,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week June to 2nd week July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June to Aug",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "Dec to Jan",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week Jan to Last week Jan",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "G.Nut",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Brinjal",
+   "season": "Rabi",
+   "sowing_window_text": "1st week Oct to Last week Oct",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cauliflower",
+   "season": "Rabi",
+   "sowing_window_text": "1st week Oct to Last week Oct",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2653
+}

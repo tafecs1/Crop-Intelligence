@@ -1,0 +1,155 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH10-SATARA%2031.03.2011.pdf",
+ "state": "Maharashtra",
+ "district": "SATARA",
+ "district_lgd": "494",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "2nd  Fortnigh\nt of June \nto 1 nd  \nFortnigh\nt of July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "15 th  \nJune to \n15 th  \nJuly",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1st  \nfortnigh\nt of June",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "15 th  \nJune to \n10 th  July",
+   "farming_situation": "Kharif-Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "15 th  June to 10 th  \nJuly",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Whole Year",
+   "sowing_window_text": "Adsali: \n 15 th  July-15th August.",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    7,
+    3,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rabi Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "15 th  \nSeptember to \n15 th  October",
+   "farming_situation": "Rabi-Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "15 th  Sept ember  to 15 th  \nOctober",
+   "farming_situation": "Rabi-Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Whole Year",
+   "sowing_window_text": "Suru:  \n15 th  Jan -15 th \nFebruary      \nPreseasonal: 15 th  \nOctober  -15 th  \nNovember",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    1,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st  \nFortnigh\nt of \nNovemb\ner",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2565
+}

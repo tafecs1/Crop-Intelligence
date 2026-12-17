@@ -1,0 +1,183 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN19-DHARMAPURI%2031.03.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "DHARMAPURI",
+ "district_lgd": "571",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 30,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Little millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July – 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April to 1st week of May",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 4th week of June (Early samba) 2nd week of Aug – 2nd week of Sep (Samba)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April to 1st week of May",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September to 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September to 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Little millet",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of September to 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December to 2nd week of January",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Dec-2nd week of Jan",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Tapioca",
+   "season": "Kharif",
+   "sowing_window_text": "Throughout the year",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2608
+}

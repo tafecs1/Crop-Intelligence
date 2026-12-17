@@ -1,0 +1,230 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN24-NILGIRIS%2031.3.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "NILGIRIS",
+ "district_lgd": "587",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 35,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cabbage",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Carrot",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beans",
+   "season": "Kharif",
+   "sowing_window_text": "July1st week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beetroot",
+   "season": "Kharif",
+   "sowing_window_text": "July1st week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Kharif",
+   "sowing_window_text": "Jan 1st week to Feb 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cabbage",
+   "season": "Kharif",
+   "sowing_window_text": "Jan 1st week to –Feb 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Carrot",
+   "season": "Kharif",
+   "sowing_window_text": "Jan 1st week to Feb 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beans",
+   "season": "Kharif",
+   "sowing_window_text": "Jan1st week to Feb 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    2,
+    4,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beetroot",
+   "season": "Kharif",
+   "sowing_window_text": "Jan1st week to Feb 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    2,
+    4,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "March 1st week to April 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cabbage",
+   "season": "Rabi",
+   "sowing_window_text": "March 1st week to April 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Carrot",
+   "season": "Rabi",
+   "sowing_window_text": "March1st week to April 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beans",
+   "season": "Rabi",
+   "sowing_window_text": "March 1st week to April 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Beetroot",
+   "season": "Rabi",
+   "sowing_window_text": "March1st week to April 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2651
+}

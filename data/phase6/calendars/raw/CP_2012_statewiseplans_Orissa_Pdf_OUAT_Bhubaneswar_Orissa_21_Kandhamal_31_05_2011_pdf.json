@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2021-%20Kandhamal%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Kandhamal",
+ "district_lgd": "359",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 59,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week June – 4th week July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week June – 4th week July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "4th week Dec- 4th week Jan",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Turmeric",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week May – 2nd week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Turmeric",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week Sept – 2nd week Oct",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week June – 4th week July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week Oct- 2 nd week Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – 2nd week July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2798
+}

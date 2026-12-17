@@ -1,0 +1,188 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN5-Erode%203.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "Erode",
+ "district_lgd": "573",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of September",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 4th week of December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Summer",
+   "sowing_window_text": "1st week of January to 4th week of May",
+   "farming_situation": "Summer Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 1st week of July and 3rd week of August to 1st week of September",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 1st week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Summer",
+   "sowing_window_text": "1st week of January to 4th week of January",
+   "farming_situation": "Summer Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Summer",
+   "sowing_window_text": "1st week of December to 1st week of January",
+   "farming_situation": "Summer Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July -,2nd week of August.",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July -,2nd week of August and 3rd week of September to 2nd week of October",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of January to 2nd week of February",
+   "farming_situation": "Summer Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gingelly",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February to 2nd week of",
+   "farming_situation": "Summer Irrigated",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2438
+}

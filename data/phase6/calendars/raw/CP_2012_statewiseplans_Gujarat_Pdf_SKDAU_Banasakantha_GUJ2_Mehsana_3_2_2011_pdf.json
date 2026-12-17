@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ2-Mehsana%203.2.2011.pdf",
+ "state": "Gujarat",
+ "district": "mahesana",
+ "district_lgd": "451",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "21st June to 10th July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "1st June-1st July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "15th July -15thAug",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    3,
+    8,
+    3
+   ],
+   "verified_in_text": false
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "15th June -15thJuly",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": false
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "15th June -15thJuly",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": false
+  }
+ ],
+ "rejected": [],
+ "tokens": 2438
+}

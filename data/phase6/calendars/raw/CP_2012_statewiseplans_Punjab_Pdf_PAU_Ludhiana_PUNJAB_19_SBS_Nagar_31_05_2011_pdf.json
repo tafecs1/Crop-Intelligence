@@ -1,0 +1,216 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2019-%20SBS%20Nagar%2031.05.2011.pdf",
+ "state": "Punjab",
+ "district": "shahid bhagat singh nagar",
+ "district_lgd": "40",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June 20th - July 7th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "First fortnight of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of May to end of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "15th of May to 15th of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "Mid February to end of March",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    2,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Raya",
+   "season": "Rabi",
+   "sowing_window_text": "mid October to mid November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Taramira",
+   "season": "Rabi",
+   "sowing_window_text": "whole October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Last week of October to Last week of November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "last week of (September to Mid October)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "whole October",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Raya",
+   "season": "Rabi",
+   "sowing_window_text": "mid October to mid November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Rabi",
+   "sowing_window_text": "First fortnight of September",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gobhi Sarson",
+   "season": "Rabi",
+   "sowing_window_text": "October10 to October 20",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Last week of October to Last week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2276
+}

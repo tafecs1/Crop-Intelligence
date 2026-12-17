@@ -1,0 +1,258 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%208-%20Sonapur%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "sonepur",
+ "district_lgd": "372",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 45,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 15-July 25",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 15-July 25",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "January-February",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 10",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 10",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "December 15 –January 15",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "December 15 –January 15",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 15",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Redgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 15",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 10",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15- July 10",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "November 15 – December 15",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "November 15 – December 15",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "June 20 – July 15",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "June 20 – July 15",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "December",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "January",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2593
+}

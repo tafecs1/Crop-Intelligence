@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH7-NASIK%2031.03.2011.pdf",
+ "state": "Maharashtra",
+ "district": "NASIK",
+ "district_lgd": "487",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 49,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Low land Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week to 3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Fingermillet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Onion",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of July to 2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Onion",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of September to 2nd week of October",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    9,
+    3,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st fortnight of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2802
+}

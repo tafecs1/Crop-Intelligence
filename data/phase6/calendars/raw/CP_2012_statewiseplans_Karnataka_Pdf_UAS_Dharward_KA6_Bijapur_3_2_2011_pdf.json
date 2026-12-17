@@ -1,0 +1,174 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Dharward/KA6-Bijapur%203.2.2011.pdf",
+ "state": "Karnataka",
+ "district": "vijayapura",
+ "district_lgd": "530",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 50,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of June  to  3 rd   week of  August",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of June  to   2 nd  week of  July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of June   to   4 th  week of July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of  June to  4th  week of July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1 st week of  June to  4th  week of July",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1 st   week to  4 th  week of  September",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    9,
+    4,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "2nd  week of   September to   2 nd  week of   October",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1 st week  of  October to  – 4th  week of  November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1 st  week   of  December to  4 th  week of January",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "1 st   week of  January  to  4th  week of  February",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1 st week  of  October to  – 4th  week of  November",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2380
+}

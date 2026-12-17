@@ -1,0 +1,174 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH5-%20KOLHAPUR%2031.03.2011.pdf",
+ "state": "Maharashtra",
+ "district": "KOLHAPUR",
+ "district_lgd": "480",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 46,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 1st week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 1st week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to End of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "Preseasonal(15th Oct to 15th Nov) and suru (15th Dec to 15th Feb)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    2,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st fortnight of October to 1st Fortnight of Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "20th Oct to 10th Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2518
+}

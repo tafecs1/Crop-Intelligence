@@ -1,0 +1,137 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%209-%20Sundargarh%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Sundargarh",
+ "district_lgd": "373",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 113,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "Jun-25-july25",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Horsegram",
+   "season": "Kharif",
+   "sowing_window_text": "Aug-15-sep30",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    8,
+    3,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June15-july15",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Dec15-jan15",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June30-july15",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June15-july15",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Dec15-jan15",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "Aug15-30",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "Aug15-30",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "Nov15-dec30",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June30-july20",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "June30-july20",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "Nov15-dec30",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2593
+}

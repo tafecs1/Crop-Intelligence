@@ -1,0 +1,20 @@
+{
+ "modes": {
+  "MOD13Q1": "all"
+ },
+ "vi_product": "MOD13Q1",
+ "water_product": "VNP13A1",
+ "last_run": {
+  "date": "2026-12-17",
+  "calls": 1110,
+  "errors": 0,
+  "throttled": 26,
+  "avg_secs_per_call": 31.37,
+  "vi_product": "MOD13Q1",
+  "water_product": "VNP13A1"
+ },
+ "progress": {
+  "MOD13Q1": "211/6,361 (3%)",
+  "VNP13A1": "0/6,361 (0%)"
+ }
+}

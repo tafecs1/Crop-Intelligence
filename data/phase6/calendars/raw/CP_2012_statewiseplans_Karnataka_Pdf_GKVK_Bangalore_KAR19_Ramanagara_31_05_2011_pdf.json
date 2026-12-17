@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR19-%20Ramanagara%2031.05.2011.pdf",
+ "state": "Karnataka",
+ "district": "Ramanagara",
+ "district_lgd": "631",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 37,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of july to 6th week of August",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May to 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Field bean",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of August to 4th week of September",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Red gram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of May to 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of july to 4th week of August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 4th week of August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Field bean",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of February to 1st March",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    2,
+    1,
+    3,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4th week of January",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December-to 4th week of January",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2263
+}

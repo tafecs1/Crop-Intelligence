@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR2-Udupi%2031.1.2011.pdf",
+ "state": "Karnataka",
+ "district": "Udupi",
+ "district_lgd": "549",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 20,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 2nd week of July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 4th week of December",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "1st week to 4th week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ground nut",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of November to 4th week of December",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October t o 2 nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 4438
+}

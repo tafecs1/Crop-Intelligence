@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR24-%20Mysore%2031.05.2011.pdf",
+ "state": "Karnataka",
+ "district": "Mysore",
+ "district_lgd": "545",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "May 3rd week – July 4th week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "May 4th week– June 4th week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "April 2nd week –June 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "April 2nd – May 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July 3rd week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "July 3rd week – July 4th week",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2263
+}

@@ -1,0 +1,258 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KAR16-MANDYA%2031.03.2011.pdf",
+ "state": "Karnataka",
+ "district": "MANDYA",
+ "district_lgd": "544",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 30,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "June 2nd week to July 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st week -July 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week – August 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Kharif",
+   "sowing_window_text": "June1st week –August 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    8,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mulberry",
+   "season": "Kharif",
+   "sowing_window_text": "July1st week to October 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "August 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "August 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "October 3rd week to November 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "October 3rd week to November 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "September 3rd week to October 1st week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    3,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Summer",
+   "sowing_window_text": "January 2nd week",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    1,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Summer",
+   "sowing_window_text": "January 1st week to February 4th week",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Summer",
+   "sowing_window_text": "January 2nd week",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    1,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "January 2nd week",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    1,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mulberry",
+   "season": "Summer",
+   "sowing_window_text": "1st to 4th week of January",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    1,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2534
+}

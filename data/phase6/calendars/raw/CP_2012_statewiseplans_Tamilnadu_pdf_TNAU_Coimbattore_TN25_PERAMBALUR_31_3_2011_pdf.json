@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN25-PERAMBALUR%2031.3.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "PERAMBALUR",
+ "district_lgd": "581",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd  week of September – \n2nd  week of October",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "2nd  week of August - 2nd  week of \nOctober",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd  week of June - 2nd  \nweek of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "2nd  week of \nDecember - \n2nd  week of \nJanuary",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "2nd  week of \nSeptember - 2nd  week \nof October",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "2nd  week of \nDecember - \nJanuary",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2565
+}

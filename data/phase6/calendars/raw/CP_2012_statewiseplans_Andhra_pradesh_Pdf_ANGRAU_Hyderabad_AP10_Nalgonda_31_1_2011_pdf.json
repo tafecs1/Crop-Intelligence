@@ -1,0 +1,233 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Andhra%20pradesh%20(Pdf)/ANGRAU,%20Hyderabad/AP10-Nalgonda%2031.1.2011.pdf",
+ "state": "Andhra Pradesh",
+ "district": "Nalgonda",
+ "district_lgd": "514",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 36,
+ "pages_sent": [
+  6,
+  7,
+  21,
+  22,
+  25,
+  26
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st fortnight – July 2nd fortnight",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "4th Week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Red gram",
+   "season": "Kharif",
+   "sowing_window_text": "4th Week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd FN of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd FN of June to 2nd FN of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Red gram",
+   "season": "Rabi",
+   "sowing_window_text": "September 1st fortnight – October 1st fortnight",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "December 2nd fortnight – January 1st fortnight",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Red gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st FN of Oct",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "---",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Castor",
+   "season": "Kharif",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Red gram",
+   "season": "Kharif",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Green gram",
+   "season": "Kharif",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Cotton",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Castor",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Green gram",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Cotton",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Castor",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Green gram",
+   "season": "Rabi",
+   "sowing_window_text": "---",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 5911
+}

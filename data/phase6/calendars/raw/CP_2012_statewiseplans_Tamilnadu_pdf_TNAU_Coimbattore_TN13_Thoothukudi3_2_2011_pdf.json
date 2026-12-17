@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN13-Thoothukudi3.2.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "tuticorin",
+ "district_lgd": "594",
+ "plan_date": "2011-02-03",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 28,
+ "pages_sent": [
+  7,
+  8,
+  11,
+  12
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June to 1st week of July",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 3rd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to 2nd week of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3360
+}

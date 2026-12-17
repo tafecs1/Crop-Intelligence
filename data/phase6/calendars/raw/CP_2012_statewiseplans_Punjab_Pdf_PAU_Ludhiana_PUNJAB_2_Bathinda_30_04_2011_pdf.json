@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%202-Bathinda%2030.04.2011.pdf",
+ "state": "Punjab",
+ "district": "Bathinda",
+ "district_lgd": "28",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "First April to 15th of May",
+   "farming_situation": "Kharif-irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Paddy (15th of May to 15th of June)",
+   "farming_situation": "Kharif-irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Wheat (Last week of October to Last week of November",
+   "farming_situation": "Rabi-irrigated",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseed",
+   "season": "Rabi",
+   "sowing_window_text": "• October-March Rapeseed and Mustard • Taramira (whole October), • Raya (mid October to mid November), • Toria (First fortnight of September), • Gobhi Sarson (October10 to October 20)",
+   "farming_situation": "Rabi-irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2744
+}

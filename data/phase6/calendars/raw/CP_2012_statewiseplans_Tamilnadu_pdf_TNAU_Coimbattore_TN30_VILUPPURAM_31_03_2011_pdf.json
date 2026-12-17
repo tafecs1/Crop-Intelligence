@@ -1,0 +1,85 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tamilnadu%20(pdf)/TNAU,%20Coimbattore/TN30-VILUPPURAM%2031.03.2011.pdf",
+ "state": "Tamil Nadu",
+ "district": "VILUPPURAM",
+ "district_lgd": "596",
+ "plan_date": "2011-03-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 30,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of November. – end of December.",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June – end of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April –end of May, 1st week of August. –end of September., & 1st week of December. – end of January.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    4,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "December. - January, - Early Season February. –March. – Mid. Season & April – May – Late Season",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Pulses (Blackgram)",
+   "season": "Kharif",
+   "sowing_window_text": "Inter crops",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2518
+}

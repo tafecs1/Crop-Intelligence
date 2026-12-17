@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2011-Anand%2030.04.2011.pdf",
+ "state": "Gujarat",
+ "district": "Anand",
+ "district_lgd": "440",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week June – 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tobacco",
+   "season": "Kharif",
+   "sowing_window_text": "2nd of August – 4th week October",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May – 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week November –2nd week of December",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February - 2nd week of March",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February –4th week of March",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2250
+}

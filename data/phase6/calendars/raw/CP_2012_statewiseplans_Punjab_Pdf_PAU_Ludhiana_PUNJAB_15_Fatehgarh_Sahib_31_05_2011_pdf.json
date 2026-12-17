@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Punjab%20(Pdf)/PAU,%20Ludhiana/PUNJAB%2015-%20Fatehgarh%20Sahib%2031.05.2011.pdf",
+ "state": "Punjab",
+ "district": "Fatehgarh Sahib",
+ "district_lgd": "30",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 31,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 4th week of June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "15th May to 30th May",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    3,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of October to End of November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed-Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "10th October to Mid November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2593
+}

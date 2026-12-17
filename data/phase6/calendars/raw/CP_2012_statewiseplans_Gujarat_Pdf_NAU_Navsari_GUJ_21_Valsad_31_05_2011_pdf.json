@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/NAU,Navsari/GUJ%2021-Valsad%2031.05.2011.pdf",
+ "state": "Gujarat",
+ "district": "Valsad",
+ "district_lgd": "462",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "15th June to 15th July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "15th June to July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Indian bean",
+   "season": "Rabi",
+   "sowing_window_text": "November-October",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Kharif",
+   "sowing_window_text": "15th June to 15th July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "15th June to 15th Oct",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "1st Oct to 31st Jan.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2263
+}
