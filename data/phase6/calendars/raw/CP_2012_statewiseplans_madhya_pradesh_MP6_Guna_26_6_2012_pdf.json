@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP6-Guna-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Guna",
+ "district_lgd": "406",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "25th June – 10 July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urad",
+   "season": "Kharif",
+   "sowing_window_text": "1st July – 15 July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Make",
+   "season": "Kharif",
+   "sowing_window_text": "15th July – 11 July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "1st July – 15 July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "1st July - 15th July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "25th Nov. – 15 Dec.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    4,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "25 Oct. – 20 Nov.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "25 Oct. – 10th Nov.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lentil",
+   "season": "Rabi",
+   "sowing_window_text": "25 oct. 10 Nov.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2211
+}

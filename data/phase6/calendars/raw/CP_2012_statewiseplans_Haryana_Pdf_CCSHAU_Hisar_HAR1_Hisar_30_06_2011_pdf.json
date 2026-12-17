@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR1-Hisar-30-06-2011.pdf",
+ "state": "Haryana",
+ "district": "Hisar",
+ "district_lgd": "63",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "15th April – 7th July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "June end",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st -15th July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October end – November end",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September end",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "October end – 15th November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September end – 20th October",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2608
+}

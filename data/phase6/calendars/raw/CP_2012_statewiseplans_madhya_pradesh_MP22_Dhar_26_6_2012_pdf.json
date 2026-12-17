@@ -1,0 +1,135 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP22-Dhar-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Dhar",
+ "district_lgd": "403",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 33,
+ "pages_sent": [
+  6,
+  7,
+  22,
+  23,
+  24
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-Ist week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": false
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-Ist week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": false
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-Ist week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": false
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "First week of June - Second week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "Second week of Oct.-Second week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Second week of Oct.-Second week of Nov.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week Oct -3rd week Nov",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week Oct.- Second week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3142
+}

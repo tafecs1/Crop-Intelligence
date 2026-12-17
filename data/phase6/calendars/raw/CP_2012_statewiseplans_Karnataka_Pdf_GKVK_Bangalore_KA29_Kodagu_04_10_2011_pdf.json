@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/GKVK,%20Bangalore/KA29-Kodagu%20%2004.10.2011.pdf",
+ "state": "Karnataka",
+ "district": "Kodagu",
+ "district_lgd": "541",
+ "plan_date": "2011-10-04",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Coffee",
+   "season": "Kharif",
+   "sowing_window_text": "June (Kharif) to August)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cardamom",
+   "season": "Kharif",
+   "sowing_window_text": "June to August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pepper",
+   "season": "Kharif",
+   "sowing_window_text": "June to August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Banana",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Arecanut",
+   "season": "Kharif",
+   "sowing_window_text": "May to June",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Banana",
+   "season": "Kharif",
+   "sowing_window_text": "August to September",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2441
+}

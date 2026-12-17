@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER1-Waynad-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Waynad",
+ "district_lgd": "567",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 19,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Ginger",
+   "season": "Kharif",
+   "sowing_window_text": "March/April to Jan/Feb",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Banana",
+   "season": "Kharif",
+   "sowing_window_text": "April/May to Dec/Jan",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "June/July to Dec/Jan",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ginger",
+   "season": "Rabi",
+   "sowing_window_text": "August/Sept to July/August",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    8,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "Jan/Feb to May/June",
+   "farming_situation": "",
+   "page": 7,
+   "window": [
+    1,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2216
+}

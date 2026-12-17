@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam3-Karimganj-5.6.2012.pdf",
+ "state": "Assam",
+ "district": "Karimganj",
+ "district_lgd": "293",
+ "plan_date": "2012-06-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 61,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Summer",
+   "sowing_window_text": "November-December",
+   "farming_situation": "rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rajmah",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2306
+}

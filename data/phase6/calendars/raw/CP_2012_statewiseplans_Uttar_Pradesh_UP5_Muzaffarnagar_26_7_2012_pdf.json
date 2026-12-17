@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Uttar%20Pradesh/UP5-Muzaffarnagar-26.7.2012.pdf",
+ "state": "Uttar Pradesh",
+ "district": "Muzaffarnagar",
+ "district_lgd": "172",
+ "plan_date": "2012-07-26",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov-Dec",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov-Dec",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "April - June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram/ Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram/ Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "March - April",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2171
+}

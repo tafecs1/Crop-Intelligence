@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP9-Khandawa-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "east nimar",
+ "district_lgd": "405",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 33,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3 rd week of June to 1st week of July 25-27MW",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "3 rd week of June to 2nd week of July 25-28MW",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "3 rd week of June to 2nd week of July 25-28MW",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "I st week of May to 1st week of July 19-27MW",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November to Last week of December 44-52MW",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 2nd week of November 41-46MW",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3197
+}

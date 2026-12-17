@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ22-Udaipur-9.3.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Udaipur",
+ "district_lgd": "117",
+ "plan_date": "2012-03-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June to 2nd week of July (onset of monsoon)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urd",
+   "season": "Kharif",
+   "sowing_window_text": "1st week to 3rd week of July (Onset of Monsoon)",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd to 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Urd",
+   "season": "Kharif",
+   "sowing_window_text": "2nd – 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct – 15 Nov.",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th Sept. - 15th Oct.",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st Oct – 15 Nov.",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week – 3rd week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1 Oct – 20 Oct.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15th Oct –30th oct .",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2626
+}

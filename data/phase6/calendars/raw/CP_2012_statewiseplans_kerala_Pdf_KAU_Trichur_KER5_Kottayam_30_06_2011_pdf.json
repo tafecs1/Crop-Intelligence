@@ -1,0 +1,223 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER5-Kottayam-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Kottayam",
+ "district_lgd": "560",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 25,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "May 15 th -June30th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Kharif",
+   "sowing_window_text": "15th April-May25",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Kharif",
+   "sowing_window_text": "February-April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Rabi",
+   "sowing_window_text": "September15th - November 15 th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Coconut",
+   "season": "Kharif",
+   "sowing_window_text": "April 1-April30",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    4,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Banana",
+   "season": "Kharif",
+   "sowing_window_text": "April15 –May 30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Banana",
+   "season": "Rabi",
+   "sowing_window_text": "November- December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "November10th -December20th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rubber",
+   "season": "Kharif",
+   "sowing_window_text": "June1st -July30th",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rubber",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rubber",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rubber",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Coconut",
+   "season": "Kharif",
+   "sowing_window_text": "May1-September31",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Coconut",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Coconut",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Banana",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Banana",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2889
+}

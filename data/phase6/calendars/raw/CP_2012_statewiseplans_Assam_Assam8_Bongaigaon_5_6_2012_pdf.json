@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam8-Bongaigaon-5.6.2012.pdf",
+ "state": "Assam",
+ "district": "Bongaigaon",
+ "district_lgd": "281",
+ "plan_date": "2012-06-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 55,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May- 4th week of September",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jute",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of March – 2nd week of May",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    3,
+    2,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of Feb to 2nd week of April",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Toria",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct- 2nd week of Nov",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov to 2nd week of Jan",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October to 30th November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "5th November to2nd week of December",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    4,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of February to 2nd week of March",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2626
+}

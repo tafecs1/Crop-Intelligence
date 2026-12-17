@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP7-Gwalior-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Gwalior",
+ "district_lgd": "407",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 32,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Paddy (transplanting)",
+   "season": "Kharif",
+   "sowing_window_text": "25 June-15July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: soybean",
+   "season": "Kharif",
+   "sowing_window_text": "25 June-15July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "01 July-20July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Paddy (transplanting)",
+   "season": "Kharif",
+   "sowing_window_text": "10July-10 Aug",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5: Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "05 Oct.-05 Nov",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "6: Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct.- 15 Nov.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15Nov.- 25 Dec.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "6: Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct.- 15 Nov.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3197
+}

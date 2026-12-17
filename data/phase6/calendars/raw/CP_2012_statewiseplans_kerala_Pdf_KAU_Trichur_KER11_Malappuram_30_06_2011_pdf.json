@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER11-Malappuram-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Malappuram",
+ "district_lgd": "562",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 28,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Second fortnight of May – Second fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "First fortnight of September",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "September - October",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "December - January",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2216
+}

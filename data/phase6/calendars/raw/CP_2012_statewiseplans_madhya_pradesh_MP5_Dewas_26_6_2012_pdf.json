@@ -1,0 +1,108 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP5-Dewas-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Dewas",
+ "district_lgd": "402",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 35,
+ "pages_sent": [
+  8,
+  9,
+  22,
+  23,
+  24,
+  25
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd Fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "2nd Fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3:Jowar",
+   "season": "Kharif",
+   "sowing_window_text": "2nd Fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5:Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Ist week of Oct.",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "I st week Nov.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5:Gram",
+   "season": "Rabi",
+   "sowing_window_text": "4 th Week of October",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3197
+}

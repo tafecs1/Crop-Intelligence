@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ18-Bhilwara-9.3.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Bhilwara",
+ "district_lgd": "92",
+ "plan_date": "2012-03-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 29,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd to 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week to 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Oct. to 2nd week of Nov.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 3rd week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5: Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "4th week of Sept. to 2nd week of Oct.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    4,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5: Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 3rd week of Oct",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2623
+}

@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/J&K%20(Pdf)/JK1-Anantnag-10.08.12.pdf",
+ "state": "Jammu & Kashmir",
+ "district": "Anantnag",
+ "district_lgd": "1",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 24,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of April to 4 th week of May",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    3,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of April to 2 nd week of May",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    3,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April to 4 th week of May",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May to 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oil Seeds",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October to 3 rd week of October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2048
+}

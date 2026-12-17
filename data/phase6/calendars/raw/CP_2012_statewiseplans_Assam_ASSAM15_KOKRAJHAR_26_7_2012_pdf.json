@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM15-KOKRAJHAR-26.7.2012.pdf",
+ "state": "Assam",
+ "district": "KOKRAJHAR",
+ "district_lgd": "294",
+ "plan_date": "2012-07-26",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 36,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June -July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jute",
+   "season": "Kharif",
+   "sowing_window_text": "Feb- March",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mesta",
+   "season": "Kharif",
+   "sowing_window_text": "Feb- March",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/ mustard Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Oct.- Nov.",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov-December",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov. Dec.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/ mustard Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Oct.- Nov.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2906
+}

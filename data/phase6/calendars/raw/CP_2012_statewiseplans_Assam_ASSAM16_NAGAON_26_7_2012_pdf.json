@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/ASSAM16-NAGAON-26.7.2012.pdf",
+ "state": "Assam",
+ "district": "NAGAON",
+ "district_lgd": "297",
+ "plan_date": "2012-07-26",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 54,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sali paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June - July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jute",
+   "season": "Kharif",
+   "sowing_window_text": "March- April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "October-November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "November- December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer rice (Early Ahu)",
+   "season": "Summer",
+   "sowing_window_text": "Dec- Feb",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2906
+}

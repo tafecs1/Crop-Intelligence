@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam9-Kamrup-5.6.2012.pdf",
+ "state": "Assam",
+ "district": "Kamrup",
+ "district_lgd": "291",
+ "plan_date": "2012-06-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 32,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Winter Rice",
+   "season": "Kharif",
+   "sowing_window_text": "15th June-15th July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulse",
+   "season": "Kharif",
+   "sowing_window_text": "Aug-Sept",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Rice",
+   "season": "Kharif",
+   "sowing_window_text": "15th Nov- 15th Dec",
+   "farming_situation": "irrigated (Summer)",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape seed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th Oct- 15th Nov.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Autumn Rice",
+   "season": "Rabi",
+   "sowing_window_text": "15th Dec – 15th Jan",
+   "farming_situation": "irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2626
+}

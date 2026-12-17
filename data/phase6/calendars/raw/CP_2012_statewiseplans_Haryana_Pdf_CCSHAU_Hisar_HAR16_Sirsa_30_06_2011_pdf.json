@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR16-Sirsa-30-06-2011.pdf",
+ "state": "Haryana",
+ "district": "Sirsa",
+ "district_lgd": "74",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 31,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "15 Apr – 7 July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    4,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "End of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "End of Oct – End of Nov",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "End of Sep",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    9,
+    4,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Mid Oct – 30 Oct",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Oct end – 15 Nov",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Sep end – 20 Oct",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Mid Nov – Mid Dec",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2434
+}

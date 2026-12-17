@@ -1,0 +1,188 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam7-Sonitpur-5.6.2012.pdf",
+ "state": "Assam",
+ "district": "Sonitpur",
+ "district_lgd": "301",
+ "plan_date": "2012-06-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum paddy",
+   "season": "Kharif",
+   "sowing_window_text": "May 4th week- Jun 1st week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "Aug 4th week- Sep 1st week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    8,
+    4,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "May 2nd week- Jun 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    2,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Aug 2nd week- Sep 1st week",
+   "season": "Kharif",
+   "sowing_window_text": "Aug 2nd week- Sep 1st week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    8,
+    2,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jhum paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Nov 3rd week (summer) Mar 2nd week- Apr 2nd week (autumn)",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "TRC/WRC Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Nov 4th week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Feb 2nd week- Mar 1st week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Nov 4th week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jhum paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Nov 3rd week (summer) Mar 2nd week- Apr 2nd week (autumn)",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "TRC/WRC Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Nov 4th week",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "Feb 2nd week- Mar 1st week",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week- Dec 1st week",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2626
+}

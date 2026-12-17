@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER7-Alapuzha-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Alapuzha",
+ "district_lgd": "554",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April- May to August-September",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Kharif",
+   "sowing_window_text": "April to January",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "May-June to September-October",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Coconut",
+   "season": "Kharif",
+   "sowing_window_text": "New planting –April-May",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "May-June to September-October",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    5,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "September- October to December-January",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tapioca",
+   "season": "Rabi",
+   "sowing_window_text": "December-January to March-April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "September to June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "October-November to January- February and December-January to March-April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Coconut",
+   "season": "Rabi",
+   "sowing_window_text": "December-January to March-April",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2566
+}

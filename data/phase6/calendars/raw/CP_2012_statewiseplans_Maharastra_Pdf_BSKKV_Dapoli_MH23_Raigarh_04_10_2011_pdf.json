@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH23-Raigarh%2004.10.2011.pdf",
+ "state": "Maharashtra",
+ "district": "raigad",
+ "district_lgd": "491",
+ "plan_date": "2011-10-04",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 47,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "25th May to 25th June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millets",
+   "season": "Kharif",
+   "sowing_window_text": "1st fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of December",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    3,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wal (Lablab bean)",
+   "season": "Rabi",
+   "sowing_window_text": "15th October to 15th November (Cowpea, Wal, Horse gram, Black gram, Green gram)",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2550
+}

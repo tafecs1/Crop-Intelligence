@@ -1,0 +1,135 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR15-Rohtak-30-06-2011.pdf",
+ "state": "Haryana",
+ "district": "Rohtak",
+ "district_lgd": "73",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 33,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "20th Mar - 10th Apr",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    3,
+    3,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "15th May - 30th June",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st -15th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Oct end – Nov end",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Sep end",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Oct end – 15th Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Sep end – 20th Oct",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "Onset of Rain",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "Onset of rain",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2434
+}

@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam1-Dhemaji-5.6.2012.pdf",
+ "state": "Assam",
+ "district": "Dhemaji",
+ "district_lgd": "284",
+ "plan_date": "2012-06-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 41,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June-July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram",
+   "season": "Kharif",
+   "sowing_window_text": "1st-15th Sept",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    3,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct-15 Nov",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds (Mustard/Toria)",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct-15 Nov",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Summer",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "March",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    3,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3142
+}

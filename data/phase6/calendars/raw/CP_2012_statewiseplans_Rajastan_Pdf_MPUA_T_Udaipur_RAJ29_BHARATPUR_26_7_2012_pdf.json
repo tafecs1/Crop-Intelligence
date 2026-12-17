@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ29-BHARATPUR-26.7.2012.pdf",
+ "state": "Rajasthan",
+ "district": "BHARATPUR",
+ "district_lgd": "91",
+ "plan_date": "2012-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 18,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June – 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November–30th November",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of September- 2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of November –3rd week of December.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November–4th week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct.- 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2425
+}

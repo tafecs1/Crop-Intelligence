@@ -1,0 +1,24 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ15-Jalore-9.3.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Jalore",
+ "district_lgd": "104",
+ "plan_date": "2012-03-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "image_read_tried": true,
+ "pdf_pages": 30,
+ "pages_sent": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 2718
+}

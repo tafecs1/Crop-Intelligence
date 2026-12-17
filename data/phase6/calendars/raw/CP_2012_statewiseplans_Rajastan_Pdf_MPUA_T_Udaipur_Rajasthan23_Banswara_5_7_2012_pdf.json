@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/Rajasthan23-Banswara-5.7.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Banswara",
+ "district_lgd": "88",
+ "plan_date": "2012-07-05",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June To 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "On set of monsoon up to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "on set of monsoon to 2nd week of July or transplanted - 3rd week of July To 4th week of July",
+   "farming_situation": "Upland",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd – 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd – 3rd week of June",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd - 3rd week of June (Nursery) Transplanting after 4 weeks",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st – 2nd week of Oct.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st – 2nd week of Oct.",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. to last week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct. to last week of Oct.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    2,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3197
+}

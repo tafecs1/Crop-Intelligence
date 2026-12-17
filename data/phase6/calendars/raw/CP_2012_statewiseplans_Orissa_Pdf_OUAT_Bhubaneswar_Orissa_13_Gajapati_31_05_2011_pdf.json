@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2013-%20Gajapati%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Gajapati",
+ "district_lgd": "353",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 46,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May-4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    5,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram / Greengram",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July-2nd week of August",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut/Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "*2nd week of June-2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June-4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Blackgram / Greengram",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November-3rd week of December",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of December-1st week of January",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ragi",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of October- 2nd week of November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut/Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November-4th week of December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2608
+}

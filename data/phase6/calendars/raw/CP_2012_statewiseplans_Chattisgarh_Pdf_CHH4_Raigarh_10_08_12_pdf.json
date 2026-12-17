@@ -1,0 +1,19 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH4-Raigarh-10.08.12-.pdf",
+ "state": "Chhattisgarh",
+ "district": "Raigarh",
+ "district_lgd": "386",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 31,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 2048
+}

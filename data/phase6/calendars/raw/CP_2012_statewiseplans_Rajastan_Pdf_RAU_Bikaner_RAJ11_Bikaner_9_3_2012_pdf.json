@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ11-Bikaner-9.3.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Bikaner",
+ "district_lgd": "93",
+ "plan_date": "2012-03-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "Bajra (1st July to 15th July)",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Moth",
+   "season": "Kharif",
+   "sowing_window_text": "Mothbean( 1st July-15th August)",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    8,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cluster bean",
+   "season": "Kharif",
+   "sowing_window_text": "Guar (1st July to 15th July)",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "15th June -30th June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "15th April-15th June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 5,
+   "window": [
+    4,
+    3,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "5th October -30th October",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15th October-15th November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th October-10th November",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "10th November -10th December",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2718
+}

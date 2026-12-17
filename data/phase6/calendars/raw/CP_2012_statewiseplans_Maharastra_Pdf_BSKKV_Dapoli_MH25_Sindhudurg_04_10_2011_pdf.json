@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/BSKKV,%20Dapoli/MH25-Sindhudurg%2004.10.2011.pdf",
+ "state": "Maharashtra",
+ "district": "Sindhudurg",
+ "district_lgd": "495",
+ "plan_date": "2011-10-04",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 49,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov- 2nd week of December.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June-4th week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Finger millet",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of December - 2nd week of January",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June - 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct - 2nd week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger (Karla)",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June- 3rd week of June",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger (Karla)",
+   "season": "Rabi",
+   "sowing_window_text": "(Cowpea, Wal, Horse gram, Sunflower) Green gram - February",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    2,
+    1,
+    2,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of December -2nd week of January",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    12,
+    2,
+    1,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2550
+}

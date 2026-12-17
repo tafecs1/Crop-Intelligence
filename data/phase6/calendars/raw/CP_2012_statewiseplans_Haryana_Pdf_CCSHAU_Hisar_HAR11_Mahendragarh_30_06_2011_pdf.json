@@ -1,0 +1,141 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Haryana%20(Pdf)/CCSHAU,%20Hisar/HAR11-Mahendragarh-30-06-2011.pdf",
+ "state": "Haryana",
+ "district": "Mahendragarh",
+ "district_lgd": "69",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 30,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1st July -15th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "15th April – 7th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    4,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "End of September",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    4,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "End of October – End of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "End of October – End of November",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "September end – 20 Oct",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    9,
+    1,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "End of October – End of November",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Mid November – Mid December",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "Onset of rain",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2440
+}

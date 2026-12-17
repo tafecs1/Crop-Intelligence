@@ -1,0 +1,216 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Chattisgarh%20(Pdf)/CHH3-KABIRDHAM-10.08.12.pdf",
+ "state": "Chhattisgarh",
+ "district": "KABIRDHAM",
+ "district_lgd": "382",
+ "plan_date": "2012-08-10",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "20 June -10 July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "18 June - 05 July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "18 June - 05 July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "20 June - 05 July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "25 June - 10 July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "10 June - 20 June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct - 05 Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct - 05 Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Lathyrus",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct - 05 Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed- mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct - 05 Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "20 Nov- 30 Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sugarcane",
+   "season": "Rabi",
+   "sowing_window_text": "05 Nov-25 Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "20 Nov-05 Dec",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed- mustard",
+   "season": "Rabi",
+   "sowing_window_text": "20 Nov- 30 Nov",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2048
+}

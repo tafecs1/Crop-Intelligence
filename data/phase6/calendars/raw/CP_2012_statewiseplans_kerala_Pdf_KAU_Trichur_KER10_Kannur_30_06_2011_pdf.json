@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER10-Kannur-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Kannur",
+ "district_lgd": "557",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 20,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st-Sept.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "Oct.- Jan.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Coconut",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st-Sept.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Arecanut",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st- Nov.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetable",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st-Sept.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetable",
+   "season": "Rabi",
+   "sowing_window_text": "Oct.- Jan.30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2216
+}

@@ -1,0 +1,244 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/RAU,%20Bikaner/RAJ10-Barmer-9.3.2012.pdf",
+ "state": "Rajasthan",
+ "district": "Barmer",
+ "district_lgd": "90",
+ "plan_date": "2012-03-09",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 21,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "1st July – 30th July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Moongbean",
+   "season": "Kharif",
+   "sowing_window_text": "1st July-21st July",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Clusterbean",
+   "season": "Kharif",
+   "sowing_window_text": "1st July- 7th Aug",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mothbean",
+   "season": "Kharif",
+   "sowing_window_text": "1st July- 7th Aug",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "1st July- 7th Aug",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearl millet",
+   "season": "Kharif",
+   "sowing_window_text": "15th June- 30th June",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Moongbean",
+   "season": "Kharif",
+   "sowing_window_text": "1st July -15th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Clusterbean",
+   "season": "Kharif",
+   "sowing_window_text": "15th July – 30th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mothbean",
+   "season": "Kharif",
+   "sowing_window_text": "15th July – 30th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "15th July – 30th July",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "30th Sept-15 Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    4,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum fodder",
+   "season": "Rabi",
+   "sowing_window_text": "15th Sept – 30 Sept",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    3,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Mustard 1st -15th Oct",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15th Nov – 7th Dec.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    3,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Isabgol",
+   "season": "Rabi",
+   "sowing_window_text": "Isabgol 1st - 31st Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    4,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cumin",
+   "season": "Rabi",
+   "sowing_window_text": "Cumin 7th - 21st Nov.",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2718
+}

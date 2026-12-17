@@ -1,0 +1,177 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP12-Morena-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Morena",
+ "district_lgd": "417",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 25,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "25th June to 10th July 26-28MW",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "11th July to 31st July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    2,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "1st July to 15th July 27-29MW",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "15th July to 31st July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    7,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "25th September to 15th October 39-42MW",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    9,
+    4,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th to 25th October 42-43MW",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15th to 31st October 42-22MW",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "10th to 20th November 45-47MW",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 15th October 40-42MW",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15th to 31st October 42-44MW",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Bajra",
+   "season": "Rabi",
+   "sowing_window_text": "28-31MW-",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "29-31MW-",
+   "farming_situation": "Rain fed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2410
+}

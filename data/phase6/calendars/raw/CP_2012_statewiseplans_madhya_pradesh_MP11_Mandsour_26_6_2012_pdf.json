@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/madhya%20pradesh/MP11-Mandsour-26.6.2012.pdf",
+ "state": "Madhya Pradesh",
+ "district": "Mandsour",
+ "district_lgd": "416",
+ "plan_date": "2012-06-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 27,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "_ Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "25 June- 7 July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    4,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "25-30 June",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "_ Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "25 June",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct. to 30 Oct.",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    3,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "30 Sep. to 30 Oct",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    9,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1 Nov. to 30 Nov.",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2211
+}

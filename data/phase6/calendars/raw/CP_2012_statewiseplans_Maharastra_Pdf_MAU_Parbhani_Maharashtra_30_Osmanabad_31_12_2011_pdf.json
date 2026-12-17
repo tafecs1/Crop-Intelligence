@@ -1,0 +1,216 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MAU,%20Parbhani/Maharashtra%2030-Osmanabad-%2031-12-2011.pdf",
+ "state": "Maharashtra",
+ "district": "Osmanabad",
+ "district_lgd": "488",
+ "plan_date": "2011-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 32,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "June 15 to July 15",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "June 15 to July 30",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "June 15 to July 30",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "June 15 to July 30",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "June 15 to July 15",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1 - 15 Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "15-30 Oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Safflower",
+   "season": "Rabi",
+   "sowing_window_text": "Sep 15 to Oct 15",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st to 20th Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct – 15 Nov",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 15 to Nov 15",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Safflower",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 15 to Nov 15",
+   "farming_situation": "Irrigated",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 15 to Nov 15",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1 to 15 oct",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2502
+}

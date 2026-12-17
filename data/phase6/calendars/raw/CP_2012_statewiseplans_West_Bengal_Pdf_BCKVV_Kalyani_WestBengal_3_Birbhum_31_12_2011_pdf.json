@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%203-Birbhum-31.12.2011.pdf",
+ "state": "West Bengal",
+ "district": "Birbhum",
+ "district_lgd": "307",
+ "plan_date": "2011-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 36,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st to 4th week",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "January 3rd to 4th week",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 2nd to 4th week",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov.1st to 2nd week",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Rabi",
+   "sowing_window_text": "Nov.1st to 3rd week",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "Nov. 2nd to 4th week",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 5,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2441
+}

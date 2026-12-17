@@ -1,0 +1,211 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Rajastan%20(Pdf)/MPUA&T,%20Udaipur/RAJ25-HANUMANGARH-26.7.2012.pdf",
+ "state": "Rajasthan",
+ "district": "HANUMANGARH",
+ "district_lgd": "101",
+ "plan_date": "2012-07-26",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 26,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "July 8-30",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mungbean",
+   "season": "Kharif",
+   "sowing_window_text": "July 8-20",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "May 1-20",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "D.cotton",
+   "season": "Kharif",
+   "sowing_window_text": "April 1-May 7",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Guar",
+   "season": "Kharif",
+   "sowing_window_text": "June 15-July 7",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mungbean",
+   "season": "Kharif",
+   "sowing_window_text": "July 1-15",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 25- July 7",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    4,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15-25 October",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Taramira",
+   "season": "Rabi",
+   "sowing_window_text": "15 Sept - 15 Oct",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "10-20 Nov.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "5-20 Oct.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "Oct. 20-Nov 15",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Barley",
+   "season": "Rabi",
+   "sowing_window_text": "Nov. 15-30",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Taramira",
+   "season": "Rabi",
+   "sowing_window_text": "--",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2425
+}

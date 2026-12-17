@@ -1,0 +1,76 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2017-South%2024%20parganas-31.12.2011.pdf",
+ "state": "West Bengal",
+ "district": "24 paraganas south",
+ "district_lgd": "304",
+ "plan_date": "2011-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 23,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Aman rice transplanted: July 4th week to Aug 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    4,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 2nd week of Dec to Jan 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 2nd week of Dec to Jan 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "Dec 2nd week of Dec to Jan 1st week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    12,
+    1,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2384
+}

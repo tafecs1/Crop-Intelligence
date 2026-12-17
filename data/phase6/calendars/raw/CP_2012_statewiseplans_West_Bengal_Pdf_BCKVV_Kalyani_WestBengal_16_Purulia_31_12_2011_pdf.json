@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/BCKVV,%20Kalyani/WestBengal%2016-Purulia-31.12.2011.pdf",
+ "state": "West Bengal",
+ "district": "Purulia",
+ "district_lgd": "321",
+ "plan_date": "2011-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 34,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "July 2nd week to Aug 1st week",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulse",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 2nd week to Nov 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Oilseeds",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 2nd week to Nov 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 2nd week to 4th week",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    11,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2384
+}

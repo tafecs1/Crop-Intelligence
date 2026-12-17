@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/West%20Bengal%20(Pdf)/UBKVV,%20Cooch%20Behar/WestBengal-10-Malda-31.12.2011.pdf",
+ "state": "West Bengal",
+ "district": "maldah",
+ "district_lgd": "316",
+ "plan_date": "2011-12-31",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 25,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st week to Aug 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "Aug 2nd - 4th week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week to Dec 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Oct 4th week to Nov 2nd week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    4,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Potato",
+   "season": "Rabi",
+   "sowing_window_text": "Nov 1st week to Dec 4th week",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    1,
+    12,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "Boro rice – Jan 3rd week to Feb 2nd week",
+   "farming_situation": "Pre-kharif",
+   "page": 6,
+   "window": [
+    1,
+    3,
+    2,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Jute",
+   "season": "Summer",
+   "sowing_window_text": "March 4th week to April 3rd week",
+   "farming_situation": "Pre-kharif",
+   "page": 6,
+   "window": [
+    3,
+    4,
+    4,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2502
+}

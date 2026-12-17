@@ -1,0 +1,195 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/kerala%20(Pdf)/KAU,%20Trichur/KER2-Kasaragod-30-06-2011.pdf",
+ "state": "kerala",
+ "district": "Kasaragod",
+ "district_lgd": "558",
+ "plan_date": "2011-06-30",
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-17",
+ "pdf_pages": 28,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd Fortnight of April to 1st fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    4,
+    3,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "1st Fortnight of June to 2nd Fortnight of June",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "2nd Fortnight of August 1st Fortnight of September",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    3,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "2nd Fortnight of October to 1st fortnight of November",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Rabi",
+   "sowing_window_text": "1st Fortnight of September to 2nd Fortnight of September",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    9,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "2nd fortnight of October to 1st Fortnight of November",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    10,
+    3,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "2nd Fortnight of December to 2nd Fortnight of January",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses",
+   "season": "Summer",
+   "sowing_window_text": "2nd Fortnight of December to 2nd Fortnight of January",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Summer",
+   "sowing_window_text": "2nd Fortnight of December to 2nd Fortnight of January",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    12,
+    3,
+    1,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Pulses",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  },
+  {
+   "crop": "Pulses",
+   "season": "Rabi",
+   "sowing_window_text": "",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2929
+}
