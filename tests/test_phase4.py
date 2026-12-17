@@ -21,7 +21,7 @@ def test_build_values_mom_yoy_and_blanks():
               '2026-10': frame('2026-10', {'00123': 0.50, '2': 0.30}),
               '2026-11': frame('2026-11', {'00123': 0.60, '2': None}, cov={'2': 'low (cloud)'})}
     df = T.build('NDVI', months, frames, MASTER, 'RUN-X', 30).set_index('Tehsil LGD Code')
-    assert len(df.columns) == 6 + 9 + 24 + 23 + 6 - 1      # minus the index column
+    assert len(df.columns) == 6 + 3 + 9 + 24 + 23 + 7 - 1  # ids + crop columns + summary + values + MoM + tail, minus index
     a = df.loc['00123']
     assert a['Latest Value'] == 0.6 and a['Latest MoM %'] == 20.0 and a['YoY % (latest month vs same month last year)'] == 50.0
     assert a['Valid Months (out of 24)'] == 3 and a['Nov-2026 MoM %'] == 20.0 and pd.isna(a['Sep-2026 Value'])

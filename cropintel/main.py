@@ -230,7 +230,7 @@ def tabs():
         raise SystemExit("⛔ no monthly index file yet – run step 'extract' first")
     frames = T.load(scale, months)
     if scale != config.SAMPLE_SCALE:
-        print(f'⚠️ no {config.SAMPLE_SCALE} m months yet – building from the {scale} m readings (shown in column "Scale (m)")')
+        print(f'⚠️ no {config.SAMPLE_SCALE} m months yet – building from the {scale} m readings (shown in column "Source / Resolution")')
     print(f'📅 measured months ({scale} m): {list(frames)} of {months[0]} … {months[-1]}')
     _, sh = connect.sheets(connect.sheet_id(config.SHEET_ID_RAW))
     run_id = 'RUN-' + dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime('%Y%m%d-%H%M%S')
@@ -297,41 +297,225 @@ def calendars():
     _read_calendars(int(os.environ.get('LIMIT', '').strip() or 150))
 
 
-def ideal(cal=None, m=None):
-    """Ideal_Crop_Window tab: every district × crop × season, never blank (own plan → nearest → state → India → reference)."""
+def _run_id(today):
+    return f"RUN-{today:%Y%m%d}-{os.environ.get('GITHUB_RUN_ID', 'local')}"
+
+
+def _build_ideal(cal, m, today):
     import pandas as pd
-    from . import calendars as K, window as W, sheet
-    m = m if m is not None else pd.read_csv(config.MASTER_CSV, dtype=str)
+    from . import calendars as K, window as W
     if cal is None:
         cal, _ = K.build(os.path.join(config.DATA_DIR, 'phase6'), m)
     mix = pd.read_csv(os.path.join(config.DATA_DIR, 'govstats', 'crop_mix_district.csv'), dtype={'district_lgd': str})
     obs_f = os.path.join(config.DATA_DIR, 'phase6', 'observed_sowing_district.csv')
-    obs = pd.read_csv(obs_f) if os.path.exists(obs_f) else None          # satellite sowing dates – optional
-    today = _ist_today()
-    run_id = f"RUN-{today:%Y%m%d}-{os.environ.get('GITHUB_RUN_ID', 'local')}"
-    df, rep = W.build(mix, cal, m, today, run_id, obs)
+    obs = pd.read_csv(obs_f) if os.path.exists(obs_f) else None          # satellite sowing dates – optional upgrade
+    df, rep = W.build(mix, cal, m, today, _run_id(today), obs)
     print('🪟 Ideal_Crop_Window:', rep)
     if rep['blank_cells']:
-        raise SystemExit(f"⛔ {rep['blank_cells']} blank cells – not written")
+        raise SystemExit(f"⛔ {rep['blank_cells']} blank cells in Ideal_Crop_Window – not written")
+    return df, mix
+
+
+def ideal(cal=None, m=None):
+    """Ideal_Crop_Window tab only: every district × crop × season, never blank."""
+    import pandas as pd
+    from . import sheet
+    m = m if m is not None else pd.read_csv(config.MASTER_CSV, dtype=str)
+    df, _ = _build_ideal(cal, m, _ist_today())
     _, sh = connect.sheets(connect.sheet_id(config.SHEET_ID_RAW))
     n = sheet.write_tab(sh, 'Ideal_Crop_Window', df, freeze_cols=6)
     print(f'✅ Ideal_Crop_Window written: {len(df):,} rows × {len(df.columns)} columns ({n:,} cells)')
 
 
+def _collect_satellite(quiet=False):
+    """Save any finished satellite months (base 100 m and 30 m) as CSV. Starts nothing; uses almost no Earth Engine compute."""
+    if not os.environ.get('EE_KEY_JSON'):
+        return []
+    try:
+        ee, X, m, n = _setup()
+        ops = X.operations(ee)
+        got = []
+        for scale in (X.BASE_SCALE, config.SAMPLE_SCALE):
+            for ym in X.month_list(X.latest_full_month(), config.HISTORY_MONTHS):
+                c, eecu, _ = X.month_state(ops, ym, n, scale)
+                if set(c) == {'COMPLETED'} and not os.path.exists(X.csv_path(ym, scale)):
+                    df = X.collect(ee, ym, m, n, scale)
+                    got.append((ym, scale))
+                    print(f'🛰️ saved {ym} at {scale} m:', X.summary(df), f'| {eecu:.2f} EECU-h')
+        return got
+    except BaseException as e:
+        if not quiet:
+            print(f'⚠️ satellite collection skipped: {type(e).__name__}: {str(e)[:200]}')
+        return []
+
+
+def _nasa(m, today, months, minutes):
+    """NASA MODIS/VIIRS: fetch what is new (within the time budget), then build the inputs for the tabs. Never fails the run."""
+    import datetime as dt, requests
+    from . import nasa as N
+    if minutes >= 5:
+        try:
+            rep = N.refresh(requests.get, m, today, minutes=minutes,
+                            workers=int(os.environ.get('NASA_WORKERS', '').strip() or 4))
+            print('🛰️ NASA MODIS/VIIRS:', rep)
+        except BaseException as e:
+            print(f'⚠️ NASA refresh skipped: {type(e).__name__}: {str(e)[:200]}')
+    else:
+        print('⏭️ NASA refresh skipped – no time left in this run (cached readings still used)')
+    st = N.load_state()
+    vi, wa = st.get('vi_product'), st.get('water_product')
+    out = {'tabs': [], 'vi': {}, 'water': {}, 'monthly': {}}
+    try:
+        for p in dict.fromkeys([x for x in (vi, wa) if x]):
+            fr = N.monthly(p, months)
+            if fr:
+                out['tabs'].append((N.PRODUCTS[p]['label'], fr))
+        if vi:
+            out['vi'] = N.latest(vi)
+            for ym, f in N.monthly(vi, months).items():
+                lab = dt.date(int(ym[:4]), int(ym[5:]), 1).strftime('%b-%y')
+                for r in f[f.NDVI_median.notna()].itertuples():
+                    out['monthly'].setdefault(str(r.tehsil_lgd), []).append(f'{r.NDVI_median:.2f} ({lab})')
+        if wa:
+            out['water'] = N.latest(wa)
+        print(f"🛰️ NASA readings: {len(out['vi']):,} tehsils with NDVI/EVI ({vi}), {len(out['water']):,} with NDWI/NDMI ({wa}); "
+              f"history progress {N.progress()}")
+    except BaseException as e:
+        print(f'⚠️ NASA readings not used this run: {type(e).__name__}: {str(e)[:200]}')
+    return out
+
+
+def nasa():
+    """Manual: NASA MODIS/VIIRS refresh only (no Sheet write) – up to NASA_MINUTES (default 240) minutes."""
+    import pandas as pd
+    from . import extract as X
+    m = pd.read_csv(config.MASTER_CSV, dtype=str)
+    m[['lat', 'lon']] = m[['lat', 'lon']].astype(float)
+    today = _ist_today()
+    _nasa(m, today, X.month_list(X.latest_full_month(today), config.HISTORY_MONTHS),
+          int(os.environ.get('NASA_MINUTES', '').strip() or 240))
+
+
 def auto():
-    """Daily automatic run (no Earth Engine needed): read more plans if any are left, rebuild and write Ideal_Crop_Window.
-    A Gemini problem never stops the tab from being refreshed from what is already read."""
+    """DAILY automatic run – intelligence first, no Earth Engine compute needed:
+    1 read more contingency plans (Gemini, skipped when all are read)   2 Ideal_Crop_Window
+    3 weather (Open-Meteo, 1/7 of the grid per day)                     4 save any satellite months the weekly run finished
+    5 NASA MODIS/VIIRS readings (no quota; time-boxed)                  6 Crop_Intelligence_Current
+    7 the six index tabs with the crop columns                          8 Ideal_Crop_Window
+    Every tab is rebuilt from what is available; a failing source never stops the others."""
+    import time
+    import pandas as pd, requests
+    t0 = time.time()
+    from . import current as CUR, extract as X, sheet, tabs as T, weather as Wx, __version__
     cal = m = None
     try:
         cal, m = _read_calendars(int(os.environ.get('LIMIT', '').strip() or 150))
-    except BaseException as e:                         # quota / network / key – keep going with the cached plans
+    except BaseException as e:
         print(f'⚠️ calendar reading skipped this run: {type(e).__name__}: {str(e)[:200]}')
-    ideal(cal, m)
+    m = m if m is not None else pd.read_csv(config.MASTER_CSV, dtype=str)
+    today = _ist_today()
+    run_id = _run_id(today)
+    ideal_df, mix = _build_ideal(cal, m, today)
+    try:
+        wcache = Wx.refresh(requests.get, m, today)
+    except BaseException as e:
+        print(f'⚠️ weather refresh skipped: {type(e).__name__}: {str(e)[:200]}')
+        wcache = pd.read_csv(Wx.path(), dtype={'cell': str}) if os.path.exists(Wx.path()) else pd.DataFrame()
+    _collect_satellite()
+    months = X.month_list(X.latest_full_month(today), config.HISTORY_MONTHS)
+    frames = T.load_best(months)
+    left = 270 - (time.time() - t0) / 60 - 30           # job limit 300 min; keep 30 min for building and writing the Sheet
+    mm = m.assign(lat=m.lat.astype(float), lon=m.lon.astype(float))
+    nz = _nasa(mm, today, months, int(min(left, int(os.environ.get('NASA_MINUTES', '').strip() or 180))))
+    cl_path = os.path.join(config.DATA_DIR, 'cropland_area.csv')
+    npts_path = os.path.join(config.DATA_DIR, 'points_per_tehsil.csv')
+    cur_df, rep = CUR.build(ideal_df, mix, m, today, run_id, __version__, weather=Wx.for_tehsils(m, wcache), frames=frames,
+                            cropland=pd.read_csv(cl_path, dtype={'tehsil_lgd': str}) if os.path.exists(cl_path) else None,
+                            npts=pd.read_csv(npts_path, dtype={'tehsil_lgd': str}) if os.path.exists(npts_path) else None,
+                            nasa=nz)
+    print('🌾 Crop_Intelligence_Current:', rep)
+    if rep['blank_cells']:
+        raise SystemExit(f"⛔ {rep['blank_cells']} blank cells in Crop_Intelligence_Current – not written")
+    crops = CUR.dominant(cur_df)
+    _, sh = connect.sheets(connect.sheet_id(config.SHEET_ID_RAW))
+    n = sheet.write_tab(sh, 'Crop_Intelligence_Current', cur_df, freeze_cols=8)
+    print(f'✅ Crop_Intelligence_Current: {len(cur_df):,} rows × {len(cur_df.columns)} columns ({n:,} cells)')
+    for idx, name in T.TAB_OF.items():
+        df = T.build(idx, months, frames, m, run_id, crops=crops, nasa=nz['tabs'])
+        n = sheet.write_tab(sh, name, df, freeze_cols=9)
+        print(f'✅ {name}: {len(df):,} tehsils | with a latest value: {int(df["Latest Value"].notna().sum()):,} | '
+              f'{df["Month Sources"].iloc[0]}')
+    n = sheet.write_tab(sh, 'Ideal_Crop_Window', ideal_df, freeze_cols=6)
+    print(f'✅ Ideal_Crop_Window: {len(ideal_df):,} rows | 🧾 {run_id}')
+
+
+def satellite():
+    """WEEKLY satellite run (low cost, optional): save finished months, then start the next months that fit the free quota –
+    missing months at the 100 m baseline first (newest first), then 30 m upgrades. Never waits; the daily run picks results up.
+    Earth Engine trouble (restricted mode, quota) is logged and the run ends cleanly."""
+    try:
+        ee, X, m, n = _setup()
+    except BaseException as e:
+        print(f'⚠️ Earth Engine not reachable – nothing started: {type(e).__name__}: {str(e)[:200]}')
+        return
+    _collect_satellite()
+    ops = X.operations(ee)
+    months = X.month_list(X.latest_full_month(), config.HISTORY_MONTHS)
+    have = lambda ym, s: os.path.exists(X.csv_path(ym, s))
+
+    def state(ym, s):
+        c = X.month_state(ops, ym, n, s)[0]
+        return 'busy' if any(k in c for k in ('READY', 'RUNNING', 'CANCELLING')) else 'done' if set(c) == {'COMPLETED'} else 'todo'
+    cost = {}
+    for s in (X.BASE_SCALE, config.SAMPLE_SCALE):
+        measured = [X.month_state(ops, ym, n, s)[1] for ym in months]
+        measured = [e for e in measured if e > 0]
+        cost[s] = max(measured) if measured else None
+    used = X.used_this_month(ops)
+    take = X.plan_week(months, have, state, cost, used)
+    print(f'🛰️ cost per month (EECU-h): {cost} | used this calendar month: {used:.1f} of 120 | starting: {take}')
+    for ym, s in take:
+        try:
+            X.submit(ee, ym, n, s)
+        except BaseException as e:
+            print(f'⚠️ {ym} {s} m not started: {type(e).__name__}: {str(e)[:200]}')
+            break
+    base_have = sum(have(ym, X.BASE_SCALE) or have(ym, config.SAMPLE_SCALE) for ym in months)
+    fine_have = sum(have(ym, config.SAMPLE_SCALE) for ym in months)
+    print(f'📅 months with values: {base_have}/{len(months)} | at 30 m: {fine_have}/{len(months)}')
+
+
+def probe():
+    """v5.7.1: can GitHub reach NASA MODIS/VIIRS, ISRO VEDAS and AIKosh; speed and limits. No Sheet, EE or Gemini use."""
+    import requests
+    from . import nasa_probe as NP
+    rep = NP.run(requests.get, os.path.join(config.DATA_DIR, 'probe'))
+    o = rep['ornl']
+    pr = o['products']
+    print(f"🛰️ NASA ORNL service: status {pr.get('status')}, {pr.get('n_products')} products; ours available: {pr.get('available')}")
+    for prod in NP.CANDIDATES:
+        i = o.get(prod)
+        if not i:
+            continue
+        d, sa, sb = i['dates'], i.get('subset_all_bands', {}), i.get('subset_one_band', {})
+        print(f"   {prod} ({i['about']}): dates {d.get('n_dates')} [{d.get('first')} → {d.get('last')}] | "
+              f"bands {len(i['bands'].get('bands', []))} | subset all-bands: status {sa.get('status')}, "
+              f"{len(sa.get('bands_returned', []))} bands, {sa.get('pixels_per_record')} px, {sa.get('secs')} s | "
+              f"one band: status {sb.get('status')}, {sb.get('secs')} s")
+    for k in ('speed_sequential', 'speed_parallel_4'):
+        if k in o:
+            print(f'⏱️ {k}: {o[k]}')
+    if 'estimate' in o:
+        print(f"📐 history estimate: {o['estimate']}")
+    for name in ('vedas', 'aikosh'):
+        for r in rep[name]:
+            print(f'🇮🇳 {name}: {r}')
+    print('💾 saved data/probe/report.json')
 
 
 STEPS = {'check': check, 'stats': stats, 'master': master, 'points': points, 'points-status': points_status,
          'extract': extract, 'extract-status': extract_status, 'backfill': backfill, 'cancel': cancel, 'tabs': tabs, 'cropland': cropland, 'sources-probe': sources_probe,
-         'calendars': calendars, 'ideal': ideal, 'auto': auto}
+         'calendars': calendars, 'ideal': ideal, 'auto': auto, 'satellite': satellite, 'probe': probe, 'nasa': nasa}
 
 
 def main(argv=None):

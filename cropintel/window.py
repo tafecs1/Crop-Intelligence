@@ -45,13 +45,21 @@ def _iso(d):
     return d.isoformat()
 
 
+LATE = r'\blate|delayed|contingen|very late|staggered'
+MIN_STATE_PLANS = 3        # a state median needs at least this many district plans with the crop
+
+
 def own_windows(cal):
-    """Own-plan calendar rows → one window per district × crop × season (union of farming situations)."""
+    """Own-plan calendar rows → one window per district × crop × season: union of the normal / timely farming situations
+    (irrigated, rainfed, upland …); 'late sown' rows are kept as a note, not stretched into the ideal window."""
     if not len(cal):
         return pd.DataFrame(columns=['district_lgd', 'crop', 'season', 's', 'e', 'text', 'situation', 'url', 'plan_date', 'page', 'flags'])
     rows = []
     for (d, c, se), g in cal.groupby(['district_lgd', 'crop', 'season']):
-        oo = [offsets(r.sowing_start_month, r.sowing_start_week, r.sowing_end_month, r.sowing_end_week, se) for r in g.itertuples()]
+        late = g.farming_situation.fillna('').str.contains(LATE, case=False) | g.sowing_window_text.fillna('').str.contains(LATE, case=False)
+        main = g[~late] if (~late).any() else g          # the normal / timely window; late-sowing rows only noted
+        oo = [offsets(r.sowing_start_month, r.sowing_start_week, r.sowing_end_month, r.sowing_end_week, se) for r in main.itertuples()]
+        late_txt = ' | '.join(dict.fromkeys(g[late].sowing_window_text.astype(str))) if late.any() and (~late).any() else ''
         sits = sorted({str(x).strip() for x in g.farming_situation.fillna('') if str(x).strip()})
         rows.append({'district_lgd': str(d), 'crop': c, 'season': se, 's': min(o[0] for o in oo), 'e': max(o[1] for o in oo),
                      'text': ' | '.join(dict.fromkeys(f"{t}" + (f' ({fs})' if str(fs).strip() and str(fs) != 'nan' else '')
@@ -59,7 +67,8 @@ def own_windows(cal):
                      'situation': ', '.join(sits) or 'As stated in plan (single situation)',
                      'url': g.source_url.iloc[0], 'plan_date': g.plan_date.iloc[0], 'page': g.pdf_page.dropna().iloc[0]
                      if g.pdf_page.notna().any() else None, 'plan_district': g.plan_district.iloc[0] if 'plan_district' in g else '',
-                     'flags': '; '.join(sorted({f for f in g['flags'].fillna('') if f}))})
+                     'flags': '; '.join(sorted({f for f in g['flags'].fillna('') if f} |
+                                               ({f'late-sowing window in plan (not used as ideal): {late_txt}'} if late_txt else set())))})
     return pd.DataFrame(rows)
 
 
@@ -95,10 +104,11 @@ def resolve(dist, crop, season, own, near, state_of, st_med, in_med):
                 text=f'Reference window (no plan in India lists {crop} – {season})', situation='All situations (reference)', flags='')
 
 
-def _medians(ow, key_fn):
+def _medians(ow, key_fn, min_n=1):
     out = {}
     for k, g in ow.groupby(key_fn):
-        out[k] = (int(np.median(g.s)), int(max(np.median(g.e), np.median(g.s))), len(g))
+        if len(g) >= min_n:
+            out[k] = (int(np.median(g.s)), int(max(np.median(g.e), np.median(g.s))), len(g))
     return out
 
 
@@ -120,7 +130,7 @@ def build(mix, cal, master, today, run_id, observed=None):
     md = master.drop_duplicates('district_lgd').assign(district_lgd=lambda x: x.district_lgd.astype(str))
     state_of = dict(zip(md.district_lgd, md.state))
     ow = ow.assign(state=ow.district_lgd.map(state_of))
-    st_med, in_med = _medians(ow, ['state', 'crop', 'season']), _medians(ow, ['crop', 'season'])
+    st_med, in_med = _medians(ow, ['state', 'crop', 'season'], MIN_STATE_PLANS), _medians(ow, ['crop', 'season'])
     cent = K.centroids(master).assign(district_lgd=lambda x: x.district_lgd.astype(str)).set_index('district_lgd')
     have = set(ow.district_lgd)
     near = {}

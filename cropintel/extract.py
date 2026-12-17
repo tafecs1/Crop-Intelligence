@@ -12,7 +12,8 @@ import calendar, datetime as dt, os
 import pandas as pd
 from . import config, points as P
 
-INDICES = ['NDVI', 'EVI', 'NDWI', 'NDRE', 'SAVI', 'BSI']
+INDICES = ['NDVI', 'EVI', 'NDWI', 'NDRE', 'SAVI', 'BSI', 'NDMI']
+BASE_SCALE = 100             # m – weekly low-cost baseline (≈ 1/11 of the 30 m pixels); 30 m replaces it month by month
 STATS = ['median', 'p25', 'p75']
 CS_THRESHOLD = 0.60          # Cloud Score+ cs_cdf: keep pixels at least this clear
 MIN_CLEAR_SHARE = 0.20       # below this share of clear points a tehsil-month is marked low coverage
@@ -89,13 +90,14 @@ def composite(ee, ym):
         N.subtract(RE).divide(N.add(RE)).rename('NDRE'),
         N.subtract(R).multiply(1.5).divide(N.add(R).add(0.5)).rename('SAVI'),
         S.add(R).subtract(N.add(B)).divide(S.add(R).add(N).add(B)).rename('BSI'),
+        N.subtract(S).divide(N.add(S)).rename('NDMI'),
         N.subtract(R).divide(N.add(R)).gt(config.GREEN_NDVI).rename('GREEN')]).toFloat()   # 1 = actively green this month
 
 
-def batch_table(ee, img, k):
+def batch_table(ee, img, k, scale=None):
     """Per-tehsil summary for one point batch: {idx}_{stat} for 6 indices × 3 stats, plus n_clear."""
     pts = ee.FeatureCollection(P.asset_id(k))
-    samples = img.sampleRegions(collection=pts, properties=['tehsil_lgd'], scale=config.SAMPLE_SCALE, tileScale=4,
+    samples = img.sampleRegions(collection=pts, properties=['tehsil_lgd'], scale=scale or config.SAMPLE_SCALE, tileScale=4,
                                 geometries=False)
     bands = INDICES + ['GREEN']
     red = (ee.Reducer.median().combine(ee.Reducer.percentile([25, 75]), sharedInputs=True)
@@ -114,20 +116,21 @@ def batch_table(ee, img, k):
     return ee.FeatureCollection(groups.map(to_feature))
 
 
-def submit(ee, ym, n_batches):
+def submit(ee, ym, n_batches, scale=None):
     """Start one export per point batch whose index asset for this month does not exist yet."""
     have = P.existing_assets(ee)
     ops = operations(ee)
     img, started = composite(ee, ym), []
     for k in range(n_batches):
-        aid = asset_id(ym, k)
-        busy = (ops.get(task_name(ym, k)) or {}).get('state') in ('READY', 'RUNNING', 'CANCELLING')
+        aid = asset_id(ym, k, scale)
+        busy = (ops.get(task_name(ym, k, scale)) or {}).get('state') in ('READY', 'RUNNING', 'CANCELLING')
         if aid.split('/assets/')[-1] in have or busy:       # done, or already queued – never start a duplicate
             continue
-        task = ee.batch.Export.table.toAsset(collection=batch_table(ee, img, k), description=task_name(ym, k), assetId=aid)
+        task = ee.batch.Export.table.toAsset(collection=batch_table(ee, img, k, scale), description=task_name(ym, k, scale),
+                                             assetId=aid)
         task.start()
         started.append(k)
-    print(f'🚀 {ym}: {len(started)} export tasks started ({n_batches - len(started)} batches already done)')
+    print(f'🚀 {ym} at {scale or config.SAMPLE_SCALE} m: {len(started)} export tasks started ({n_batches - len(started)} already done or queued)')
     return started
 
 
@@ -145,14 +148,14 @@ def operations(ee, prefix=TASK_PREFIX):
     return out
 
 
-def month_state(ops, ym, n_batches):
-    mine = [ops.get(task_name(ym, k)) for k in range(n_batches)]
+def month_state(ops, ym, n_batches, scale=None):
+    mine = [ops.get(task_name(ym, k, scale)) for k in range(n_batches)]
     counts = {}
     for t in mine:
         s = t['state'] if t else 'NOT_STARTED'
         counts[s] = counts.get(s, 0) + 1
     eecu_h = sum(t['eecu_s'] for t in mine if t) / 3600
-    failed = [(task_name(ym, k), t['error']) for k, t in enumerate(mine) if t and t['state'] in ('FAILED', 'CANCELLED')]
+    failed = [(task_name(ym, k, scale), t['error']) for k, t in enumerate(mine) if t and t['state'] in ('FAILED', 'CANCELLED')]
     return counts, eecu_h, failed
 
 
@@ -176,7 +179,7 @@ def points_per_tehsil(ee, master, n_batches):
     return df
 
 
-def tidy(rows, npts, ym):
+def tidy(rows, npts, ym, scale=None):
     """Raw per-tehsil rows (all batches) → one row per tehsil in the master, with coverage flags."""
     raw = pd.DataFrame(rows)
     if raw.empty:
@@ -193,18 +196,18 @@ def tidy(rows, npts, ym):
     for c in cols:
         df[c] = pd.to_numeric(df.get(c), errors='coerce').round(4)
     df.loc[df.coverage != 'ok', cols] = None                  # never publish a value from too few clear points
-    df['scale_m'] = config.SAMPLE_SCALE
+    df['scale_m'] = scale or config.SAMPLE_SCALE
     return df[['tehsil_lgd', 'month', 'n_points', 'n_clear', 'clear_share', 'coverage'] + cols + ['scale_m']]
 
 
-def collect(ee, ym, master, n_batches):
+def collect(ee, ym, master, n_batches, scale=None):
     rows = []
     for k in range(n_batches):
-        fc = ee.FeatureCollection(asset_id(ym, k)).getInfo()
+        fc = ee.FeatureCollection(asset_id(ym, k, scale)).getInfo()
         rows += [f['properties'] for f in fc['features']]
-    df = tidy(rows, points_per_tehsil(ee, master, n_batches), ym)
-    os.makedirs(os.path.dirname(csv_path(ym)), exist_ok=True)
-    df.to_csv(csv_path(ym), index=False)
+    df = tidy(rows, points_per_tehsil(ee, master, n_batches), ym, scale)
+    os.makedirs(os.path.dirname(csv_path(ym, scale)), exist_ok=True)
+    df.to_csv(csv_path(ym, scale), index=False)
     return df
 
 
@@ -224,6 +227,32 @@ def gate(eecu_month_h, quota_h=150, share=0.8):
     per_month = int(limit // eecu_month_h) if eecu_month_h > 0 else 0
     return {'eecu_h_per_month_of_data': round(eecu_month_h, 2), 'limit_h': limit, 'pass': fits,
             'share_of_quota': f'{eecu_month_h / quota_h:.0%}', 'backfill_months_per_calendar_month': per_month}
+
+
+def plan_week(months, have, state, cost, used_h, quota_h=150, share=0.8, max_months=6, base=BASE_SCALE, fine=None):
+    """Weekly satellite plan → [(month, scale)] to start, cheapest-first so the Sheet is complete before it is refined:
+    1 missing months at the low-cost base scale (newest first); 2 once every month has a value, months still without a 30 m
+    reading (newest first).
+    have(ym, scale) → csv exists; state(ym, scale) → 'done' | 'busy' | 'todo'; cost: {scale: measured EECU-h per month or None}.
+    A scale whose cost is not measured yet gets exactly one month, so its cost is measured before more are started."""
+    fine = fine or config.SAMPLE_SCALE
+    budget = quota_h * share - used_h
+    guess = {base: 6.0, fine: 25.0}                  # used only to decide whether one measuring month fits
+    take = []
+    missing_base = [m for m in reversed(months) if not have(m, base) and not have(m, fine)]
+    for scale, ms in ((base, missing_base), (fine, [] if missing_base else [m for m in reversed(months) if not have(m, fine)])):
+        unit = cost.get(scale)
+        for ym in ms:
+            if len(take) >= max_months or state(ym, scale) != 'todo' or any(ym == t[0] for t in take):
+                continue
+            c = unit if unit else guess[scale]
+            if c > budget:
+                break
+            take.append((ym, scale))
+            budget -= c
+            if not unit:                              # measure first
+                break
+    return take
 
 
 def cancel(ee):
