@@ -1,9 +1,14 @@
 name: CropIntel v5
 
-# All runs are ALL INDIA. 'auto' runs every day by itself (plans → Ideal_Crop_Window → Sheet); other steps are manual.
+# All runs are ALL INDIA. Two automatic runs, nothing to click:
+#   daily  03:17 IST  step 'auto'      – intelligence: plans, calendars, weather, NASA MODIS/VIIRS indices (no quota),
+#                                       all 8 tabs written to the Sheet
+#   weekly Sun 02:13 IST step 'satellite' – low-cost satellite months (100 m baseline, then 30 m upgrades); results enter the Sheet
+#                                     with the next daily run. Other steps are manual.
 on:
   schedule:
-    - cron: '47 21 * * *'       # every day 03:17 IST – automatic run (step auto)
+    - cron: '47 21 * * *'       # every day 03:17 IST – step auto
+    - cron: '43 20 * * 6'       # every Sunday 02:13 IST – step satellite
   workflow_dispatch:
     inputs:
       step:
@@ -11,7 +16,7 @@ on:
         required: true
         default: 'auto'
         type: choice
-        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland, sources-probe, calendars, ideal, auto]
+        options: [check, stats, master, points, points-status, extract, extract-status, backfill, cancel, tabs, cropland, sources-probe, calendars, ideal, auto, satellite, probe, nasa]
       month:
         description: 'Month for extract (YYYY-MM, blank = latest finished month)'
         required: false
@@ -61,11 +66,11 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m cropintel.main ${{ github.event.inputs.step || 'auto' }}
+      - run: python -m cropintel.main ${{ github.event.schedule == '43 20 * * 6' && 'satellite' || github.event.inputs.step || 'auto' }}
       - name: Save results in the repo (data/ only)
         if: always()
         run: |
           git config user.name 'cropintel-bot'
           git config user.email 'cropintel-bot@users.noreply.github.com'
           git add data
-          git diff --cached --quiet && echo 'no data change' || { git commit -m "CropIntel ${{ github.event.inputs.step || 'auto' }} $(date -u +%F)"; git pull --rebase -q; git push; }
+          git diff --cached --quiet && echo 'no data change' || { git commit -m "CropIntel ${{ github.event.schedule == '43 20 * * 6' && 'satellite' || github.event.inputs.step || 'auto' }} $(date -u +%F)"; git pull --rebase -q; git push; }
