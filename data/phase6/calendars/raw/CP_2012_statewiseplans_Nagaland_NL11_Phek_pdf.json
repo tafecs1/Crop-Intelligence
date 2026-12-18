@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Nagaland/NL11-Phek.pdf",
+ "state": "Nagaland",
+ "district": "Phek",
+ "district_lgd": "248",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 20,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum paddy",
+   "season": "Kharif",
+   "sowing_window_text": "April-May.",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "TRC/WRC Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "May-July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    5,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April-Aug.",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Turmeric & Ginger",
+   "season": "Kharif",
+   "sowing_window_text": "April – May & July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    4,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pea",
+   "season": "Rabi",
+   "sowing_window_text": "Oct-Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 1987
+}

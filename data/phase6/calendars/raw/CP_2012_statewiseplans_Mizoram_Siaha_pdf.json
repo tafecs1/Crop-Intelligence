@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Siaha.pdf",
+ "state": "Mizoram",
+ "district": "saiha",
+ "district_lgd": "267",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 32,
+ "pages_sent": [
+  10,
+  11
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "3rd wk Jun – 2nd wk Jul",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd wk Jun – 1st wk Jul",
+   "farming_situation": "Irrigated",
+   "page": 10,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Rabi",
+   "sowing_window_text": "2nd wk Sep. – 2nd wk Oct",
+   "farming_situation": "Irrigated",
+   "page": 10,
+   "window": [
+    9,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st wk Apr – 1st wk May",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    4,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "1stwkjul – 2ndwk Aug",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Rabi",
+   "sowing_window_text": "1st wk Oct – 4th wk Oct",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "2nd wk May – 1st wk Jun",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    5,
+    2,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Rabi",
+   "sowing_window_text": "1st wk Oct – 4th wk Oct",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cowpea",
+   "season": "Kharif",
+   "sowing_window_text": "1st wk Jul – 2nd wk Aug",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cowpea",
+   "season": "Rabi",
+   "sowing_window_text": "1st wk Oct – 4th wk Oct",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    10,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2152
+}

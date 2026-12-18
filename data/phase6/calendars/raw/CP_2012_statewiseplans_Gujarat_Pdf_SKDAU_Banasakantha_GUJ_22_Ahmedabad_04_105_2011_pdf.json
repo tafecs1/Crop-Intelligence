@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/SKDAU,Banasakantha/GUJ%2022-Ahmedabad%20%2004.105.2011.pdf",
+ "state": "Gujarat",
+ "district": "ahmadabad",
+ "district_lgd": "438",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 32,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of Jun- 1st week of Aug",
+   "farming_situation": "rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearlmillet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June- 2nd week of July",
+   "farming_situation": "rainfed",
+   "page": 7,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July- 1st week of Aug",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    7,
+    1,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May- 4th week of June",
+   "farming_situation": "irrigated",
+   "page": 7,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct- 2nd week of Nov",
+   "farming_situation": "rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Oct- 2nd week of Nov",
+   "farming_situation": "rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Nov- 1st week of Dec",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    3,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 1987
+}

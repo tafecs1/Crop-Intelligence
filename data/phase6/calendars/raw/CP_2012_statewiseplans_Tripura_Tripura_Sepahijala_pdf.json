@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_Sepahijala.pdf",
+ "state": "Tripura",
+ "district": "Sepahijala",
+ "district_lgd": "653",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 36,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "April 2nd week to May 4th week",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    2,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st to June 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    6,
+    1,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of May to 1st week of June",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    5,
+    2,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April to 2nd week of April",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    4,
+    1,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape and Mustard",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of November",
+   "farming_situation": "Rainfed",
+   "page": 10,
+   "window": [
+    11,
+    1,
+    11,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "Mid October to mid December",
+   "farming_situation": "Irrigated",
+   "page": 10,
+   "window": [
+    10,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th September to 15th October",
+   "farming_situation": "Irrigated",
+   "page": 10,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2421
+}

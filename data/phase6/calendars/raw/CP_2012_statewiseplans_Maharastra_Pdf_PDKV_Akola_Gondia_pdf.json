@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Gondia.pdf",
+ "state": "Maharashtra",
+ "district": "Gondia",
+ "district_lgd": "476",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 25,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "July 1st –July 4th",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "June 3rd to July 2nd",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 4th –July 2nd",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15th November - 15th December",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "15th November – 15th December.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "15th November - 15th December.",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    11,
+    3,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Summer Paddy",
+   "season": "Summer",
+   "sowing_window_text": "2nd January to 2nd February",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2154
+}

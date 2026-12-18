@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Buldhana.pdf",
+ "state": "Maharashtra",
+ "district": "Buldhana",
+ "district_lgd": "472",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 39,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "20th June – 15th July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "20th June – 15th July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram / Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "Last week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    4,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeon pea",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    7,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "20th June – 10th July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Safflower",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of September – 1st week of October.",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    3,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of November – 15th December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    1,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2148
+}

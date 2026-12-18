@@ -1,0 +1,19 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/Mahisagar.pdf",
+ "state": "Gujarat",
+ "district": "Mahisagar",
+ "district_lgd": "669",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 39,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "no rows in table",
+ "rows": [],
+ "rejected": [],
+ "tokens": 2152
+}

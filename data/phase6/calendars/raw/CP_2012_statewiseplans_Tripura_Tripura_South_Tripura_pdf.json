@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Tripura/Tripura_South%20Tripura.pdf",
+ "state": "Tripura",
+ "district": "South Tripura",
+ "district_lgd": "271",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 34,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1: Rice",
+   "season": "Summer",
+   "sowing_window_text": "Sumer rice-April 1st week to May 4th week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: Sesamum",
+   "season": "Summer",
+   "sowing_window_text": "1st week of April to 2nd week of April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    1,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Nursery-June 1st to June 3rd week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    6,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2: Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of May to 1st week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    5,
+    2,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4: Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of April to 2nd week of April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    1,
+    4,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1: Rice",
+   "season": "Kharif",
+   "sowing_window_text": "Transplanting-4th week of June to 2nd week of july",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    4,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3: Groundnut",
+   "season": "Rabi",
+   "sowing_window_text": "Mid October to mid December",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    2,
+    12,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5: Rape and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "15th October to 15th November",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2399
+}

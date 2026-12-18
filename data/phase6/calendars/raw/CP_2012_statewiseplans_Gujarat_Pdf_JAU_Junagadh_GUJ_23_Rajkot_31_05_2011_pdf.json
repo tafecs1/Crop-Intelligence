@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%2023-Rajkot%2031.05.2011.pdf",
+ "state": "Gujarat",
+ "district": "Rajkot",
+ "district_lgd": "457",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 35,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 1st week of July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 1st week of July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesamum",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to 1st week of July",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Green gram, Black gram, Cow pea etc.",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June to week of July -",
+   "farming_situation": "Rain fed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of May",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. to 4th week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Green gram, Black gram, Cow pea etc.",
+   "season": "Rabi",
+   "sowing_window_text": "3rdweekof October to 4th week of November (Gram)",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": false
+  }
+ ],
+ "rejected": [],
+ "tokens": 2784
+}

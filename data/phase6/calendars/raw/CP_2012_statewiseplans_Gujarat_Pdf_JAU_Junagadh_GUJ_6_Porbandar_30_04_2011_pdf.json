@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/JAU,Junagadh/GUJ%206-Porbandar%2030.04.2011.pdf",
+ "state": "Gujarat",
+ "district": "Porbandar",
+ "district_lgd": "456",
+ "plan_date": "2011-04-30",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 34,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 2nd week of July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "4th week of May to 2nd week of June",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    5,
+    4,
+    6,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Gram",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Oct. to 4th week of Nov.",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    3,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. to 4th week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cumin",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov. to 4th week of Nov.",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    11,
+    2,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2784
+}

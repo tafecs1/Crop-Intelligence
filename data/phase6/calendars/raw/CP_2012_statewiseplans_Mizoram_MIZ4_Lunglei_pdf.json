@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ4-Lunglei.pdf",
+ "state": "Mizoram",
+ "district": "Lunglei",
+ "district_lgd": "265",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 44,
+ "pages_sent": [
+  12,
+  13
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum Paddy/ Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April- May",
+   "farming_situation": "Rainfed",
+   "page": 12,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "WRC Paddy/ Cow pea/ Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "June- July",
+   "farming_situation": "Rainfed",
+   "page": 12,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soyabean",
+   "season": "Kharif",
+   "sowing_window_text": "July- August",
+   "farming_situation": "Rainfed",
+   "page": 12,
+   "window": [
+    7,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rape seed and Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Sept- Oct",
+   "farming_situation": "Irrigated",
+   "page": 12,
+   "window": [
+    9,
+    1,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cabbage/ Cauliflower /Tomato",
+   "season": "Rabi",
+   "sowing_window_text": "Oct- Nov",
+   "farming_situation": "Irrigated",
+   "page": 12,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 1987
+}

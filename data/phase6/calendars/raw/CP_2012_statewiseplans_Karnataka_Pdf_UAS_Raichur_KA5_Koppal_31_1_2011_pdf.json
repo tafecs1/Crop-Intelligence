@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Karnataka%20(Pdf)/UAS,%20Raichur/KA5-Koppal%2031.1.2011.pdf",
+ "state": "Karnataka",
+ "district": "Koppal",
+ "district_lgd": "543",
+ "plan_date": "2011-01-31",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 41,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Sunflower",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  June to 4 \nth  week of August",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  May to 4 th  week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bajra",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  June to 4 th  \nweek of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  June \nto 4 th  week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  June to \n4 th  week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Groundnut",
+   "season": "Kharif",
+   "sowing_window_text": "1 st  week of  June to 4 th  week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sorghum",
+   "season": "Rabi",
+   "sowing_window_text": "3 rd   week of  September- 3 \nrd week of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Bengalgram",
+   "season": "Rabi",
+   "sowing_window_text": "3 rd   week of  September- 3 rd \nweek of October",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sunflower",
+   "season": "Rabi",
+   "sowing_window_text": "1 st    week to  4 th  \nweek of October",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3284
+}

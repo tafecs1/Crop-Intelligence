@@ -1,0 +1,160 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR-5_Tamenglong.pdf",
+ "state": "Manipur",
+ "district": "Tamenglong",
+ "district_lgd": "258",
+ "plan_date": null,
+ "model": "gemini-3.5-flash-lite",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 22,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chillies",
+   "season": "Kharif",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Orange",
+   "season": "Kharif",
+   "sowing_window_text": "May-August",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    5,
+    1,
+    8,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ginger",
+   "season": "Kharif",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chillies",
+   "season": "Summer",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Orange",
+   "season": "Summer",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ginger",
+   "season": "Summer",
+   "sowing_window_text": "April - May",
+   "farming_situation": "Rainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2372
+}

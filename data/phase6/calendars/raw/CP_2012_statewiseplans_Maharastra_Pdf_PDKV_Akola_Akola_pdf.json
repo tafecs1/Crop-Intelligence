@@ -1,0 +1,188 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/PDKV,%20Akola/Akola.pdf",
+ "state": "Maharashtra",
+ "district": "Akola",
+ "district_lgd": "467",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 40,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "15th June – 30th June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soybean",
+   "season": "Kharif",
+   "sowing_window_text": "15th June – 15th July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Green gram/ Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "15th June – 30th June",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pigeonpea",
+   "season": "Kharif",
+   "sowing_window_text": "15th June – 10th July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Kharif sorghum",
+   "season": "Kharif",
+   "sowing_window_text": "15th June – 10th July",
+   "farming_situation": "Kharif- Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    3,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "20th May -30th May (Premonsoon) 1-30June",
+   "farming_situation": "Kharif-Irrigated",
+   "page": 8,
+   "window": [
+    5,
+    3,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1-15 Oct",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "1-15 Oct",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Safflower",
+   "season": "Rabi",
+   "sowing_window_text": "25 Sept-7Oct",
+   "farming_situation": "Rabi- Rainfed",
+   "page": 8,
+   "window": [
+    9,
+    4,
+    10,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Wheat",
+   "season": "Rabi",
+   "sowing_window_text": "1-15 Nov",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Chickpea",
+   "season": "Rabi",
+   "sowing_window_text": "15 Oct- 15 Nov",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    3,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Safflower",
+   "season": "Rabi",
+   "sowing_window_text": "1-30 Oct",
+   "farming_situation": "Rabi-Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2542
+}

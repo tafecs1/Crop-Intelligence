@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/Lawngtlai.pdf",
+ "state": "Mizoram",
+ "district": "Lawngtlai",
+ "district_lgd": "264",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 28,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st Week – July 2nd Week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April 2nd Week – May 2nd Week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    2,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Soyabean",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st Week – July 2nd Week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cowpea",
+   "season": "Kharif",
+   "sowing_window_text": "April 2nd Week – May 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    2,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice bean",
+   "season": "Kharif",
+   "sowing_window_text": "April 2nd Week – May 2nd week",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    4,
+    2,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June 1st Week – July 2nd Week",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2400
+}

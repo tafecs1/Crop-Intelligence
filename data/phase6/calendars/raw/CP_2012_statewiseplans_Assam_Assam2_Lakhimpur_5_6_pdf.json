@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Assam/Assam2-Lakhimpur-5.6..pdf",
+ "state": "Assam",
+ "district": "Lakhimpur",
+ "district_lgd": "295",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 46,
+ "pages_sent": [
+  7,
+  8
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June -July",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Black gram",
+   "season": "Kharif",
+   "sowing_window_text": "Mid july-Mid August/Mid Aug-Mid Sept.",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    7,
+    2,
+    9,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Ginger",
+   "season": "Kharif",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Turmeric",
+   "season": "Kharif",
+   "sowing_window_text": "March-April",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "paddy",
+   "season": "Kharif",
+   "sowing_window_text": "June -July",
+   "farming_situation": "Irrigated",
+   "page": 7,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed & Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Mid Oct- Mid Nov",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rabi pulse (Pea/lentil)",
+   "season": "Rabi",
+   "sowing_window_text": "Mid Oct",
+   "farming_situation": "Rainfed",
+   "page": 7,
+   "window": [
+    10,
+    2,
+    10,
+    3
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3797
+}

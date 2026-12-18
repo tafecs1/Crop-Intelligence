@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR%201_Chandel.pdf",
+ "state": "Manipur",
+ "district": "Chandel",
+ "district_lgd": "253",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 25,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Jhum paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week March - 1st week of May",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "TRC/WRC Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week March – 1st week of June",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    6,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rapeseed/ mustard",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of March- 1st week of May",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Linseed",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of March- 4th week of April",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    4,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cabbage",
+   "season": "Kharif",
+   "sowing_window_text": "1st week March – 1st week of May",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    3,
+    1,
+    5,
+    1
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2399
+}

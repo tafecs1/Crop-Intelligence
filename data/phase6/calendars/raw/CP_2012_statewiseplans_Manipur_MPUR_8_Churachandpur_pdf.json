@@ -1,0 +1,174 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Manipur/MPUR_8_Churachandpur.pdf",
+ "state": "Manipur",
+ "district": "Churachandpur",
+ "district_lgd": "254",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 44,
+ "pages_sent": [
+  5,
+  6
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Crop 1-Rice",
+   "season": "Kharif",
+   "sowing_window_text": "April-june",
+   "farming_situation": "Pre-kharifrainfed",
+   "page": 5,
+   "window": [
+    4,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1-Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Kharif- rainfed",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cauliflower",
+   "season": "Kharif",
+   "sowing_window_text": "July-Sept. (off season)",
+   "farming_situation": "Kharif- rainfed",
+   "page": 5,
+   "window": [
+    7,
+    1,
+    9,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Crop 1-Rice",
+   "season": "Kharif",
+   "sowing_window_text": "June to July",
+   "farming_situation": "Kharif-irrigated",
+   "page": 5,
+   "window": [
+    6,
+    1,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "2. Pea",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi-rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3. Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi-rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4. Cabbage",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi-rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5. Cauliflower",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi-rainfed",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "3. Mustard",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi- irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "4. Cabbage",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi- irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "5. Cauliflower",
+   "season": "Rabi",
+   "sowing_window_text": "Oct to Nov",
+   "farming_situation": "Rabi- irrigated",
+   "page": 5,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 2542
+}

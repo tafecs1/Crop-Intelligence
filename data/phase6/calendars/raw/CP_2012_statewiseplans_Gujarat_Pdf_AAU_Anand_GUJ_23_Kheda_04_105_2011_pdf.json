@@ -1,0 +1,146 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Gujarat%20(Pdf)/AAU,Anand/GUJ%2023-Kheda%20%2004.105.2011.pdf",
+ "state": "Gujarat",
+ "district": "Kheda",
+ "district_lgd": "450",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 43,
+ "pages_sent": [
+  6,
+  7
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tobacco",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of Aug - 2nd week of September",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearlmillet",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of July",
+   "farming_situation": "Rainfed",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cotton",
+   "season": "Kharif",
+   "sowing_window_text": "3rd week of June - 4th week of July",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    6,
+    3,
+    7,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Tobacco",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of Aug - 2nd week of September",
+   "farming_situation": "Irrigated",
+   "page": 6,
+   "window": [
+    8,
+    2,
+    9,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February – 2nd week of March",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pearlmillet",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of February – 2nd week of March",
+   "farming_situation": "",
+   "page": 6,
+   "window": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3259
+}

@@ -1,0 +1,272 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Orissa%20(Pdf)/OUAT,%20Bhubaneswar/Orissa%2025-%20Keonjhar%2031.05.2011.pdf",
+ "state": "Odisha",
+ "district": "Keonjhar",
+ "district_lgd": "361",
+ "plan_date": "2011-05-31",
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 42,
+ "pages_sent": [
+  8,
+  9
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June -1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "1st week of June -1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Blackgram)",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June -1st week of July",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of August - 1st week of September",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    8,
+    2,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June - 2nd week of july",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of July-1st week of August",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June to 4th week of June",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of June- 2nd week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Blackgram)",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of Oct-2nd week of Dec",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    12,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of Oct-2nd week of Oct.",
+   "farming_situation": "Rainfed",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of Dec-1st week of Jan",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    12,
+    3,
+    1,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Rabi",
+   "sowing_window_text": "2nd week of Nov-1st week of Dec",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    11,
+    2,
+    12,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Rabi",
+   "sowing_window_text": "1st week of Oct- 3rd week of Nov",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    10,
+    1,
+    11,
+    3
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Rice",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of June -1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Summer",
+   "sowing_window_text": "1st week of June -1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    1,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Pulses (Blackgram)",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of June -1st week of July",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Niger",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of August - 1st week of September",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    8,
+    2,
+    9,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Vegetables",
+   "season": "Summer",
+   "sowing_window_text": "2nd week of June - 2nd week of july",
+   "farming_situation": "Irrigated",
+   "page": 8,
+   "window": [
+    6,
+    2,
+    7,
+    2
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [],
+ "tokens": 3014
+}

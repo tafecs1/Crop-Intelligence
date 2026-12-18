@@ -1,0 +1,155 @@
+{
+ "v": 2,
+ "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Mizoram/MIZ1-Kolasib.pdf",
+ "state": "Mizoram",
+ "district": "Kolasib",
+ "district_lgd": "263",
+ "plan_date": null,
+ "model": "gemini-3.8-flash",
+ "extracted_on": "2026-12-18",
+ "pdf_pages": 34,
+ "pages_sent": [
+  9,
+  10
+ ],
+ "status": "ok",
+ "rows": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of May – 1st Week of July",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    2,
+    7,
+    1
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Kharif",
+   "sowing_window_text": "April- 4thweek of May",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    1,
+    5,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Sesame",
+   "season": "Kharif",
+   "sowing_window_text": "1stWeek of May to 4th Week of June",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    5,
+    1,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cowpea",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of April- 2nd week of May",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    2,
+    5,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Kharif",
+   "sowing_window_text": "2nd week of April to1st week June",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    4,
+    2,
+    6,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Maize",
+   "season": "Rabi",
+   "sowing_window_text": "3rd week of September to 2nd Week of October",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    9,
+    3,
+    10,
+    2
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "Cowpea",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Rabi",
+   "sowing_window_text": "October – November",
+   "farming_situation": "Rainfed",
+   "page": 9,
+   "window": [
+    10,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  },
+  {
+   "crop": "French bean",
+   "season": "Rabi",
+   "sowing_window_text": "November",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "window": [
+    11,
+    1,
+    11,
+    4
+   ],
+   "verified_in_text": true
+  }
+ ],
+ "rejected": [
+  {
+   "crop": "Paddy",
+   "season": "Kharif",
+   "sowing_window_text": "-do-",
+   "farming_situation": "Irrigated",
+   "page": 9,
+   "rejected_because": "no month in sowing_window_text"
+  }
+ ],
+ "tokens": 2400
+}
